@@ -95058,6 +95058,39 @@
    "nextAirDate": null
   },
   {
+   "id": "trials-of-karen-read",
+   "title": "The Trials of Karen Read",
+   "runtime": 60,
+   "format": "series",
+   "franchise": null,
+   "universe": null,
+   "status": "returning",
+   "tmdbId": 340615,
+   "poster": "/449rpusr7ZtAqSsLcYHXqiIJfw7.jpg",
+   "providers": [],
+   "providersUpdated": null,
+   "seasons": [],
+   "votes": {
+    "weekly": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "hour": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "half": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "mini": {
+     "scotty": 0,
+     "shelby": 0
+    }
+   },
+   "addedAt": "2026-11-30T00:40:09.093Z"
+  },
+  {
    "id": "tricky-dick",
    "title": "Tricky Dick",
    "runtime": 60,

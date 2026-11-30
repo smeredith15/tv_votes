@@ -1,26 +1,5 @@
 {
- "pending": [
-  {
-   "tmdbId": 314131,
-   "title": "MELANIA the Series",
-   "firstAirDate": "2026-11-20",
-   "overview": "Experience Melania Trump's transition to First Lady as she navigates the White House and puts her mission into action.",
-   "poster": "/75uNmW51SXsljGTFpNuH464eW4r.jpg",
-   "network": "Prime Video",
-   "runtime": 30,
-   "suggestedAt": "2026-11-26T17:31:55.854Z"
-  },
-  {
-   "tmdbId": 340615,
-   "title": "The Trials of Karen Read",
-   "firstAirDate": "2026-11-23",
-   "overview": "An accident, a deadly fight or an elaborate cover-up? This true-crime series digs into the murder trials of Karen Read that sparked viral conspiracies.",
-   "poster": "/449rpusr7ZtAqSsLcYHXqiIJfw7.jpg",
-   "network": "Netflix",
-   "runtime": 60,
-   "suggestedAt": "2026-11-27T17:13:16.963Z"
-  }
- ],
+ "pending": [],
  "dismissed": [
   300507,
   318312,
@@ -39,6 +18,7 @@
   334151,
   335536,
   286183,
-  336418
+  336418,
+  314131
  ]
 }

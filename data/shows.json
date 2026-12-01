@@ -21880,6 +21880,49 @@
    "nextAirDate": null
   },
   {
+   "id": "dastardly-and-muttley-in-their-flying-machines",
+   "title": "Dastardly and Muttley in Their Flying Machines",
+   "runtime": 30,
+   "format": "series",
+   "franchise": null,
+   "universe": null,
+   "status": "ended",
+   "nextAirDate": null,
+   "tmdbId": 10097,
+   "poster": "/tKytNdXhBWPYBWC2DmogIWGBSVg.jpg",
+   "providers": [],
+   "providersUpdated": "2026-12-01T02:55:55.572Z",
+   "seasons": [
+    {
+     "number": 1,
+     "name": "Season 1",
+     "episodes": 89,
+     "aired": 89,
+     "airDate": "1969-09-13",
+     "watched": false
+    }
+   ],
+   "votes": {
+    "weekly": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "hour": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "half": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "mini": {
+     "scotty": 0,
+     "shelby": 0
+    }
+   },
+   "addedAt": "2026-12-01T02:55:55.572Z"
+  },
+  {
    "id": "dave",
    "title": "Dave",
    "runtime": 60,

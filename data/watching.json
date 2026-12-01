@@ -10,7 +10,8 @@
   "outer-banks",
   "scrubs-2026",
   "fall-and-rise-of-reggie-dinkins",
-  "animal-control"
+  "animal-control",
+  "st-denis-medical"
  ],
  "progress": {
   "weekly": {
@@ -85,7 +86,7 @@
   },
   "aside:st-denis-medical": {
    "showId": "st-denis-medical",
-   "episode": 39,
+   "episode": 40,
    "startEpisode": 36,
    "longWeekends": 0,
    "seasons": [

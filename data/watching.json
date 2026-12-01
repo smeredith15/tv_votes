@@ -9,7 +9,8 @@
   "sugar",
   "outer-banks",
   "scrubs-2026",
-  "fall-and-rise-of-reggie-dinkins"
+  "fall-and-rise-of-reggie-dinkins",
+  "animal-control"
  ],
  "progress": {
   "weekly": {
@@ -66,7 +67,7 @@
   },
   "aside:animal-control": {
    "showId": "animal-control",
-   "episode": 50,
+   "episode": 51,
    "startEpisode": 43,
    "longWeekends": 0,
    "seasons": [

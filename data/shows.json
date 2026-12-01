@@ -57383,6 +57383,57 @@
    "nextAirDate": null
   },
   {
+   "id": "magilla-gorilla-show",
+   "title": "The Magilla Gorilla Show",
+   "runtime": 30,
+   "format": "series",
+   "franchise": null,
+   "universe": null,
+   "status": "ended",
+   "nextAirDate": null,
+   "tmdbId": 11167,
+   "poster": "/jS9omvnAE9BbIDxyHH4oWbjKD3D.jpg",
+   "providers": [],
+   "providersUpdated": "2026-12-01T02:58:48.980Z",
+   "seasons": [
+    {
+     "number": 1,
+     "name": "Season 1",
+     "episodes": 45,
+     "aired": 45,
+     "airDate": "1964-01-14",
+     "watched": false
+    },
+    {
+     "number": 2,
+     "name": "Season 2",
+     "episodes": 32,
+     "aired": 5,
+     "airDate": "1965-09-11",
+     "watched": false
+    }
+   ],
+   "votes": {
+    "weekly": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "hour": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "half": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "mini": {
+     "scotty": 0,
+     "shelby": 0
+    }
+   },
+   "addedAt": "2026-12-01T02:58:48.980Z"
+  },
+  {
    "id": "maid",
    "title": "Maid",
    "runtime": 60,

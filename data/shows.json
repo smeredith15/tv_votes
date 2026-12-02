@@ -7102,7 +7102,7 @@
      "shelby": 0
     },
     "half": {
-     "scotty": 30,
+     "scotty": 35,
      "shelby": 0
     },
     "mini": {
@@ -10766,7 +10766,7 @@
      "shelby": 0
     },
     "half": {
-     "scotty": 45,
+     "scotty": 50,
      "shelby": 0
     },
     "mini": {
@@ -16134,7 +16134,7 @@
      "shelby": 0
     },
     "half": {
-     "scotty": 45,
+     "scotty": 50,
      "shelby": 0
     },
     "mini": {
@@ -17366,7 +17366,7 @@
   },
   {
    "id": "carniv-le",
-   "title": "Carnivàle",
+   "title": "Carniv\u00e0le",
    "runtime": 60,
    "format": "series",
    "franchise": null,
@@ -18212,7 +18212,7 @@
      "shelby": 0
     },
     "half": {
-     "scotty": 55,
+     "scotty": 75,
      "shelby": 0
     },
     "mini": {
@@ -20179,7 +20179,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "providersUpdated": "2026-12-02T06:15:48.758Z",
    "seasons": [
     {
      "number": 1,
@@ -20216,7 +20216,7 @@
      "shelby": 0
     },
     "half": {
-     "scotty": 0,
+     "scotty": 30,
      "shelby": 0
     },
     "mini": {
@@ -20224,7 +20224,7 @@
      "shelby": 0
     }
    },
-   "addedAt": "2026-12-02T06:22:03.052Z",
+   "addedAt": "2026-12-02T06:15:48.758Z",
    "runtimeMinutes": 30,
    "runtimeFrom": "episodes",
    "runtimeSeason": 3
@@ -20379,7 +20379,7 @@
      "shelby": 0
     },
     "half": {
-     "scotty": 0,
+     "scotty": 15,
      "shelby": 0
     },
     "mini": {
@@ -27158,7 +27158,7 @@
      "shelby": 0
     },
     "half": {
-     "scotty": 0,
+     "scotty": 120,
      "shelby": 0
     },
     "mini": {
@@ -29723,7 +29723,7 @@
      "shelby": 0
     },
     "half": {
-     "scotty": 0,
+     "scotty": 5,
      "shelby": 0
     },
     "mini": {
@@ -31712,7 +31712,7 @@
      "shelby": 0
     },
     "half": {
-     "scotty": 0,
+     "scotty": 10,
      "shelby": 0
     },
     "mini": {
@@ -43124,7 +43124,7 @@
      "shelby": 0
     },
     "half": {
-     "scotty": 0,
+     "scotty": 35,
      "shelby": 0
     },
     "mini": {
@@ -47929,7 +47929,7 @@
      "shelby": 0
     },
     "half": {
-     "scotty": 0,
+     "scotty": 30,
      "shelby": 0
     },
     "mini": {
@@ -52205,7 +52205,7 @@
      "shelby": 0
     },
     "half": {
-     "scotty": 0,
+     "scotty": 5,
      "shelby": 0
     },
     "mini": {
@@ -52440,7 +52440,7 @@
      "shelby": 0
     },
     "half": {
-     "scotty": 40,
+     "scotty": 50,
      "shelby": 0
     },
     "mini": {
@@ -54299,7 +54299,7 @@
      "shelby": 0
     },
     "half": {
-     "scotty": 0,
+     "scotty": 15,
      "shelby": 0
     },
     "mini": {
@@ -55857,7 +55857,7 @@
      "shelby": 0
     },
     "half": {
-     "scotty": 0,
+     "scotty": 35,
      "shelby": 0
     },
     "mini": {
@@ -63537,6 +63537,68 @@
    }
   },
   {
+   "id": "man-on-the-inside",
+   "title": "A Man on the Inside",
+   "runtime": 30,
+   "format": "series",
+   "franchise": null,
+   "universe": null,
+   "status": "returning",
+   "nextAirDate": null,
+   "tmdbId": 245312,
+   "poster": "/c09XdTLpLku2tqHt158NZBgC4hi.jpg",
+   "providers": [
+    {
+     "name": "Netflix",
+     "type": "flatrate",
+     "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+    },
+    {
+     "name": "Netflix Standard with Ads",
+     "type": "flatrate",
+     "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+    }
+   ],
+   "providersUpdated": "2026-12-02T06:14:49.026Z",
+   "seasons": [
+    {
+     "number": 1,
+     "name": "Season 1",
+     "episodes": 8,
+     "aired": 8,
+     "airDate": "2024-11-21",
+     "watched": false
+    },
+    {
+     "number": 2,
+     "name": "Season 2",
+     "episodes": 8,
+     "aired": 8,
+     "airDate": "2025-11-20",
+     "watched": false
+    }
+   ],
+   "votes": {
+    "weekly": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "hour": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "half": {
+     "scotty": 150,
+     "shelby": 0
+    },
+    "mini": {
+     "scotty": 0,
+     "shelby": 0
+    }
+   },
+   "addedAt": "2026-12-02T06:14:49.026Z"
+  },
+  {
    "id": "marco-polo",
    "title": "Marco Polo",
    "runtime": 60,
@@ -63750,7 +63812,7 @@
   },
   {
    "id": "married-with-children",
-   "title": "Married… With Children",
+   "title": "Married\u2026 With Children",
    "runtime": 30,
    "format": "series",
    "franchise": null,
@@ -63901,7 +63963,7 @@
      "shelby": 0
     },
     "half": {
-     "scotty": 0,
+     "scotty": 5,
      "shelby": 0
     },
     "mini": {
@@ -64143,7 +64205,7 @@
      "shelby": 0
     },
     "half": {
-     "scotty": 0,
+     "scotty": 5,
      "shelby": 0
     },
     "mini": {
@@ -64456,7 +64518,7 @@
   },
   {
    "id": "marvel-s-what-if",
-   "title": "Marvel's What If…?",
+   "title": "Marvel's What If\u2026?",
    "runtime": 30,
    "format": "anthology",
    "franchise": null,
@@ -73633,7 +73695,7 @@
      "shelby": 0
     },
     "half": {
-     "scotty": 0,
+     "scotty": 10,
      "shelby": 0
     },
     "mini": {
@@ -82498,7 +82560,7 @@
   },
   {
    "id": "queen-s-gambit",
-   "title": "The Queen’s Gambit",
+   "title": "The Queen\u2019s Gambit",
    "runtime": 60,
    "format": "mini",
    "franchise": null,
@@ -85319,7 +85381,7 @@
      "shelby": 0
     },
     "half": {
-     "scotty": 0,
+     "scotty": 120,
      "shelby": 0
     },
     "mini": {
@@ -87919,7 +87981,7 @@
      "shelby": 0
     },
     "half": {
-     "scotty": 45,
+     "scotty": 50,
      "shelby": 300
     },
     "mini": {
@@ -102380,7 +102442,7 @@
      "shelby": 0
     },
     "half": {
-     "scotty": 0,
+     "scotty": 70,
      "shelby": 0
     },
     "mini": {
@@ -110998,7 +111060,7 @@
      "shelby": 0
     },
     "half": {
-     "scotty": 0,
+     "scotty": 15,
      "shelby": 0
     },
     "mini": {

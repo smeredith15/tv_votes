@@ -2,6 +2,8 @@ import { useState } from "react";
 import {
   bestMatch,
   createClient,
+  measureRuntime,
+  seasonToSample,
   toFormat,
   toProviders,
   toReturningStatus,
@@ -49,7 +51,13 @@ export function ShowDetail({ store, data, show, onClose }: Props) {
         }
         id = hit.id;
       }
-      const [details, providers] = await Promise.all([tmdb.details(id), tmdb.providers(id)]);
+      const [details, providers] = await Promise.all([
+        // The season rides along, so the episode lengths behind the half-hour
+        // or hour-long call come back with the show itself.
+        tmdb.details(id, { season: seasonToSample(show.seasons) }),
+        tmdb.providers(id),
+      ]);
+      const measured = measureRuntime(details);
       store.dispatch({
         type: "field",
         showId: show.id,
@@ -57,7 +65,15 @@ export function ShowDetail({ store, data, show, onClose }: Props) {
           tmdbId: id,
           status: toReturningStatus(details),
           nextAirDate: (details as { next_episode_to_air?: { air_date?: string } }).next_episode_to_air?.air_date ?? null,
-          runtime: show.runtimeByHand ? show.runtime : (toRuntime(details) ?? show.runtime),
+          ...(measured
+            ? {
+                // Measured either way; only decided where nobody has decided.
+                runtimeMinutes: measured.minutes,
+                runtimeFrom: measured.from,
+                runtimeSeason: measured.season,
+                ...(show.runtimeByHand ? {} : { runtime: toRuntime(details, measured) ?? show.runtime }),
+              }
+            : {}),
           format: toFormat(details, show.format),
           seasons: toSeasons(details, show.seasons),
           providers: toProviders(providers),
@@ -166,6 +182,7 @@ export function ShowDetail({ store, data, show, onClose }: Props) {
             <option value="30">Half-hour</option>
             <option value="60">Hour-long</option>
           </select>
+          <span className="muted">{runtimeNote(show)}</span>
         </label>
         <label className="stack small">
           <span className="muted">Format</span>
@@ -213,4 +230,24 @@ export function ShowDetail({ store, data, show, onClose }: Props) {
       )}
     </div>
   );
+}
+
+/**
+ * Why this show is filed where it is.
+ *
+ * The split is a judgement at the edges — 38 minutes could go either way — so
+ * the figure behind it is on screen next to the answer, and setting the
+ * answer by hand stops the refresh arguing.
+ */
+function runtimeNote(show: Show): string {
+  const measured = show.runtimeMinutes ? `TMDB measures ${show.runtimeMinutes} min` : "not measured";
+  if (show.runtimeByHand) return `set by hand — ${measured}, and the refresh leaves it alone`;
+  if (!show.runtimeMinutes) return "no episode lengths from TMDB yet";
+
+  const minutes = `${show.runtimeMinutes} min an episode`;
+  if (show.runtimeFrom === "episodes") {
+    return `${minutes}, from season ${show.runtimeSeason}`;
+  }
+  if (show.runtimeFrom === "last") return `${minutes}, from the last episode only — worth a look`;
+  return minutes;
 }

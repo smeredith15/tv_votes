@@ -19,7 +19,17 @@ import { readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 /** Fields only the refresh job ever sets, so ours always wins. */
-const METADATA = ["status", "nextAirDate", "providers", "providersUpdated"];
+const METADATA = [
+  "status",
+  "nextAirDate",
+  "providers",
+  "providersUpdated",
+  // What an episode was measured at, and off which season: the reading behind
+  // the runtime, which the app shows but never writes.
+  "runtimeMinutes",
+  "runtimeFrom",
+  "runtimeSeason",
+];
 
 /** Fields the refresh only fills in when empty, so a human's answer wins. */
 const FILL_IF_EMPTY = ["tmdbId", "poster"];

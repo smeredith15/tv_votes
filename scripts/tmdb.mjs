@@ -46,7 +46,14 @@ export function createClient({ key, region = "US", fetchImpl = fetch }) {
   return {
     search: (title, year) =>
       get("/search/tv", { query: title, first_air_date_year: year }).then((r) => r.results ?? []),
-    details: (id) => get(`/tv/${id}`, { append_to_response: "external_ids" }),
+    /**
+     * The show, and with it one season in full — appended to the same request,
+     * so the episode lengths that decide half-hour from hour-long cost nothing.
+     */
+    details: (id, { season } = {}) =>
+      get(`/tv/${id}`, {
+        append_to_response: season ? `external_ids,season/${season}` : "external_ids",
+      }),
     providers: (id) => get(`/tv/${id}/watch/providers`).then((r) => r.results?.[region] ?? null),
     /** One season in full: the only call that carries episode titles and dates. */
     season: (id, number) => get(`/tv/${id}/season/${number}`),
@@ -80,13 +87,101 @@ export function toReturningStatus(tmdb) {
 }
 
 /** Your split is at 40 minutes: below is a half-hour show, at or above an hour. */
-export function toRuntime(tmdb) {
-  const runtimes = tmdb?.episode_run_time ?? [];
-  const minutes = runtimes.length
-    ? runtimes.reduce((a, b) => a + b, 0) / runtimes.length
-    : (tmdb?.last_episode_to_air?.runtime ?? null);
-  if (!minutes) return null;
-  return minutes >= 40 ? 60 : 30;
+export const HOUR_FROM = 40;
+
+/**
+ * The middle of a sample of episode lengths.
+ *
+ * The middle rather than the average, because a season's outliers all pull the
+ * same way: a feature-length finale, a premiere with the credits over it, a
+ * bottle episode. The Wire's last season runs 59 minutes an episode with a
+ * 94-minute finale, and no average should be asked to survive that.
+ */
+export function medianRuntime(runtimes, least = 1) {
+  const sample = (runtimes ?? []).filter((n) => typeof n === "number" && n > 0).sort((a, b) => a - b);
+  if (sample.length < least) return null;
+  const mid = sample.length >> 1;
+  return sample.length % 2 ? sample[mid] : (sample[mid - 1] + sample[mid]) / 2;
+}
+
+/**
+ * How long an episode runs, and how confident we are of it.
+ *
+ * TMDB stopped filling in episode_run_time — it is now empty for every show in
+ * this ledger — so the old rule fell through to the last episode to air, every
+ * single time. That is the series finale, which is routinely feature-length:
+ * Veep's is 46 minutes against a 30-minute median, Arrested Development's 48
+ * against 29. Both were filed as hour-long shows on the strength of it.
+ *
+ * So: the middle episode of a real season, where we have one. The season is
+ * asked for alongside the show itself, which costs no extra request.
+ */
+export function measureRuntime(tmdb, season = sampledSeason(tmdb)) {
+  // Three episodes at least: fewer than that is not a sample, and a season
+  // two weeks old would be decided by its own feature-length premiere.
+  const sampled = medianRuntime((season?.episodes ?? []).map((e) => e.runtime), 3);
+  if (sampled) return { minutes: sampled, from: "episodes", season: season.season_number };
+
+  // TMDB's own figure is a statement rather than a sample, so one will do.
+  const listed = medianRuntime(tmdb?.episode_run_time);
+  if (listed) return { minutes: listed, from: "listed" };
+
+  // Last resort, and the one that got this wrong: better than nothing, but
+  // recorded as the guess it is so a later run can improve on it.
+  const last = tmdb?.last_episode_to_air?.runtime;
+  return last ? { minutes: last, from: "last" } : null;
+}
+
+/** The season asked for with append_to_response, if the request carried one. */
+function sampledSeason(tmdb) {
+  const key = Object.keys(tmdb ?? {}).find((k) => k.startsWith("season/"));
+  const season = key ? tmdb[key] : null;
+  return season?.episodes?.length ? season : null;
+}
+
+/**
+ * Which season to ask for alongside a show.
+ *
+ * The newest one with enough episodes out to take a middle from: a season two
+ * weeks into its run has two lengths to its name, which is not a sample, and
+ * falling back to the finale from there is how this went wrong in the first
+ * place. Read off what is already stored, so it costs nothing to work out.
+ */
+export function seasonToSample(seasons = []) {
+  for (let i = seasons.length - 1; i >= 0; i--) {
+    const season = seasons[i];
+    if ((season.aired ?? season.episodes) >= 3) return season.number;
+  }
+  return seasons.length ? seasons[seasons.length - 1].number : null;
+}
+
+/** Which half of the split a measurement falls in. */
+export function toRuntime(tmdb, measured = measureRuntime(tmdb)) {
+  if (!measured?.minutes) return null;
+  return measured.minutes >= HOUR_FROM ? 60 : 30;
+}
+
+/**
+ * Record what an episode of this show runs to, and how we know.
+ *
+ * A reading taken off a real season is never given up for one guessed from a
+ * finale: a show part-way through a new season would otherwise lose a good
+ * answer to a bad one every night until the season finished.
+ *
+ * A show whose runtime was set by hand still gets measured — the figure is
+ * worth seeing next to the answer, and is how you would know to think again —
+ * but the answer itself stays as it was set.
+ */
+export function applyRuntime(show, measured) {
+  if (!measured) return;
+  if (measured.from !== "episodes" && show.runtimeFrom === "episodes") return;
+
+  show.runtimeMinutes = measured.minutes;
+  show.runtimeFrom = measured.from;
+  if (measured.season) show.runtimeSeason = measured.season;
+  else delete show.runtimeSeason;
+
+  if (!show.runtimeByHand) show.runtime = toRuntime(null, measured) ?? show.runtime;
 }
 
 export function toFormat(tmdb, current) {

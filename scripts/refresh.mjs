@@ -7,13 +7,15 @@
  */
 import { readFileSync, writeFileSync } from "node:fs";
 import {
+  applyRuntime,
   bestMatch,
   createClient,
   mapLimit,
+  measureRuntime,
+  seasonToSample,
   toFormat,
   toProviders,
   toReturningStatus,
-  toRuntime,
   toSeasons,
 } from "./tmdb.mjs";
 
@@ -72,8 +74,10 @@ async function main() {
         matched++;
       }
 
+      // The season rides along with the show on the same request, so the
+      // episode lengths behind the half-hour/hour split are free to read.
       const [details, providers] = await Promise.all([
-        tmdb.details(show.tmdbId),
+        tmdb.details(show.tmdbId, { season: seasonToSample(show.seasons) }),
         tmdb.providers(show.tmdbId),
       ]);
 
@@ -81,7 +85,7 @@ async function main() {
       show.nextAirDate = details.next_episode_to_air?.air_date ?? null;
       // TMDB decides the runtime, so a show the workbook filed on the wrong
       // sheet gets put right — unless someone has set it by hand.
-      if (!show.runtimeByHand) show.runtime = toRuntime(details) ?? show.runtime;
+      applyRuntime(show, measureRuntime(details));
       show.format = toFormat(details, show.format);
       if (show.assumeWatched) {
         // Added as a show they had already finished: everything aired by now

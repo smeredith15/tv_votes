@@ -44,6 +44,12 @@ export interface Show {
    * workbook filed on the wrong sheet would keep that runtime for ever.
    */
   runtimeByHand?: boolean;
+  /** The length an episode actually runs to, which the 30/60 split is read off. */
+  runtimeMinutes?: number;
+  /** Where that came from: a sampled season, TMDB's own figure, or the finale. */
+  runtimeFrom?: "episodes" | "listed" | "last";
+  /** Which season was sampled, so the figure can be checked against it. */
+  runtimeSeason?: number;
   format: ShowFormat;
   franchise: string | null;
   /** Set when the show is watched as part of a combined universe instead. */

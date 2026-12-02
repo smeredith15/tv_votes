@@ -1,8 +1,12 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import {
+  applyRuntime,
   bestMatch,
   matchKey,
+  measureRuntime,
+  medianRuntime,
+  seasonToSample,
   toProviders,
   toReturningStatus,
   toRuntime,
@@ -30,6 +34,67 @@ test("the runtime split sits at 40 minutes", () => {
 
 test("runtime falls back to the last aired episode", () => {
   assert.equal(toRuntime({ episode_run_time: [], last_episode_to_air: { runtime: 47 } }), 60);
+});
+
+/** A season as TMDB appends it to the show, episode lengths and all. */
+const season = (number, runtimes) => ({
+  season_number: number,
+  episodes: runtimes.map((runtime, i) => ({ episode_number: i + 1, runtime })),
+});
+
+test("the length is taken from a real season, not from the finale", () => {
+  // Veep: half-hour episodes, a 46-minute finale, and no episode_run_time at
+  // all — TMDB has stopped filling that in, which is how it came to be filed
+  // as an hour-long show.
+  const veep = {
+    episode_run_time: [],
+    last_episode_to_air: { runtime: 46 },
+    "season/7": season(7, [28, 29, 30, 30, 32, 32, 46]),
+  };
+  assert.deepEqual(measureRuntime(veep), { minutes: 30, from: "episodes", season: 7 });
+  assert.equal(toRuntime(veep), 30);
+
+  // The Wire, the other way: a 94-minute finale over 59-minute episodes.
+  const wire = { episode_run_time: [], "season/5": season(5, [59, 59, 59, 59, 59, 60, 94]) };
+  assert.equal(measureRuntime(wire).minutes, 59);
+  assert.equal(toRuntime(wire), 60);
+});
+
+test("a sample too thin to trust gives way to what TMDB says", () => {
+  // Two episodes into a new season: not a sample.
+  const show = {
+    episode_run_time: [22],
+    last_episode_to_air: { runtime: 48 },
+    "season/6": season(6, [41, 22]),
+  };
+  assert.deepEqual(measureRuntime(show), { minutes: 22, from: "listed" });
+
+  // With nothing listed either, the finale is all there is — and is marked as
+  // such, so a later run can better it.
+  const thin = { episode_run_time: [], last_episode_to_air: { runtime: 48 }, "season/6": season(6, [41, 22]) };
+  assert.deepEqual(measureRuntime(thin), { minutes: 48, from: "last" });
+  assert.equal(measureRuntime({}), null);
+});
+
+test("the middle of a sample ignores what the ends do", () => {
+  assert.equal(medianRuntime([30, 30, 90]), 30);
+  assert.equal(medianRuntime([28, 30, 32, 34]), 31);
+  // Episodes with no length recorded are not zeroes to average in.
+  assert.equal(medianRuntime([null, 0, 22, 22, 22]), 22);
+  assert.equal(medianRuntime([22, 22], 3), null);
+  assert.equal(medianRuntime([]), null);
+});
+
+test("the season sampled is the newest with enough of it out", () => {
+  const settled = [
+    { number: 1, episodes: 10 },
+    { number: 2, episodes: 10, aired: 10 },
+  ];
+  assert.equal(seasonToSample(settled), 2);
+
+  // A season two weeks into its run sends the sample back to the last whole one.
+  assert.equal(seasonToSample([...settled, { number: 3, episodes: 8, aired: 2 }]), 2);
+  assert.equal(seasonToSample([]), null);
 });
 
 test("subscription services outrank renting the same show", () => {
@@ -116,4 +181,27 @@ test("among exact title matches, the popular one wins", () => {
     { id: 2, name: "The Flash", popularity: 88 },
   ];
   assert.equal(bestMatch("The Flash", results).id, 2);
+});
+
+test("a runtime set by hand is measured but not overruled", () => {
+  const details = { episode_run_time: [], "season/2": season(2, [43, 49, 50, 34, 32, 44, 41, 47]) };
+
+  const pinned = { runtime: 30, runtimeByHand: true };
+  applyRuntime(pinned, measureRuntime(details));
+  assert.equal(pinned.runtime, 30, "their answer stands");
+  assert.equal(pinned.runtimeMinutes, 43.5, "but the figure is there to argue with");
+
+  const open = { runtime: 30 };
+  applyRuntime(open, measureRuntime(details));
+  assert.equal(open.runtime, 60);
+});
+
+test("a finale guess never displaces a reading off a real season", () => {
+  // The Bear, mid-way through a new season: two episodes out, a 62-minute
+  // finale behind it, and a 29-minute reading already on file.
+  const show = { runtime: 30, runtimeMinutes: 29, runtimeFrom: "episodes", runtimeSeason: 5 };
+  applyRuntime(show, measureRuntime({ last_episode_to_air: { runtime: 62 } }));
+
+  assert.equal(show.runtime, 30);
+  assert.equal(show.runtimeMinutes, 29, "the better reading stays");
 });

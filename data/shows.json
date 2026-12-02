@@ -7102,7 +7102,7 @@
      "shelby": 0
     },
     "half": {
-     "scotty": 35,
+     "scotty": 40,
      "shelby": 0
     },
     "mini": {
@@ -17366,7 +17366,7 @@
   },
   {
    "id": "carniv-le",
-   "title": "Carniv\u00e0le",
+   "title": "Carnivàle",
    "runtime": 60,
    "format": "series",
    "franchise": null,
@@ -27158,7 +27158,7 @@
      "shelby": 0
     },
     "half": {
-     "scotty": 120,
+     "scotty": 150,
      "shelby": 0
     },
     "mini": {
@@ -47929,7 +47929,7 @@
      "shelby": 0
     },
     "half": {
-     "scotty": 30,
+     "scotty": 35,
      "shelby": 0
     },
     "mini": {
@@ -52440,7 +52440,7 @@
      "shelby": 0
     },
     "half": {
-     "scotty": 50,
+     "scotty": 70,
      "shelby": 0
     },
     "mini": {
@@ -63812,7 +63812,7 @@
   },
   {
    "id": "married-with-children",
-   "title": "Married\u2026 With Children",
+   "title": "Married… With Children",
    "runtime": 30,
    "format": "series",
    "franchise": null,
@@ -64518,7 +64518,7 @@
   },
   {
    "id": "marvel-s-what-if",
-   "title": "Marvel's What If\u2026?",
+   "title": "Marvel's What If…?",
    "runtime": 30,
    "format": "anthology",
    "franchise": null,
@@ -82560,7 +82560,7 @@
   },
   {
    "id": "queen-s-gambit",
-   "title": "The Queen\u2019s Gambit",
+   "title": "The Queen’s Gambit",
    "runtime": 60,
    "format": "mini",
    "franchise": null,
@@ -87981,7 +87981,7 @@
      "shelby": 0
     },
     "half": {
-     "scotty": 50,
+     "scotty": 60,
      "shelby": 300
     },
     "mini": {

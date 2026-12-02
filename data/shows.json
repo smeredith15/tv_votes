@@ -3684,7 +3684,7 @@
   {
    "id": "american-horror-story",
    "title": "American Horror Story",
-   "runtime": 30,
+   "runtime": 60,
    "format": "anthology",
    "franchise": null,
    "universe": null,
@@ -3868,7 +3868,8 @@
      "shelby": 0
     }
    },
-   "nextAirDate": null
+   "nextAirDate": null,
+   "runtimeByHand": true
   },
   {
    "id": "american-hostage",

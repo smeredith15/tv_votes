@@ -1,5 +1,16 @@
 {
- "pending": [],
+ "pending": [
+  {
+   "tmdbId": 294607,
+   "title": "Trinity",
+   "firstAirDate": "2026-12-01",
+   "overview": "A heroic naval officer's newfound connection to the secretary of defense leads her to uncover a trail of secrets that may tie him to a global threat.",
+   "poster": "/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg",
+   "network": "Netflix",
+   "runtime": null,
+   "suggestedAt": "2026-12-02T03:57:55.449Z"
+  }
+ ],
  "dismissed": [
   300507,
   318312,

@@ -95471,6 +95471,39 @@
    "nextAirDate": null
   },
   {
+   "id": "trinity",
+   "title": "Trinity",
+   "runtime": null,
+   "format": "series",
+   "franchise": null,
+   "universe": null,
+   "status": "returning",
+   "tmdbId": 294607,
+   "poster": "/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg",
+   "providers": [],
+   "providersUpdated": null,
+   "seasons": [],
+   "votes": {
+    "weekly": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "hour": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "half": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "mini": {
+     "scotty": 0,
+     "shelby": 0
+    }
+   },
+   "addedAt": "2026-12-02T04:12:20.209Z"
+  },
+  {
    "id": "trinkets",
    "title": "Trinkets",
    "runtime": 30,

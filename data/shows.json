@@ -4292,7 +4292,7 @@
   {
    "id": "american-vandal",
    "title": "American Vandal",
-   "runtime": 60,
+   "runtime": 30,
    "format": "series",
    "franchise": null,
    "universe": null,
@@ -4353,7 +4353,8 @@
      "shelby": 0
     }
    },
-   "nextAirDate": null
+   "nextAirDate": null,
+   "runtimeByHand": true
   },
   {
    "id": "america-s-secret-slang",
@@ -14269,7 +14270,7 @@
   {
    "id": "brooklyn-nine-nine",
    "title": "Brooklyn Nine-Nine",
-   "runtime": 60,
+   "runtime": 30,
    "format": "series",
    "franchise": null,
    "universe": null,
@@ -14403,7 +14404,8 @@
      "shelby": 0
     }
    },
-   "nextAirDate": null
+   "nextAirDate": null,
+   "runtimeByHand": true
   },
   {
    "id": "brothers",
@@ -18336,7 +18338,7 @@
   {
    "id": "comedy-central-roasts",
    "title": "Comedy Central Roasts",
-   "runtime": 60,
+   "runtime": 30,
    "format": "anthology",
    "franchise": null,
    "universe": null,
@@ -18414,7 +18416,8 @@
      "shelby": 0
     }
    },
-   "nextAirDate": null
+   "nextAirDate": null,
+   "runtimeByHand": true
   },
   {
    "id": "community",
@@ -19509,7 +19512,7 @@
   {
    "id": "crazy-ex-girlfriend",
    "title": "Crazy Ex-Girlfriend",
-   "runtime": 60,
+   "runtime": 30,
    "format": "series",
    "franchise": null,
    "universe": null,
@@ -19591,7 +19594,8 @@
      "shelby": 0
     }
    },
-   "nextAirDate": null
+   "nextAirDate": null,
+   "runtimeByHand": true
   },
   {
    "id": "criminal-minds",
@@ -21936,7 +21940,7 @@
   {
    "id": "dave",
    "title": "Dave",
-   "runtime": 60,
+   "runtime": 30,
    "format": "series",
    "franchise": null,
    "universe": null,
@@ -22020,7 +22024,8 @@
      "shelby": 0
     }
    },
-   "nextAirDate": null
+   "nextAirDate": null,
+   "runtimeByHand": true
   },
   {
    "id": "dawson-s-creek",
@@ -33080,7 +33085,7 @@
   {
    "id": "friends",
    "title": "Friends",
-   "runtime": 60,
+   "runtime": 30,
    "format": "series",
    "franchise": null,
    "universe": null,
@@ -33230,7 +33235,8 @@
      "shelby": 0
     }
    },
-   "nextAirDate": null
+   "nextAirDate": null,
+   "runtimeByHand": true
   },
   {
    "id": "friends-from-college",
@@ -33741,7 +33747,7 @@
   {
    "id": "full-monty",
    "title": "The Full Monty",
-   "runtime": 60,
+   "runtime": 30,
    "format": "mini",
    "franchise": "Movie",
    "universe": null,
@@ -33789,7 +33795,8 @@
      "shelby": 0
     }
    },
-   "nextAirDate": null
+   "nextAirDate": null,
+   "runtimeByHand": true
   },
   {
    "id": "furious",
@@ -35733,7 +35740,7 @@
   {
    "id": "girls",
    "title": "Girls",
-   "runtime": 60,
+   "runtime": 30,
    "format": "series",
    "franchise": null,
    "universe": null,
@@ -35842,7 +35849,8 @@
      "shelby": 0
     }
    },
-   "nextAirDate": null
+   "nextAirDate": null,
+   "runtimeByHand": true
   },
   {
    "id": "girls5eva",
@@ -36035,7 +36043,7 @@
   {
    "id": "glow",
    "title": "GLOW",
-   "runtime": 60,
+   "runtime": 30,
    "format": "series",
    "franchise": null,
    "universe": null,
@@ -36099,7 +36107,8 @@
      "shelby": 0
     }
    },
-   "nextAirDate": null
+   "nextAirDate": null,
+   "runtimeByHand": true
   },
   {
    "id": "godless",
@@ -38856,7 +38865,7 @@
   {
    "id": "hacks",
    "title": "Hacks",
-   "runtime": 60,
+   "runtime": 30,
    "format": "series",
    "franchise": null,
    "universe": null,
@@ -38951,7 +38960,8 @@
      "shelby": 0
     }
    },
-   "nextAirDate": null
+   "nextAirDate": null,
+   "runtimeByHand": true
   },
   {
    "id": "half-man",

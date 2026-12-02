@@ -8977,7 +8977,7 @@
   {
    "id": "beef",
    "title": "BEEF",
-   "runtime": 60,
+   "runtime": 30,
    "format": "series",
    "franchise": null,
    "universe": null,
@@ -9033,7 +9033,8 @@
      "shelby": 0
     }
    },
-   "nextAirDate": null
+   "nextAirDate": null,
+   "runtimeByHand": true
   },
   {
    "id": "behind-her-eyes",
@@ -28183,8 +28184,8 @@
      "shelby": 0
     },
     "half": {
-     "scotty": 290,
-     "shelby": 650
+     "scotty": 0,
+     "shelby": 0
     },
     "mini": {
      "scotty": 0,

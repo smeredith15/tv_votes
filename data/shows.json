@@ -50312,7 +50312,7 @@
      "shelby": 0
     },
     "half": {
-     "scotty": 5,
+     "scotty": 0,
      "shelby": 0
     },
     "mini": {
@@ -58189,7 +58189,7 @@
   {
    "id": "margo-s-got-money-troubles",
    "title": "Margo's Got Money Troubles",
-   "runtime": 60,
+   "runtime": 30,
    "format": "series",
    "franchise": null,
    "universe": null,
@@ -58237,7 +58237,8 @@
      "shelby": 0
     }
    },
-   "nextAirDate": null
+   "nextAirDate": null,
+   "runtimeByHand": true
   },
   {
    "id": "married-with-children",

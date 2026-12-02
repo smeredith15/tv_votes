@@ -2284,6 +2284,106 @@
    "runtimeSeason": 1
   },
   {
+   "id": "adults",
+   "title": "Adults",
+   "runtime": 30,
+   "format": "series",
+   "franchise": null,
+   "universe": null,
+   "status": "returning",
+   "nextAirDate": null,
+   "tmdbId": 260458,
+   "poster": "/h8GrwttOjjQEoQJ72W9ugkyIVaB.jpg",
+   "providers": [
+    {
+     "name": "Disney Plus",
+     "type": "flatrate",
+     "logo": "/5eZ872CghnHFLB1j8grszbrx0dx.png"
+    },
+    {
+     "name": "Hulu",
+     "type": "flatrate",
+     "logo": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
+    },
+    {
+     "name": "fuboTV",
+     "type": "flatrate",
+     "logo": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
+    },
+    {
+     "name": "YouTube TV",
+     "type": "flatrate",
+     "logo": "/48bVXEIyCLSL9pZUQ7gB9ToyWto.png"
+    },
+    {
+     "name": "FXNow",
+     "type": "flatrate",
+     "logo": "/a7ZF6Ng3d6KDMylLUMH1OjAeTqW.png"
+    },
+    {
+     "name": "Amazon Video",
+     "type": "buy",
+     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+    },
+    {
+     "name": "Apple TV Store",
+     "type": "buy",
+     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+    },
+    {
+     "name": "Google Play Movies",
+     "type": "buy",
+     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+    },
+    {
+     "name": "Fandango At Home",
+     "type": "buy",
+     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+    }
+   ],
+   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "seasons": [
+    {
+     "number": 1,
+     "name": "Season 1",
+     "episodes": 9,
+     "aired": 9,
+     "airDate": "2025-05-28",
+     "watched": false
+    },
+    {
+     "number": 2,
+     "name": "Season 2",
+     "episodes": 8,
+     "aired": 8,
+     "airDate": "2026-08-27",
+     "watched": false
+    }
+   ],
+   "votes": {
+    "weekly": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "hour": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "half": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "mini": {
+     "scotty": 0,
+     "shelby": 0
+    }
+   },
+   "addedAt": "2026-12-02T06:22:03.052Z",
+   "runtimeMinutes": 26,
+   "runtimeFrom": "episodes",
+   "runtimeSeason": 2
+  },
+  {
    "id": "adventure-time",
    "title": "Adventure Time",
    "runtime": 30,
@@ -3341,6 +3441,60 @@
    "runtimeMinutes": 43,
    "runtimeFrom": "episodes",
    "runtimeSeason": 5
+  },
+  {
+   "id": "alma-s-not-normal",
+   "title": "Alma's Not Normal",
+   "runtime": 30,
+   "format": "series",
+   "franchise": null,
+   "universe": null,
+   "status": "ended",
+   "nextAirDate": null,
+   "tmdbId": 106161,
+   "poster": "/9EUlK8ZHZCKSC8TLi5bXocHwBzc.jpg",
+   "providers": [],
+   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "seasons": [
+    {
+     "number": 1,
+     "name": "Series 1",
+     "episodes": 6,
+     "aired": 6,
+     "airDate": "2020-04-07",
+     "watched": false
+    },
+    {
+     "number": 2,
+     "name": "Series 2",
+     "episodes": 6,
+     "aired": 6,
+     "airDate": "2024-10-07",
+     "watched": false
+    }
+   ],
+   "votes": {
+    "weekly": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "hour": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "half": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "mini": {
+     "scotty": 0,
+     "shelby": 0
+    }
+   },
+   "addedAt": "2026-12-02T06:22:03.052Z",
+   "runtimeMinutes": 29.5,
+   "runtimeFrom": "episodes",
+   "runtimeSeason": 2
   },
   {
    "id": "altered-carbon",
@@ -4610,6 +4764,81 @@
    "runtimeSeason": 2
   },
   {
+   "id": "am-i-being-unreasonable",
+   "title": "Am I Being Unreasonable?",
+   "runtime": 30,
+   "format": "series",
+   "franchise": null,
+   "universe": null,
+   "status": "returning",
+   "nextAirDate": null,
+   "tmdbId": 209437,
+   "poster": "/mr0RwhGEKVRgmUC7RHnhlr0CIFa.jpg",
+   "providers": [
+    {
+     "name": "Hulu",
+     "type": "flatrate",
+     "logo": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
+    },
+    {
+     "name": "Amazon Video",
+     "type": "buy",
+     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+    },
+    {
+     "name": "Apple TV Store",
+     "type": "buy",
+     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+    },
+    {
+     "name": "Google Play Movies",
+     "type": "buy",
+     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+    }
+   ],
+   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "seasons": [
+    {
+     "number": 1,
+     "name": "Series 1",
+     "episodes": 6,
+     "aired": 6,
+     "airDate": "2022-09-23",
+     "watched": false
+    },
+    {
+     "number": 2,
+     "name": "Series 2",
+     "episodes": 6,
+     "aired": 6,
+     "airDate": "2025-02-05",
+     "watched": false
+    }
+   ],
+   "votes": {
+    "weekly": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "hour": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "half": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "mini": {
+     "scotty": 0,
+     "shelby": 0
+    }
+   },
+   "addedAt": "2026-12-02T06:22:03.052Z",
+   "runtimeMinutes": 28.5,
+   "runtimeFrom": "episodes",
+   "runtimeSeason": 2
+  },
+  {
    "id": "anatomy-of-a-scandal",
    "title": "Anatomy of a Scandal",
    "runtime": 60,
@@ -5036,6 +5265,60 @@
    "addedAt": "2026-09-11T00:00:00.000Z",
    "nextAirDate": null,
    "runtimeMinutes": 52.5,
+   "runtimeFrom": "episodes",
+   "runtimeSeason": 2
+  },
+  {
+   "id": "andy-richter-controls-the-universe",
+   "title": "Andy Richter Controls the Universe",
+   "runtime": 30,
+   "format": "series",
+   "franchise": null,
+   "universe": null,
+   "status": "ended",
+   "nextAirDate": null,
+   "tmdbId": 1460,
+   "poster": "/8z1dMYyN40EKemSxxXfVWhZAy1b.jpg",
+   "providers": [],
+   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "seasons": [
+    {
+     "number": 1,
+     "name": "Season 1",
+     "episodes": 6,
+     "aired": 6,
+     "airDate": "2002-03-19",
+     "watched": false
+    },
+    {
+     "number": 2,
+     "name": "Season 2",
+     "episodes": 13,
+     "aired": 13,
+     "airDate": "2002-12-01",
+     "watched": false
+    }
+   ],
+   "votes": {
+    "weekly": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "hour": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "half": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "mini": {
+     "scotty": 0,
+     "shelby": 0
+    }
+   },
+   "addedAt": "2026-12-02T06:22:03.052Z",
+   "runtimeMinutes": 22,
    "runtimeFrom": "episodes",
    "runtimeSeason": 2
   },
@@ -7667,6 +7950,140 @@
    "runtimeSeason": 2
   },
   {
+   "id": "bad-education",
+   "title": "Bad Education",
+   "runtime": 30,
+   "format": "series",
+   "franchise": null,
+   "universe": null,
+   "status": "ended",
+   "nextAirDate": null,
+   "tmdbId": 58460,
+   "poster": "/xakwzUwWvGSViFdBqznQ6JwAq9T.jpg",
+   "providers": [
+    {
+     "name": "Amazon Prime Video",
+     "type": "flatrate",
+     "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+    },
+    {
+     "name": "Britbox Apple TV channel",
+     "type": "flatrate",
+     "logo": "/r5LXOt96llVEmgwAQeheJuxUaMR.png"
+    },
+    {
+     "name": "BritBox",
+     "type": "flatrate",
+     "logo": "/eZeWGG6DDIi4Kmu1z9RfTeZtqZX.png"
+    },
+    {
+     "name": "BritBox Amazon Channel",
+     "type": "flatrate",
+     "logo": "/dneArfNvYnCY0LQwDs6n0wVLpPh.png"
+    },
+    {
+     "name": "Amazon Prime Video with Ads",
+     "type": "flatrate",
+     "logo": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
+    },
+    {
+     "name": "The Roku Channel",
+     "type": "ads",
+     "logo": "/b7uhrYJtAe7b1ieJGg705vTbwrX.png"
+    },
+    {
+     "name": "Pluto TV",
+     "type": "ads",
+     "logo": "/fN4czqaMQNLeF6sSSIjGbAWzvwK.png"
+    },
+    {
+     "name": "Amazon Prime Video Free with Ads",
+     "type": "ads",
+     "logo": "/fuVBtr57kxnYzOILZ38xqSmBeyR.png"
+    },
+    {
+     "name": "Tubi TV",
+     "type": "ads",
+     "logo": "/9dEuvA8wg5TSeFBZlPxSVxFdimJ.png"
+    },
+    {
+     "name": "Amazon MX Player",
+     "type": "ads",
+     "logo": "/46U3TOB3PhVDjA7qaFOuYSaGMiq.png"
+    },
+    {
+     "name": "Amazon Video",
+     "type": "buy",
+     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+    }
+   ],
+   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "seasons": [
+    {
+     "number": 1,
+     "name": "Series 1",
+     "episodes": 6,
+     "aired": 6,
+     "airDate": "2012-08-14",
+     "watched": false
+    },
+    {
+     "number": 2,
+     "name": "Series 2",
+     "episodes": 6,
+     "aired": 6,
+     "airDate": "2013-09-03",
+     "watched": false
+    },
+    {
+     "number": 3,
+     "name": "Series 3",
+     "episodes": 6,
+     "aired": 6,
+     "airDate": "2014-09-16",
+     "watched": false
+    },
+    {
+     "number": 4,
+     "name": "Series 4",
+     "episodes": 6,
+     "aired": 6,
+     "airDate": "2023-01-15",
+     "watched": false
+    },
+    {
+     "number": 5,
+     "name": "Series 5",
+     "episodes": 6,
+     "aired": 6,
+     "airDate": "2024-01-14",
+     "watched": false
+    }
+   ],
+   "votes": {
+    "weekly": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "hour": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "half": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "mini": {
+     "scotty": 0,
+     "shelby": 0
+    }
+   },
+   "addedAt": "2026-12-02T06:22:03.052Z",
+   "runtimeMinutes": 29,
+   "runtimeFrom": "episodes",
+   "runtimeSeason": 5
+  },
+  {
    "id": "bad-monkey",
    "title": "Bad Monkey",
    "runtime": 60,
@@ -8250,6 +8667,134 @@
    "runtimeMinutes": 50.5,
    "runtimeFrom": "episodes",
    "runtimeSeason": 4
+  },
+  {
+   "id": "barney-miller",
+   "title": "Barney Miller",
+   "runtime": 30,
+   "format": "series",
+   "franchise": null,
+   "universe": null,
+   "status": "ended",
+   "nextAirDate": null,
+   "tmdbId": 3253,
+   "poster": "/wfrcuXAlgbPyUenIbCONhICH23h.jpg",
+   "providers": [
+    {
+     "name": "Philo",
+     "type": "flatrate",
+     "logo": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png"
+    },
+    {
+     "name": "Tubi TV",
+     "type": "ads",
+     "logo": "/9dEuvA8wg5TSeFBZlPxSVxFdimJ.png"
+    },
+    {
+     "name": "Amazon Video",
+     "type": "buy",
+     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+    },
+    {
+     "name": "Apple TV Store",
+     "type": "buy",
+     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+    },
+    {
+     "name": "Fandango At Home",
+     "type": "buy",
+     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+    }
+   ],
+   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "seasons": [
+    {
+     "number": 1,
+     "name": "Season 1",
+     "episodes": 13,
+     "aired": 13,
+     "airDate": "1975-01-23",
+     "watched": false
+    },
+    {
+     "number": 2,
+     "name": "Season 2",
+     "episodes": 22,
+     "aired": 22,
+     "airDate": "1975-09-11",
+     "watched": false
+    },
+    {
+     "number": 3,
+     "name": "Season 3",
+     "episodes": 22,
+     "aired": 22,
+     "airDate": "1976-09-23",
+     "watched": false
+    },
+    {
+     "number": 4,
+     "name": "Season 4",
+     "episodes": 23,
+     "aired": 23,
+     "airDate": "1977-09-15",
+     "watched": false
+    },
+    {
+     "number": 5,
+     "name": "Season 5",
+     "episodes": 24,
+     "aired": 24,
+     "airDate": "1978-09-14",
+     "watched": false
+    },
+    {
+     "number": 6,
+     "name": "Season 6",
+     "episodes": 22,
+     "aired": 22,
+     "airDate": "1979-09-13",
+     "watched": false
+    },
+    {
+     "number": 7,
+     "name": "Season 7",
+     "episodes": 22,
+     "aired": 22,
+     "airDate": "1980-10-30",
+     "watched": false
+    },
+    {
+     "number": 8,
+     "name": "Season 8",
+     "episodes": 22,
+     "aired": 22,
+     "airDate": "1981-10-29",
+     "watched": false
+    }
+   ],
+   "votes": {
+    "weekly": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "hour": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "half": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "mini": {
+     "scotty": 0,
+     "shelby": 0
+    }
+   },
+   "addedAt": "2026-12-02T06:22:03.052Z",
+   "runtimeMinutes": 30,
+   "runtimeFrom": "episodes",
+   "runtimeSeason": 8
   },
   {
    "id": "baroness-von-sketch-show",
@@ -9223,6 +9768,163 @@
    "runtimeSeason": 1
   },
   {
+   "id": "beavis-and-butt-head",
+   "title": "Beavis and Butt-Head",
+   "runtime": 30,
+   "format": "series",
+   "franchise": null,
+   "universe": null,
+   "status": "ended",
+   "nextAirDate": null,
+   "tmdbId": 13943,
+   "poster": "/8BwmD9hMsfUHTAAsVephjJS8pIF.jpg",
+   "providers": [
+    {
+     "name": "Paramount Plus Premium",
+     "type": "flatrate",
+     "logo": "/4N4BMd0Mm0kHAmF7RZgL5lW3cwc.png"
+    },
+    {
+     "name": "Paramount Plus Essential",
+     "type": "flatrate",
+     "logo": "/uPWQPyF4nqwtfPNmGcFcenU57HG.png"
+    },
+    {
+     "name": "Paramount Plus Apple TV channel",
+     "type": "flatrate",
+     "logo": "/xu4LyKTwasTbta1Z0qWtZG48yZ3.png"
+    },
+    {
+     "name": "Paramount+ Amazon Channel",
+     "type": "flatrate",
+     "logo": "/bxX0YVOCY7bI85BKRlJAAQ2EjUR.png"
+    },
+    {
+     "name": "Paramount+ Roku Premium Channel",
+     "type": "flatrate",
+     "logo": "/tnZCMxbcKdxuVmjxefyXCaip7q3.png"
+    },
+    {
+     "name": "Hoopla",
+     "type": "free",
+     "logo": "/gtjNBzAoGgUtYzt0UKXmwG34WWL.png"
+    },
+    {
+     "name": "Pluto TV",
+     "type": "ads",
+     "logo": "/fN4czqaMQNLeF6sSSIjGbAWzvwK.png"
+    },
+    {
+     "name": "Amazon Video",
+     "type": "buy",
+     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+    },
+    {
+     "name": "Apple TV Store",
+     "type": "buy",
+     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+    },
+    {
+     "name": "Google Play Movies",
+     "type": "buy",
+     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+    },
+    {
+     "name": "Fandango At Home",
+     "type": "buy",
+     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+    }
+   ],
+   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "seasons": [
+    {
+     "number": 1,
+     "name": "Season 1",
+     "episodes": 3,
+     "aired": 3,
+     "airDate": "1993-03-08",
+     "watched": false
+    },
+    {
+     "number": 2,
+     "name": "Season 2",
+     "episodes": 26,
+     "aired": 26,
+     "airDate": "1993-05-17",
+     "watched": false
+    },
+    {
+     "number": 3,
+     "name": "Season 3",
+     "episodes": 28,
+     "aired": 28,
+     "airDate": "1993-09-06",
+     "watched": false
+    },
+    {
+     "number": 4,
+     "name": "Season 4",
+     "episodes": 32,
+     "aired": 32,
+     "airDate": "1994-03-14",
+     "watched": false
+    },
+    {
+     "number": 5,
+     "name": "Season 5",
+     "episodes": 50,
+     "aired": 50,
+     "airDate": "1994-10-31",
+     "watched": false
+    },
+    {
+     "number": 6,
+     "name": "Season 6",
+     "episodes": 20,
+     "aired": 20,
+     "airDate": "1995-10-31",
+     "watched": false
+    },
+    {
+     "number": 7,
+     "name": "Season 7",
+     "episodes": 40,
+     "aired": 40,
+     "airDate": "1997-01-26",
+     "watched": false
+    },
+    {
+     "number": 8,
+     "name": "Season 8",
+     "episodes": 22,
+     "aired": 22,
+     "airDate": "2011-10-27",
+     "watched": false
+    }
+   ],
+   "votes": {
+    "weekly": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "hour": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "half": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "mini": {
+     "scotty": 0,
+     "shelby": 0
+    }
+   },
+   "addedAt": "2026-12-02T06:22:03.052Z",
+   "runtimeMinutes": 20,
+   "runtimeFrom": "listed"
+  },
+  {
    "id": "beckham",
    "title": "Beckham",
    "runtime": 60,
@@ -9554,6 +10256,73 @@
    "addedAt": "2026-10-11T23:44:21.250Z",
    "nextAirDate": null,
    "runtimeMinutes": 39.5,
+   "runtimeFrom": "episodes",
+   "runtimeSeason": 1
+  },
+  {
+   "id": "ben-stiller-show",
+   "title": "The Ben Stiller Show",
+   "runtime": 30,
+   "format": "series",
+   "franchise": null,
+   "universe": null,
+   "status": "ended",
+   "nextAirDate": null,
+   "tmdbId": 737,
+   "poster": "/lgsHboWgf2AOYpZSNjspZ0dv0xa.jpg",
+   "providers": [
+    {
+     "name": "Amazon Video",
+     "type": "buy",
+     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+    },
+    {
+     "name": "Apple TV Store",
+     "type": "buy",
+     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+    },
+    {
+     "name": "Google Play Movies",
+     "type": "buy",
+     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+    },
+    {
+     "name": "Fandango At Home",
+     "type": "buy",
+     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+    }
+   ],
+   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "seasons": [
+    {
+     "number": 1,
+     "name": "Season 1",
+     "episodes": 13,
+     "aired": 13,
+     "airDate": "1992-09-27",
+     "watched": false
+    }
+   ],
+   "votes": {
+    "weekly": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "hour": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "half": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "mini": {
+     "scotty": 0,
+     "shelby": 0
+    }
+   },
+   "addedAt": "2026-12-02T06:22:03.052Z",
+   "runtimeMinutes": 30,
    "runtimeFrom": "episodes",
    "runtimeSeason": 1
   },
@@ -10011,6 +10780,91 @@
    "runtimeSeason": 5
   },
   {
+   "id": "betty",
+   "title": "Betty",
+   "runtime": 30,
+   "format": "series",
+   "franchise": null,
+   "universe": null,
+   "status": "ended",
+   "nextAirDate": null,
+   "tmdbId": 95170,
+   "poster": "/ui9Ii7dKaEZBl0N0bSGBY9wH26k.jpg",
+   "providers": [
+    {
+     "name": "HBO Max Amazon Channel",
+     "type": "flatrate",
+     "logo": "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png"
+    },
+    {
+     "name": "HBO Max",
+     "type": "flatrate",
+     "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
+    },
+    {
+     "name": "Amazon Video",
+     "type": "buy",
+     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+    },
+    {
+     "name": "Apple TV Store",
+     "type": "buy",
+     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+    },
+    {
+     "name": "Google Play Movies",
+     "type": "buy",
+     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+    },
+    {
+     "name": "Fandango At Home",
+     "type": "buy",
+     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+    }
+   ],
+   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "seasons": [
+    {
+     "number": 1,
+     "name": "Season 1",
+     "episodes": 6,
+     "aired": 6,
+     "airDate": "2020-04-30",
+     "watched": false
+    },
+    {
+     "number": 2,
+     "name": "Season 2",
+     "episodes": 6,
+     "aired": 6,
+     "airDate": "2021-06-11",
+     "watched": false
+    }
+   ],
+   "votes": {
+    "weekly": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "hour": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "half": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "mini": {
+     "scotty": 0,
+     "shelby": 0
+    }
+   },
+   "addedAt": "2026-12-02T06:22:03.052Z",
+   "runtimeMinutes": 29.5,
+   "runtimeFrom": "episodes",
+   "runtimeSeason": 2
+  },
+  {
    "id": "big-bang-theory",
    "title": "The Big Bang Theory",
    "runtime": 30,
@@ -10183,6 +11037,84 @@
    "runtimeMinutes": 20.5,
    "runtimeFrom": "episodes",
    "runtimeSeason": 12
+  },
+  {
+   "id": "big-boys",
+   "title": "Big Boys",
+   "runtime": 30,
+   "format": "series",
+   "franchise": null,
+   "universe": null,
+   "status": "ended",
+   "nextAirDate": null,
+   "tmdbId": 202851,
+   "poster": "/wByI6Yg7Jtofb6H9xFlzk8w4IrQ.jpg",
+   "providers": [
+    {
+     "name": "Hulu",
+     "type": "flatrate",
+     "logo": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
+    },
+    {
+     "name": "Amazon Video",
+     "type": "buy",
+     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+    },
+    {
+     "name": "Apple TV Store",
+     "type": "buy",
+     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+    }
+   ],
+   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "seasons": [
+    {
+     "number": 1,
+     "name": "Series 1",
+     "episodes": 6,
+     "aired": 6,
+     "airDate": "2022-05-26",
+     "watched": false
+    },
+    {
+     "number": 2,
+     "name": "Series 2",
+     "episodes": 6,
+     "aired": 6,
+     "airDate": "2024-01-13",
+     "watched": false
+    },
+    {
+     "number": 3,
+     "name": "Series 3",
+     "episodes": 6,
+     "aired": 6,
+     "airDate": "2025-02-09",
+     "watched": false
+    }
+   ],
+   "votes": {
+    "weekly": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "hour": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "half": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "mini": {
+     "scotty": 0,
+     "shelby": 0
+    }
+   },
+   "addedAt": "2026-12-02T06:22:03.052Z",
+   "runtimeMinutes": 25,
+   "runtimeFrom": "episodes",
+   "runtimeSeason": 3
   },
   {
    "id": "big-conn",
@@ -10850,6 +11782,132 @@
    "runtimeSeason": 5
   },
   {
+   "id": "blackadder",
+   "title": "Blackadder",
+   "runtime": 30,
+   "format": "series",
+   "franchise": null,
+   "universe": null,
+   "status": "ended",
+   "nextAirDate": null,
+   "tmdbId": 7246,
+   "poster": "/y3rXOeklqhZ7BTBveW5WLJqyjgU.jpg",
+   "providers": [
+    {
+     "name": "Amazon Prime Video",
+     "type": "flatrate",
+     "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+    },
+    {
+     "name": "Peacock Premium",
+     "type": "flatrate",
+     "logo": "/a1UIdq5BrkcAxnxcUhFsNbXnxeu.png"
+    },
+    {
+     "name": "Britbox Apple TV channel",
+     "type": "flatrate",
+     "logo": "/r5LXOt96llVEmgwAQeheJuxUaMR.png"
+    },
+    {
+     "name": "BritBox",
+     "type": "flatrate",
+     "logo": "/eZeWGG6DDIi4Kmu1z9RfTeZtqZX.png"
+    },
+    {
+     "name": "BritBox Amazon Channel",
+     "type": "flatrate",
+     "logo": "/dneArfNvYnCY0LQwDs6n0wVLpPh.png"
+    },
+    {
+     "name": "Amazon Prime Video with Ads",
+     "type": "flatrate",
+     "logo": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
+    },
+    {
+     "name": "Peacock Premium Plus",
+     "type": "flatrate",
+     "logo": "/yrEwyMzEKdqAoGhaWUARtIxByol.png"
+    },
+    {
+     "name": "The Roku Channel",
+     "type": "ads",
+     "logo": "/b7uhrYJtAe7b1ieJGg705vTbwrX.png"
+    },
+    {
+     "name": "Amazon Video",
+     "type": "buy",
+     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+    },
+    {
+     "name": "Apple TV Store",
+     "type": "buy",
+     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+    },
+    {
+     "name": "Fandango At Home",
+     "type": "buy",
+     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+    }
+   ],
+   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "seasons": [
+    {
+     "number": 1,
+     "name": "The Black Adder",
+     "episodes": 6,
+     "aired": 6,
+     "airDate": "1983-06-15",
+     "watched": false
+    },
+    {
+     "number": 2,
+     "name": "Blackadder II",
+     "episodes": 6,
+     "aired": 6,
+     "airDate": "1986-01-09",
+     "watched": false
+    },
+    {
+     "number": 3,
+     "name": "Blackadder the Third",
+     "episodes": 6,
+     "aired": 6,
+     "airDate": "1987-09-17",
+     "watched": false
+    },
+    {
+     "number": 4,
+     "name": "Blackadder Goes Forth",
+     "episodes": 6,
+     "aired": 6,
+     "airDate": "1989-09-28",
+     "watched": false
+    }
+   ],
+   "votes": {
+    "weekly": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "hour": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "half": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "mini": {
+     "scotty": 0,
+     "shelby": 0
+    }
+   },
+   "addedAt": "2026-12-02T06:22:03.052Z",
+   "runtimeMinutes": 29,
+   "runtimeFrom": "episodes",
+   "runtimeSeason": 4
+  },
+  {
    "id": "black-bird",
    "title": "Black Bird",
    "runtime": 60,
@@ -10904,6 +11962,104 @@
    "runtimeMinutes": 61,
    "runtimeFrom": "episodes",
    "runtimeSeason": 1
+  },
+  {
+   "id": "black-books",
+   "title": "Black Books",
+   "runtime": 30,
+   "format": "series",
+   "franchise": null,
+   "universe": null,
+   "status": "ended",
+   "nextAirDate": null,
+   "tmdbId": 903,
+   "poster": "/ckI73m4GOBEstI46n1aw4iY3Cys.jpg",
+   "providers": [
+    {
+     "name": "fuboTV",
+     "type": "flatrate",
+     "logo": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
+    },
+    {
+     "name": "Fawesome",
+     "type": "free",
+     "logo": "/dNF4vWhF3TduWvOyfVxEyTqSNRl.png"
+    },
+    {
+     "name": "The Roku Channel",
+     "type": "ads",
+     "logo": "/b7uhrYJtAe7b1ieJGg705vTbwrX.png"
+    },
+    {
+     "name": "Plex",
+     "type": "ads",
+     "logo": "/blAEhvx3XX8sV0fFVFk88FFjubs.png"
+    },
+    {
+     "name": "Amazon Prime Video Free with Ads",
+     "type": "ads",
+     "logo": "/fuVBtr57kxnYzOILZ38xqSmBeyR.png"
+    },
+    {
+     "name": "Tubi TV",
+     "type": "ads",
+     "logo": "/9dEuvA8wg5TSeFBZlPxSVxFdimJ.png"
+    },
+    {
+     "name": "Amazon MX Player",
+     "type": "ads",
+     "logo": "/46U3TOB3PhVDjA7qaFOuYSaGMiq.png"
+    }
+   ],
+   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "seasons": [
+    {
+     "number": 1,
+     "name": "Season 1",
+     "episodes": 6,
+     "aired": 6,
+     "airDate": "2000-09-29",
+     "watched": false
+    },
+    {
+     "number": 2,
+     "name": "Season 2",
+     "episodes": 6,
+     "aired": 6,
+     "airDate": "2002-03-01",
+     "watched": false
+    },
+    {
+     "number": 3,
+     "name": "Season 3",
+     "episodes": 6,
+     "aired": 6,
+     "airDate": "2004-03-11",
+     "watched": false
+    }
+   ],
+   "votes": {
+    "weekly": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "hour": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "half": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "mini": {
+     "scotty": 0,
+     "shelby": 0
+    }
+   },
+   "addedAt": "2026-12-02T06:22:03.052Z",
+   "runtimeMinutes": 24,
+   "runtimeFrom": "episodes",
+   "runtimeSeason": 3
   },
   {
    "id": "black-cake",
@@ -11522,6 +12678,93 @@
    "runtimeSeason": 10
   },
   {
+   "id": "blacklist-redemption",
+   "title": "The Blacklist: Redemption",
+   "runtime": 60,
+   "format": "series",
+   "franchise": null,
+   "universe": null,
+   "status": "ended",
+   "nextAirDate": null,
+   "tmdbId": 68018,
+   "poster": "/cEyPdB8KFolsfhXJYZHI9fIV86H.jpg",
+   "providers": [
+    {
+     "name": "Howdy Amazon Channel",
+     "type": "flatrate",
+     "logo": "/dI7GHS1st3jWH8eW21x5YnJdUFN.png"
+    },
+    {
+     "name": "The CW",
+     "type": "free",
+     "logo": "/6fcYLKQIjGnrswtH7WxjjoSiyy3.png"
+    },
+    {
+     "name": "The Roku Channel",
+     "type": "ads",
+     "logo": "/b7uhrYJtAe7b1ieJGg705vTbwrX.png"
+    },
+    {
+     "name": "Tubi TV",
+     "type": "ads",
+     "logo": "/9dEuvA8wg5TSeFBZlPxSVxFdimJ.png"
+    },
+    {
+     "name": "Amazon Video",
+     "type": "buy",
+     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+    },
+    {
+     "name": "Apple TV Store",
+     "type": "buy",
+     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+    },
+    {
+     "name": "Google Play Movies",
+     "type": "buy",
+     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+    },
+    {
+     "name": "Fandango At Home",
+     "type": "buy",
+     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+    }
+   ],
+   "providersUpdated": "2026-11-30T19:57:03.863Z",
+   "seasons": [
+    {
+     "number": 1,
+     "name": "Season 1",
+     "episodes": 8,
+     "aired": 8,
+     "airDate": "2017-02-23",
+     "watched": false
+    }
+   ],
+   "votes": {
+    "weekly": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "hour": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "half": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "mini": {
+     "scotty": 0,
+     "shelby": 0
+    }
+   },
+   "addedAt": "2026-09-12T02:22:21.472Z",
+   "runtimeMinutes": 42,
+   "runtimeFrom": "episodes",
+   "runtimeSeason": 1
+  },
+  {
    "id": "black-mirror",
    "title": "Black Mirror",
    "runtime": 60,
@@ -11826,93 +13069,6 @@
    "runtimeMinutes": 56,
    "runtimeFrom": "episodes",
    "runtimeSeason": 4
-  },
-  {
-   "id": "blacklist-redemption",
-   "title": "The Blacklist: Redemption",
-   "runtime": 60,
-   "format": "series",
-   "franchise": null,
-   "universe": null,
-   "status": "ended",
-   "nextAirDate": null,
-   "tmdbId": 68018,
-   "poster": "/cEyPdB8KFolsfhXJYZHI9fIV86H.jpg",
-   "providers": [
-    {
-     "name": "Howdy Amazon Channel",
-     "type": "flatrate",
-     "logo": "/dI7GHS1st3jWH8eW21x5YnJdUFN.png"
-    },
-    {
-     "name": "The CW",
-     "type": "free",
-     "logo": "/6fcYLKQIjGnrswtH7WxjjoSiyy3.png"
-    },
-    {
-     "name": "The Roku Channel",
-     "type": "ads",
-     "logo": "/b7uhrYJtAe7b1ieJGg705vTbwrX.png"
-    },
-    {
-     "name": "Tubi TV",
-     "type": "ads",
-     "logo": "/9dEuvA8wg5TSeFBZlPxSVxFdimJ.png"
-    },
-    {
-     "name": "Amazon Video",
-     "type": "buy",
-     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
-    },
-    {
-     "name": "Apple TV Store",
-     "type": "buy",
-     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
-    },
-    {
-     "name": "Google Play Movies",
-     "type": "buy",
-     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
-    },
-    {
-     "name": "Fandango At Home",
-     "type": "buy",
-     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
-    }
-   ],
-   "providersUpdated": "2026-11-30T19:57:03.863Z",
-   "seasons": [
-    {
-     "number": 1,
-     "name": "Season 1",
-     "episodes": 8,
-     "aired": 8,
-     "airDate": "2017-02-23",
-     "watched": false
-    }
-   ],
-   "votes": {
-    "weekly": {
-     "scotty": 0,
-     "shelby": 0
-    },
-    "hour": {
-     "scotty": 0,
-     "shelby": 0
-    },
-    "half": {
-     "scotty": 0,
-     "shelby": 0
-    },
-    "mini": {
-     "scotty": 0,
-     "shelby": 0
-    }
-   },
-   "addedAt": "2026-09-12T02:22:21.472Z",
-   "runtimeMinutes": 42,
-   "runtimeFrom": "episodes",
-   "runtimeSeason": 1
   },
   {
    "id": "blade-runner-2099",
@@ -12309,6 +13465,117 @@
    "runtimeMinutes": 57.5,
    "runtimeFrom": "episodes",
    "runtimeSeason": 5
+  },
+  {
+   "id": "bob-newhart-show",
+   "title": "The Bob Newhart Show",
+   "runtime": 30,
+   "format": "series",
+   "franchise": null,
+   "universe": null,
+   "status": "ended",
+   "nextAirDate": null,
+   "tmdbId": 1974,
+   "poster": "/kQ9XpyvsW76gIwQxJ5GdXsYbF5N.jpg",
+   "providers": [
+    {
+     "name": "Amazon Prime Video",
+     "type": "flatrate",
+     "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+    },
+    {
+     "name": "Amazon Prime Video with Ads",
+     "type": "flatrate",
+     "logo": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
+    },
+    {
+     "name": "Amazon Video",
+     "type": "buy",
+     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+    },
+    {
+     "name": "Apple TV Store",
+     "type": "buy",
+     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+    },
+    {
+     "name": "Fandango At Home",
+     "type": "buy",
+     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+    }
+   ],
+   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "seasons": [
+    {
+     "number": 1,
+     "name": "Season 1",
+     "episodes": 24,
+     "aired": 24,
+     "airDate": "1972-09-16",
+     "watched": false
+    },
+    {
+     "number": 2,
+     "name": "Season 2",
+     "episodes": 24,
+     "aired": 24,
+     "airDate": "1973-09-15",
+     "watched": false
+    },
+    {
+     "number": 3,
+     "name": "Season 3",
+     "episodes": 24,
+     "aired": 24,
+     "airDate": "1974-09-14",
+     "watched": false
+    },
+    {
+     "number": 4,
+     "name": "Season 4",
+     "episodes": 24,
+     "aired": 24,
+     "airDate": "1975-09-13",
+     "watched": false
+    },
+    {
+     "number": 5,
+     "name": "Season 5",
+     "episodes": 24,
+     "aired": 24,
+     "airDate": "1976-09-25",
+     "watched": false
+    },
+    {
+     "number": 6,
+     "name": "Season 6",
+     "episodes": 22,
+     "aired": 22,
+     "airDate": "1977-09-24",
+     "watched": false
+    }
+   ],
+   "votes": {
+    "weekly": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "hour": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "half": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "mini": {
+     "scotty": 0,
+     "shelby": 0
+    }
+   },
+   "addedAt": "2026-12-02T06:22:03.052Z",
+   "runtimeMinutes": 25,
+   "runtimeFrom": "listed"
   },
   {
    "id": "bob-s-burgers",
@@ -17576,6 +18843,151 @@
    "runtimeSeason": 1
   },
   {
+   "id": "chewing-gum",
+   "title": "Chewing Gum",
+   "runtime": 30,
+   "format": "series",
+   "franchise": null,
+   "universe": null,
+   "status": "ended",
+   "nextAirDate": null,
+   "tmdbId": 64339,
+   "poster": "/g7K7IrHzfCMbvJDahkymKugyfuZ.jpg",
+   "providers": [
+    {
+     "name": "Amazon Prime Video",
+     "type": "flatrate",
+     "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+    },
+    {
+     "name": "Hulu",
+     "type": "flatrate",
+     "logo": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
+    },
+    {
+     "name": "HBO Max Amazon Channel",
+     "type": "flatrate",
+     "logo": "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png"
+    },
+    {
+     "name": "Peacock Premium",
+     "type": "flatrate",
+     "logo": "/a1UIdq5BrkcAxnxcUhFsNbXnxeu.png"
+    },
+    {
+     "name": "Britbox Apple TV channel",
+     "type": "flatrate",
+     "logo": "/r5LXOt96llVEmgwAQeheJuxUaMR.png"
+    },
+    {
+     "name": "BritBox",
+     "type": "flatrate",
+     "logo": "/eZeWGG6DDIi4Kmu1z9RfTeZtqZX.png"
+    },
+    {
+     "name": "BritBox Amazon Channel",
+     "type": "flatrate",
+     "logo": "/dneArfNvYnCY0LQwDs6n0wVLpPh.png"
+    },
+    {
+     "name": "HBO Max",
+     "type": "flatrate",
+     "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
+    },
+    {
+     "name": "Amazon Prime Video with Ads",
+     "type": "flatrate",
+     "logo": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
+    },
+    {
+     "name": "Peacock Premium Plus",
+     "type": "flatrate",
+     "logo": "/yrEwyMzEKdqAoGhaWUARtIxByol.png"
+    },
+    {
+     "name": "Hoopla",
+     "type": "free",
+     "logo": "/gtjNBzAoGgUtYzt0UKXmwG34WWL.png"
+    },
+    {
+     "name": "The Roku Channel",
+     "type": "ads",
+     "logo": "/b7uhrYJtAe7b1ieJGg705vTbwrX.png"
+    },
+    {
+     "name": "Amazon Prime Video Free with Ads",
+     "type": "ads",
+     "logo": "/fuVBtr57kxnYzOILZ38xqSmBeyR.png"
+    },
+    {
+     "name": "Tubi TV",
+     "type": "ads",
+     "logo": "/9dEuvA8wg5TSeFBZlPxSVxFdimJ.png"
+    },
+    {
+     "name": "Amazon MX Player",
+     "type": "ads",
+     "logo": "/46U3TOB3PhVDjA7qaFOuYSaGMiq.png"
+    },
+    {
+     "name": "Amazon Video",
+     "type": "buy",
+     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+    },
+    {
+     "name": "Apple TV Store",
+     "type": "buy",
+     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+    },
+    {
+     "name": "Google Play Movies",
+     "type": "buy",
+     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+    }
+   ],
+   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "seasons": [
+    {
+     "number": 1,
+     "name": "Season 1",
+     "episodes": 6,
+     "aired": 6,
+     "airDate": "2015-10-06",
+     "watched": false
+    },
+    {
+     "number": 2,
+     "name": "Season 2",
+     "episodes": 6,
+     "aired": 6,
+     "airDate": "2017-01-12",
+     "watched": false
+    }
+   ],
+   "votes": {
+    "weekly": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "hour": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "half": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "mini": {
+     "scotty": 0,
+     "shelby": 0
+    }
+   },
+   "addedAt": "2026-12-02T06:22:03.052Z",
+   "runtimeMinutes": 30,
+   "runtimeFrom": "episodes",
+   "runtimeSeason": 2
+  },
+  {
    "id": "chief-of-war",
    "title": "Chief of War",
    "runtime": 60,
@@ -18098,6 +19510,71 @@
      "shelby": 0
     }
    }
+  },
+  {
+   "id": "clone-high",
+   "title": "Clone High",
+   "runtime": 30,
+   "format": "series",
+   "franchise": null,
+   "universe": null,
+   "status": "ended",
+   "nextAirDate": null,
+   "tmdbId": 118546,
+   "poster": "/qM5L944slfDJUmc9v47ixxdeSUX.jpg",
+   "providers": [
+    {
+     "name": "HBO Max Amazon Channel",
+     "type": "flatrate",
+     "logo": "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png"
+    },
+    {
+     "name": "HBO Max",
+     "type": "flatrate",
+     "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
+    }
+   ],
+   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "seasons": [
+    {
+     "number": 1,
+     "name": "Season 1",
+     "episodes": 10,
+     "aired": 10,
+     "airDate": "2023-05-22",
+     "watched": false
+    },
+    {
+     "number": 2,
+     "name": "Season 2",
+     "episodes": 10,
+     "aired": 10,
+     "airDate": "2024-01-31",
+     "watched": false
+    }
+   ],
+   "votes": {
+    "weekly": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "hour": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "half": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "mini": {
+     "scotty": 0,
+     "shelby": 0
+    }
+   },
+   "addedAt": "2026-12-02T06:22:03.052Z",
+   "runtimeMinutes": 25.5,
+   "runtimeFrom": "episodes",
+   "runtimeSeason": 2
   },
   {
    "id": "coach",
@@ -18640,6 +20117,119 @@
    "runtimeSeason": 5
   },
   {
+   "id": "colin-from-accounts",
+   "title": "Colin from Accounts",
+   "runtime": 30,
+   "format": "series",
+   "franchise": null,
+   "universe": null,
+   "status": "ended",
+   "nextAirDate": null,
+   "tmdbId": 203614,
+   "poster": "/zYPRXAImgarNSKrwd4kXobjXQNQ.jpg",
+   "providers": [
+    {
+     "name": "fuboTV",
+     "type": "flatrate",
+     "logo": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
+    },
+    {
+     "name": "Paramount Plus Premium",
+     "type": "flatrate",
+     "logo": "/4N4BMd0Mm0kHAmF7RZgL5lW3cwc.png"
+    },
+    {
+     "name": "Paramount Plus Essential",
+     "type": "flatrate",
+     "logo": "/uPWQPyF4nqwtfPNmGcFcenU57HG.png"
+    },
+    {
+     "name": "Paramount Plus Apple TV channel",
+     "type": "flatrate",
+     "logo": "/xu4LyKTwasTbta1Z0qWtZG48yZ3.png"
+    },
+    {
+     "name": "Paramount+ Amazon Channel",
+     "type": "flatrate",
+     "logo": "/bxX0YVOCY7bI85BKRlJAAQ2EjUR.png"
+    },
+    {
+     "name": "Paramount+ Roku Premium Channel",
+     "type": "flatrate",
+     "logo": "/tnZCMxbcKdxuVmjxefyXCaip7q3.png"
+    },
+    {
+     "name": "Amazon Video",
+     "type": "buy",
+     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+    },
+    {
+     "name": "Apple TV Store",
+     "type": "buy",
+     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+    },
+    {
+     "name": "Google Play Movies",
+     "type": "buy",
+     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+    },
+    {
+     "name": "Fandango At Home",
+     "type": "buy",
+     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+    }
+   ],
+   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "seasons": [
+    {
+     "number": 1,
+     "name": "Season 1",
+     "episodes": 8,
+     "aired": 8,
+     "airDate": "2022-12-01",
+     "watched": false
+    },
+    {
+     "number": 2,
+     "name": "Season 2",
+     "episodes": 8,
+     "aired": 8,
+     "airDate": "2024-05-30",
+     "watched": false
+    },
+    {
+     "number": 3,
+     "name": "Season 3",
+     "episodes": 8,
+     "aired": 8,
+     "airDate": "2026-07-27",
+     "watched": false
+    }
+   ],
+   "votes": {
+    "weekly": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "hour": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "half": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "mini": {
+     "scotty": 0,
+     "shelby": 0
+    }
+   },
+   "addedAt": "2026-12-02T06:22:03.052Z",
+   "runtimeMinutes": 30,
+   "runtimeFrom": "episodes",
+   "runtimeSeason": 3
+  },
+  {
    "id": "collateral",
    "title": "Collateral",
    "runtime": 60,
@@ -19022,6 +20612,101 @@
    "nextAirDate": null,
    "runtimeByHand": true,
    "runtimeMinutes": 71,
+   "runtimeFrom": "episodes",
+   "runtimeSeason": 1
+  },
+  {
+   "id": "common-side-effects",
+   "title": "Common Side Effects",
+   "runtime": 30,
+   "format": "series",
+   "franchise": null,
+   "universe": null,
+   "status": "returning",
+   "nextAirDate": "2027-01-24",
+   "tmdbId": 228878,
+   "poster": "/a8X5XXP49DHrySTXJMUIN5HI1Wz.jpg",
+   "providers": [
+    {
+     "name": "HBO Max Amazon Channel",
+     "type": "flatrate",
+     "logo": "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png"
+    },
+    {
+     "name": "YouTube TV",
+     "type": "flatrate",
+     "logo": "/48bVXEIyCLSL9pZUQ7gB9ToyWto.png"
+    },
+    {
+     "name": "Adult Swim",
+     "type": "flatrate",
+     "logo": "/lEboSJfLzmtWaoLsms0jYBxYqka.png"
+    },
+    {
+     "name": "HBO Max",
+     "type": "flatrate",
+     "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
+    },
+    {
+     "name": "Amazon Video",
+     "type": "buy",
+     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+    },
+    {
+     "name": "Apple TV Store",
+     "type": "buy",
+     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+    },
+    {
+     "name": "Google Play Movies",
+     "type": "buy",
+     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+    },
+    {
+     "name": "Fandango At Home",
+     "type": "buy",
+     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+    }
+   ],
+   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "seasons": [
+    {
+     "number": 1,
+     "name": "Season 1",
+     "episodes": 10,
+     "aired": 10,
+     "airDate": "2025-02-02",
+     "watched": false
+    },
+    {
+     "number": 2,
+     "name": "Season 2",
+     "episodes": 1,
+     "aired": 0,
+     "airDate": "2027-01-24",
+     "watched": false
+    }
+   ],
+   "votes": {
+    "weekly": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "hour": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "half": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "mini": {
+     "scotty": 0,
+     "shelby": 0
+    }
+   },
+   "addedAt": "2026-12-02T06:22:03.052Z",
+   "runtimeMinutes": 23,
    "runtimeFrom": "episodes",
    "runtimeSeason": 1
   },
@@ -19527,6 +21212,133 @@
    "runtimeMinutes": 55,
    "runtimeFrom": "episodes",
    "runtimeSeason": 1
+  },
+  {
+   "id": "corner-gas",
+   "title": "Corner Gas",
+   "runtime": 30,
+   "format": "series",
+   "franchise": null,
+   "universe": null,
+   "status": "ended",
+   "nextAirDate": null,
+   "tmdbId": 429,
+   "poster": "/304lFTgMC3F53qKpDCguf7s7ZU1.jpg",
+   "providers": [
+    {
+     "name": "Peacock Premium",
+     "type": "flatrate",
+     "logo": "/a1UIdq5BrkcAxnxcUhFsNbXnxeu.png"
+    },
+    {
+     "name": "Peacock Premium Plus",
+     "type": "flatrate",
+     "logo": "/yrEwyMzEKdqAoGhaWUARtIxByol.png"
+    },
+    {
+     "name": "Peacock Premium Plus Amazon Channel",
+     "type": "flatrate",
+     "logo": "/8GCjHi76yPE7kqjc9ykNVHIZtCv.png"
+    },
+    {
+     "name": "Howdy Amazon Channel",
+     "type": "flatrate",
+     "logo": "/dI7GHS1st3jWH8eW21x5YnJdUFN.png"
+    },
+    {
+     "name": "The CW",
+     "type": "free",
+     "logo": "/6fcYLKQIjGnrswtH7WxjjoSiyy3.png"
+    },
+    {
+     "name": "The Roku Channel",
+     "type": "ads",
+     "logo": "/b7uhrYJtAe7b1ieJGg705vTbwrX.png"
+    },
+    {
+     "name": "Pluto TV",
+     "type": "ads",
+     "logo": "/fN4czqaMQNLeF6sSSIjGbAWzvwK.png"
+    },
+    {
+     "name": "Plex",
+     "type": "ads",
+     "logo": "/blAEhvx3XX8sV0fFVFk88FFjubs.png"
+    }
+   ],
+   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "seasons": [
+    {
+     "number": 1,
+     "name": "Season 1",
+     "episodes": 13,
+     "aired": 13,
+     "airDate": "2004-01-22",
+     "watched": false
+    },
+    {
+     "number": 2,
+     "name": "Season 2",
+     "episodes": 18,
+     "aired": 18,
+     "airDate": "2004-10-05",
+     "watched": false
+    },
+    {
+     "number": 3,
+     "name": "Season 3",
+     "episodes": 19,
+     "aired": 19,
+     "airDate": "2005-09-19",
+     "watched": false
+    },
+    {
+     "number": 4,
+     "name": "Season 4",
+     "episodes": 19,
+     "aired": 19,
+     "airDate": "2006-09-18",
+     "watched": false
+    },
+    {
+     "number": 5,
+     "name": "Season 5",
+     "episodes": 19,
+     "aired": 19,
+     "airDate": "2007-09-24",
+     "watched": false
+    },
+    {
+     "number": 6,
+     "name": "Season 6",
+     "episodes": 19,
+     "aired": 19,
+     "airDate": "2008-10-13",
+     "watched": false
+    }
+   ],
+   "votes": {
+    "weekly": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "hour": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "half": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "mini": {
+     "scotty": 0,
+     "shelby": 0
+    }
+   },
+   "addedAt": "2026-12-02T06:22:03.052Z",
+   "runtimeMinutes": 30,
+   "runtimeFrom": "episodes",
+   "runtimeSeason": 6
   },
   {
    "id": "corporate",
@@ -20512,6 +22324,81 @@
    "runtimeMinutes": 54.5,
    "runtimeFrom": "episodes",
    "runtimeSeason": 19
+  },
+  {
+   "id": "critic",
+   "title": "The Critic",
+   "runtime": 30,
+   "format": "series",
+   "franchise": null,
+   "universe": null,
+   "status": "ended",
+   "nextAirDate": null,
+   "tmdbId": 1839,
+   "poster": "/pVP8YDNWEV3JUVGJRySbgVJLVZU.jpg",
+   "providers": [
+    {
+     "name": "Howdy Amazon Channel",
+     "type": "flatrate",
+     "logo": "/dI7GHS1st3jWH8eW21x5YnJdUFN.png"
+    },
+    {
+     "name": "The Roku Channel",
+     "type": "ads",
+     "logo": "/b7uhrYJtAe7b1ieJGg705vTbwrX.png"
+    },
+    {
+     "name": "Plex",
+     "type": "ads",
+     "logo": "/blAEhvx3XX8sV0fFVFk88FFjubs.png"
+    },
+    {
+     "name": "Tubi TV",
+     "type": "ads",
+     "logo": "/9dEuvA8wg5TSeFBZlPxSVxFdimJ.png"
+    }
+   ],
+   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "seasons": [
+    {
+     "number": 1,
+     "name": "Season 1",
+     "episodes": 13,
+     "aired": 13,
+     "airDate": "1994-01-26",
+     "watched": false
+    },
+    {
+     "number": 2,
+     "name": "Season 2",
+     "episodes": 10,
+     "aired": 10,
+     "airDate": "1995-03-05",
+     "watched": false
+    }
+   ],
+   "votes": {
+    "weekly": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "hour": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "half": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "mini": {
+     "scotty": 0,
+     "shelby": 0
+    }
+   },
+   "addedAt": "2026-12-02T06:22:03.052Z",
+   "runtimeMinutes": 22,
+   "runtimeFrom": "episodes",
+   "runtimeSeason": 2
   },
   {
    "id": "crowded-room",
@@ -22075,6 +23962,135 @@
      "shelby": 0
     }
    }
+  },
+  {
+   "id": "daria",
+   "title": "Daria",
+   "runtime": 30,
+   "format": "series",
+   "franchise": null,
+   "universe": null,
+   "status": "ended",
+   "nextAirDate": null,
+   "tmdbId": 2131,
+   "poster": "/iEcFbXXnxUS60HT4yFQe7huuajA.jpg",
+   "providers": [
+    {
+     "name": "Paramount Plus Premium",
+     "type": "flatrate",
+     "logo": "/4N4BMd0Mm0kHAmF7RZgL5lW3cwc.png"
+    },
+    {
+     "name": "Paramount Plus Essential",
+     "type": "flatrate",
+     "logo": "/uPWQPyF4nqwtfPNmGcFcenU57HG.png"
+    },
+    {
+     "name": "Paramount Plus Apple TV channel",
+     "type": "flatrate",
+     "logo": "/xu4LyKTwasTbta1Z0qWtZG48yZ3.png"
+    },
+    {
+     "name": "Paramount+ Amazon Channel",
+     "type": "flatrate",
+     "logo": "/bxX0YVOCY7bI85BKRlJAAQ2EjUR.png"
+    },
+    {
+     "name": "Paramount+ Roku Premium Channel",
+     "type": "flatrate",
+     "logo": "/tnZCMxbcKdxuVmjxefyXCaip7q3.png"
+    },
+    {
+     "name": "Pluto TV",
+     "type": "ads",
+     "logo": "/fN4czqaMQNLeF6sSSIjGbAWzvwK.png"
+    },
+    {
+     "name": "Amazon Video",
+     "type": "buy",
+     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+    },
+    {
+     "name": "Apple TV Store",
+     "type": "buy",
+     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+    },
+    {
+     "name": "Google Play Movies",
+     "type": "buy",
+     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+    },
+    {
+     "name": "Fandango At Home",
+     "type": "buy",
+     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+    }
+   ],
+   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "seasons": [
+    {
+     "number": 1,
+     "name": "Season 1",
+     "episodes": 13,
+     "aired": 13,
+     "airDate": "1997-03-03",
+     "watched": false
+    },
+    {
+     "number": 2,
+     "name": "Season 2",
+     "episodes": 13,
+     "aired": 13,
+     "airDate": "1998-02-16",
+     "watched": false
+    },
+    {
+     "number": 3,
+     "name": "Season 3",
+     "episodes": 13,
+     "aired": 13,
+     "airDate": "1999-02-17",
+     "watched": false
+    },
+    {
+     "number": 4,
+     "name": "Season 4",
+     "episodes": 13,
+     "aired": 13,
+     "airDate": "2000-02-25",
+     "watched": false
+    },
+    {
+     "number": 5,
+     "name": "Season 5",
+     "episodes": 13,
+     "aired": 13,
+     "airDate": "2001-02-19",
+     "watched": false
+    }
+   ],
+   "votes": {
+    "weekly": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "hour": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "half": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "mini": {
+     "scotty": 0,
+     "shelby": 0
+    }
+   },
+   "addedAt": "2026-12-02T06:22:03.052Z",
+   "runtimeMinutes": 21,
+   "runtimeFrom": "episodes",
+   "runtimeSeason": 5
   },
   {
    "id": "dark",
@@ -25601,6 +27617,79 @@
    "runtimeSeason": 3
   },
   {
+   "id": "disenchantment",
+   "title": "Disenchantment",
+   "runtime": 30,
+   "format": "series",
+   "franchise": null,
+   "universe": null,
+   "status": "ended",
+   "nextAirDate": null,
+   "tmdbId": 73021,
+   "poster": "/1WynayCqKRzrl4cFZR8NOfiDwd6.jpg",
+   "providers": [
+    {
+     "name": "Netflix",
+     "type": "flatrate",
+     "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+    },
+    {
+     "name": "Netflix Standard with Ads",
+     "type": "flatrate",
+     "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+    }
+   ],
+   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "seasons": [
+    {
+     "number": 1,
+     "name": "Season 1",
+     "episodes": 20,
+     "aired": 20,
+     "airDate": "2018-08-17",
+     "watched": false
+    },
+    {
+     "number": 2,
+     "name": "Season 2",
+     "episodes": 20,
+     "aired": 20,
+     "airDate": "2021-01-15",
+     "watched": false
+    },
+    {
+     "number": 3,
+     "name": "Season 3",
+     "episodes": 10,
+     "aired": 10,
+     "airDate": "2023-09-01",
+     "watched": false
+    }
+   ],
+   "votes": {
+    "weekly": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "hour": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "half": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "mini": {
+     "scotty": 0,
+     "shelby": 0
+    }
+   },
+   "addedAt": "2026-12-02T06:22:03.052Z",
+   "runtimeMinutes": 26,
+   "runtimeFrom": "episodes",
+   "runtimeSeason": 3
+  },
+  {
    "id": "dispatches-from-elsewhere",
    "title": "Dispatches from Elsewhere",
    "runtime": 60,
@@ -27762,63 +29851,6 @@
    "runtimeSeason": 2
   },
   {
-   "id": "east-of-eden",
-   "title": "East of Eden",
-   "runtime": 60,
-   "format": "mini",
-   "franchise": null,
-   "universe": null,
-   "status": "ended",
-   "tmdbId": 258165,
-   "poster": "/axdUor6gLMTrrB1UF4Qfy0TTSyX.jpg",
-   "providers": [
-    {
-     "name": "Netflix",
-     "type": "flatrate",
-     "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
-    },
-    {
-     "name": "Netflix Standard with Ads",
-     "type": "flatrate",
-     "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
-    }
-   ],
-   "providersUpdated": "2026-11-26T17:31:40.899Z",
-   "seasons": [
-    {
-     "number": 1,
-     "name": "Limited Series",
-     "episodes": 7,
-     "aired": 7,
-     "airDate": "2026-10-01",
-     "watched": false
-    }
-   ],
-   "votes": {
-    "weekly": {
-     "scotty": 0,
-     "shelby": 0
-    },
-    "hour": {
-     "scotty": 0,
-     "shelby": 0
-    },
-    "half": {
-     "scotty": 0,
-     "shelby": 0
-    },
-    "mini": {
-     "scotty": 0,
-     "shelby": 0
-    }
-   },
-   "addedAt": "2026-10-05T15:57:54.022Z",
-   "nextAirDate": null,
-   "runtimeMinutes": 59,
-   "runtimeFrom": "episodes",
-   "runtimeSeason": 1
-  },
-  {
    "id": "eastbound-down",
    "title": "Eastbound & Down",
    "runtime": 30,
@@ -27920,6 +29952,63 @@
    "runtimeSeason": 4
   },
   {
+   "id": "east-of-eden",
+   "title": "East of Eden",
+   "runtime": 60,
+   "format": "mini",
+   "franchise": null,
+   "universe": null,
+   "status": "ended",
+   "tmdbId": 258165,
+   "poster": "/axdUor6gLMTrrB1UF4Qfy0TTSyX.jpg",
+   "providers": [
+    {
+     "name": "Netflix",
+     "type": "flatrate",
+     "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+    },
+    {
+     "name": "Netflix Standard with Ads",
+     "type": "flatrate",
+     "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+    }
+   ],
+   "providersUpdated": "2026-11-26T17:31:40.899Z",
+   "seasons": [
+    {
+     "number": 1,
+     "name": "Limited Series",
+     "episodes": 7,
+     "aired": 7,
+     "airDate": "2026-10-01",
+     "watched": false
+    }
+   ],
+   "votes": {
+    "weekly": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "hour": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "half": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "mini": {
+     "scotty": 0,
+     "shelby": 0
+    }
+   },
+   "addedAt": "2026-10-05T15:57:54.022Z",
+   "nextAirDate": null,
+   "runtimeMinutes": 59,
+   "runtimeFrom": "episodes",
+   "runtimeSeason": 1
+  },
+  {
    "id": "echo",
    "title": "Echo",
    "runtime": 60,
@@ -27967,6 +30056,62 @@
    },
    "nextAirDate": null,
    "runtimeMinutes": 41,
+   "runtimeFrom": "episodes",
+   "runtimeSeason": 1
+  },
+  {
+   "id": "eddy",
+   "title": "The Eddy",
+   "runtime": 60,
+   "format": "mini",
+   "franchise": null,
+   "universe": null,
+   "status": "ended",
+   "tmdbId": 86784,
+   "poster": "/dfpB5bU70zPtwhKDT6s9N3iNXbU.jpg",
+   "providers": [
+    {
+     "name": "Netflix",
+     "type": "flatrate",
+     "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+    },
+    {
+     "name": "Netflix Standard with Ads",
+     "type": "flatrate",
+     "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+    }
+   ],
+   "providersUpdated": "2026-11-26T17:31:40.899Z",
+   "seasons": [
+    {
+     "number": 1,
+     "name": "Limited Series",
+     "episodes": 8,
+     "aired": 8,
+     "airDate": "2020-05-08",
+     "watched": false
+    }
+   ],
+   "votes": {
+    "weekly": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "hour": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "half": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "mini": {
+     "scotty": 0,
+     "shelby": 0
+    }
+   },
+   "nextAirDate": null,
+   "runtimeMinutes": 55.5,
    "runtimeFrom": "episodes",
    "runtimeSeason": 1
   },
@@ -28081,62 +30226,6 @@
    "runtimeMinutes": 11,
    "runtimeFrom": "episodes",
    "runtimeSeason": 5
-  },
-  {
-   "id": "eddy",
-   "title": "The Eddy",
-   "runtime": 60,
-   "format": "mini",
-   "franchise": null,
-   "universe": null,
-   "status": "ended",
-   "tmdbId": 86784,
-   "poster": "/dfpB5bU70zPtwhKDT6s9N3iNXbU.jpg",
-   "providers": [
-    {
-     "name": "Netflix",
-     "type": "flatrate",
-     "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
-    },
-    {
-     "name": "Netflix Standard with Ads",
-     "type": "flatrate",
-     "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
-    }
-   ],
-   "providersUpdated": "2026-11-26T17:31:40.899Z",
-   "seasons": [
-    {
-     "number": 1,
-     "name": "Limited Series",
-     "episodes": 8,
-     "aired": 8,
-     "airDate": "2020-05-08",
-     "watched": false
-    }
-   ],
-   "votes": {
-    "weekly": {
-     "scotty": 0,
-     "shelby": 0
-    },
-    "hour": {
-     "scotty": 0,
-     "shelby": 0
-    },
-    "half": {
-     "scotty": 0,
-     "shelby": 0
-    },
-    "mini": {
-     "scotty": 0,
-     "shelby": 0
-    }
-   },
-   "nextAirDate": null,
-   "runtimeMinutes": 55.5,
-   "runtimeFrom": "episodes",
-   "runtimeSeason": 1
   },
   {
    "id": "electric-dreams",
@@ -29141,6 +31230,130 @@
    "runtimeMinutes": 30,
    "runtimeFrom": "episodes",
    "runtimeSeason": 8
+  },
+  {
+   "id": "episodes",
+   "title": "Episodes",
+   "runtime": 30,
+   "format": "series",
+   "franchise": null,
+   "universe": null,
+   "status": "ended",
+   "nextAirDate": null,
+   "tmdbId": 31841,
+   "poster": "/yyaU6cayJQCr555VgYYETbDHu1E.jpg",
+   "providers": [
+    {
+     "name": "Paramount Plus Premium",
+     "type": "flatrate",
+     "logo": "/4N4BMd0Mm0kHAmF7RZgL5lW3cwc.png"
+    },
+    {
+     "name": "Paramount Plus Apple TV channel",
+     "type": "flatrate",
+     "logo": "/xu4LyKTwasTbta1Z0qWtZG48yZ3.png"
+    },
+    {
+     "name": "Paramount+ Amazon Channel",
+     "type": "flatrate",
+     "logo": "/bxX0YVOCY7bI85BKRlJAAQ2EjUR.png"
+    },
+    {
+     "name": "Paramount+ Roku Premium Channel",
+     "type": "flatrate",
+     "logo": "/tnZCMxbcKdxuVmjxefyXCaip7q3.png"
+    },
+    {
+     "name": "Spectrum On Demand",
+     "type": "flatrate",
+     "logo": "/6qPtM96UZkt3Bu4ZFPsDeHFWUZ2.png"
+    },
+    {
+     "name": "Amazon Video",
+     "type": "buy",
+     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+    },
+    {
+     "name": "Apple TV Store",
+     "type": "buy",
+     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+    },
+    {
+     "name": "Google Play Movies",
+     "type": "buy",
+     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+    },
+    {
+     "name": "Fandango At Home",
+     "type": "buy",
+     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+    }
+   ],
+   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "seasons": [
+    {
+     "number": 1,
+     "name": "Season 1",
+     "episodes": 7,
+     "aired": 7,
+     "airDate": "2011-01-09",
+     "watched": false
+    },
+    {
+     "number": 2,
+     "name": "Season 2",
+     "episodes": 9,
+     "aired": 9,
+     "airDate": "2012-05-11",
+     "watched": false
+    },
+    {
+     "number": 3,
+     "name": "Season 3",
+     "episodes": 9,
+     "aired": 9,
+     "airDate": "2014-01-12",
+     "watched": false
+    },
+    {
+     "number": 4,
+     "name": "Season 4",
+     "episodes": 9,
+     "aired": 9,
+     "airDate": "2015-01-11",
+     "watched": false
+    },
+    {
+     "number": 5,
+     "name": "Season 5",
+     "episodes": 7,
+     "aired": 7,
+     "airDate": "2017-08-20",
+     "watched": false
+    }
+   ],
+   "votes": {
+    "weekly": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "hour": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "half": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "mini": {
+     "scotty": 0,
+     "shelby": 0
+    }
+   },
+   "addedAt": "2026-12-02T06:22:03.052Z",
+   "runtimeMinutes": 30,
+   "runtimeFrom": "episodes",
+   "runtimeSeason": 5
   },
   {
    "id": "er",
@@ -30153,6 +32366,63 @@
    "runtimeMinutes": 22,
    "runtimeFrom": "episodes",
    "runtimeSeason": 9
+  },
+  {
+   "id": "everything-sucks",
+   "title": "Everything Sucks!",
+   "runtime": 30,
+   "format": "series",
+   "franchise": null,
+   "universe": null,
+   "status": "ended",
+   "nextAirDate": null,
+   "tmdbId": 76438,
+   "poster": "/t1u1Ff43QnMCecao2lzx5wpR7Xg.jpg",
+   "providers": [
+    {
+     "name": "Netflix",
+     "type": "flatrate",
+     "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+    },
+    {
+     "name": "Netflix Standard with Ads",
+     "type": "flatrate",
+     "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+    }
+   ],
+   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "seasons": [
+    {
+     "number": 1,
+     "name": "Season 1",
+     "episodes": 10,
+     "aired": 10,
+     "airDate": "2018-02-16",
+     "watched": false
+    }
+   ],
+   "votes": {
+    "weekly": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "hour": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "half": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "mini": {
+     "scotty": 0,
+     "shelby": 0
+    }
+   },
+   "addedAt": "2026-12-02T06:22:03.052Z",
+   "runtimeMinutes": 24,
+   "runtimeFrom": "episodes",
+   "runtimeSeason": 1
   },
   {
    "id": "evil",
@@ -31450,6 +33720,194 @@
    "runtimeMinutes": 48,
    "runtimeFrom": "episodes",
    "runtimeSeason": 5
+  },
+  {
+   "id": "father-ted",
+   "title": "Father Ted",
+   "runtime": 30,
+   "format": "series",
+   "franchise": null,
+   "universe": null,
+   "status": "ended",
+   "nextAirDate": null,
+   "tmdbId": 1813,
+   "poster": "/tKtsTAIw6ijAvTALpVzp1JOqOmy.jpg",
+   "providers": [
+    {
+     "name": "Amazon Prime Video",
+     "type": "flatrate",
+     "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+    },
+    {
+     "name": "Britbox Apple TV channel",
+     "type": "flatrate",
+     "logo": "/r5LXOt96llVEmgwAQeheJuxUaMR.png"
+    },
+    {
+     "name": "Amazon Prime Video with Ads",
+     "type": "flatrate",
+     "logo": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
+    },
+    {
+     "name": "Fawesome",
+     "type": "free",
+     "logo": "/dNF4vWhF3TduWvOyfVxEyTqSNRl.png"
+    },
+    {
+     "name": "The Roku Channel",
+     "type": "ads",
+     "logo": "/b7uhrYJtAe7b1ieJGg705vTbwrX.png"
+    },
+    {
+     "name": "Plex",
+     "type": "ads",
+     "logo": "/blAEhvx3XX8sV0fFVFk88FFjubs.png"
+    },
+    {
+     "name": "Amazon Prime Video Free with Ads",
+     "type": "ads",
+     "logo": "/fuVBtr57kxnYzOILZ38xqSmBeyR.png"
+    },
+    {
+     "name": "Tubi TV",
+     "type": "ads",
+     "logo": "/9dEuvA8wg5TSeFBZlPxSVxFdimJ.png"
+    },
+    {
+     "name": "Amazon MX Player",
+     "type": "ads",
+     "logo": "/46U3TOB3PhVDjA7qaFOuYSaGMiq.png"
+    }
+   ],
+   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "seasons": [
+    {
+     "number": 1,
+     "name": "Season 1",
+     "episodes": 6,
+     "aired": 6,
+     "airDate": "1995-04-21",
+     "watched": false
+    },
+    {
+     "number": 2,
+     "name": "Season 2",
+     "episodes": 10,
+     "aired": 10,
+     "airDate": "1996-03-08",
+     "watched": false
+    },
+    {
+     "number": 3,
+     "name": "Season 3",
+     "episodes": 8,
+     "aired": 8,
+     "airDate": "1998-03-15",
+     "watched": false
+    }
+   ],
+   "votes": {
+    "weekly": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "hour": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "half": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "mini": {
+     "scotty": 0,
+     "shelby": 0
+    }
+   },
+   "addedAt": "2026-12-02T06:22:03.052Z",
+   "runtimeMinutes": 24,
+   "runtimeFrom": "episodes",
+   "runtimeSeason": 3
+  },
+  {
+   "id": "fawlty-towers",
+   "title": "Fawlty Towers",
+   "runtime": 30,
+   "format": "series",
+   "franchise": null,
+   "universe": null,
+   "status": "ended",
+   "nextAirDate": null,
+   "tmdbId": 2207,
+   "poster": "/tvTYIjujN87dcKAmSLqcvAahykH.jpg",
+   "providers": [
+    {
+     "name": "Britbox Apple TV channel",
+     "type": "flatrate",
+     "logo": "/r5LXOt96llVEmgwAQeheJuxUaMR.png"
+    },
+    {
+     "name": "BritBox",
+     "type": "flatrate",
+     "logo": "/eZeWGG6DDIi4Kmu1z9RfTeZtqZX.png"
+    },
+    {
+     "name": "BritBox Amazon Channel",
+     "type": "flatrate",
+     "logo": "/dneArfNvYnCY0LQwDs6n0wVLpPh.png"
+    },
+    {
+     "name": "Apple TV Store",
+     "type": "buy",
+     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+    },
+    {
+     "name": "Fandango At Home",
+     "type": "buy",
+     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+    }
+   ],
+   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "seasons": [
+    {
+     "number": 1,
+     "name": "Series 1",
+     "episodes": 6,
+     "aired": 6,
+     "airDate": "1975-09-19",
+     "watched": false
+    },
+    {
+     "number": 2,
+     "name": "Series 2",
+     "episodes": 6,
+     "aired": 6,
+     "airDate": "1979-02-19",
+     "watched": false
+    }
+   ],
+   "votes": {
+    "weekly": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "hour": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "half": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "mini": {
+     "scotty": 0,
+     "shelby": 0
+    }
+   },
+   "addedAt": "2026-12-02T06:22:03.052Z",
+   "runtimeMinutes": 32,
+   "runtimeFrom": "episodes",
+   "runtimeSeason": 2
   },
   {
    "id": "fdr",
@@ -33466,6 +35924,83 @@
    "runtimeSeason": 2
   },
   {
+   "id": "franchise",
+   "title": "The Franchise",
+   "runtime": 30,
+   "format": "series",
+   "franchise": null,
+   "universe": null,
+   "status": "ended",
+   "nextAirDate": null,
+   "tmdbId": 216619,
+   "poster": "/kWitzLQnweAcYFyjzVblkoByQDO.jpg",
+   "providers": [
+    {
+     "name": "HBO Max Amazon Channel",
+     "type": "flatrate",
+     "logo": "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png"
+    },
+    {
+     "name": "HBO Max",
+     "type": "flatrate",
+     "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
+    },
+    {
+     "name": "Amazon Video",
+     "type": "buy",
+     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+    },
+    {
+     "name": "Apple TV Store",
+     "type": "buy",
+     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+    },
+    {
+     "name": "Google Play Movies",
+     "type": "buy",
+     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+    },
+    {
+     "name": "Fandango At Home",
+     "type": "buy",
+     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+    }
+   ],
+   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "seasons": [
+    {
+     "number": 1,
+     "name": "Season 1",
+     "episodes": 8,
+     "aired": 8,
+     "airDate": "2024-10-06",
+     "watched": false
+    }
+   ],
+   "votes": {
+    "weekly": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "hour": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "half": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "mini": {
+     "scotty": 0,
+     "shelby": 0
+    }
+   },
+   "addedAt": "2026-12-02T06:22:03.052Z",
+   "runtimeMinutes": 28,
+   "runtimeFrom": "episodes",
+   "runtimeSeason": 1
+  },
+  {
    "id": "frasier",
    "title": "Frasier",
    "runtime": 30,
@@ -33971,6 +36506,143 @@
    },
    "nextAirDate": null,
    "runtimeMinutes": 23,
+   "runtimeFrom": "episodes",
+   "runtimeSeason": 6
+  },
+  {
+   "id": "friday-night-dinner",
+   "title": "Friday Night Dinner",
+   "runtime": 30,
+   "format": "series",
+   "franchise": null,
+   "universe": null,
+   "status": "ended",
+   "nextAirDate": null,
+   "tmdbId": 34435,
+   "poster": "/j4My4iWKhB8q1SgB8hfismiAp3V.jpg",
+   "providers": [
+    {
+     "name": "Amazon Prime Video",
+     "type": "flatrate",
+     "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+    },
+    {
+     "name": "Britbox Apple TV channel",
+     "type": "flatrate",
+     "logo": "/r5LXOt96llVEmgwAQeheJuxUaMR.png"
+    },
+    {
+     "name": "BritBox",
+     "type": "flatrate",
+     "logo": "/eZeWGG6DDIi4Kmu1z9RfTeZtqZX.png"
+    },
+    {
+     "name": "BritBox Amazon Channel",
+     "type": "flatrate",
+     "logo": "/dneArfNvYnCY0LQwDs6n0wVLpPh.png"
+    },
+    {
+     "name": "Amazon Prime Video with Ads",
+     "type": "flatrate",
+     "logo": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
+    },
+    {
+     "name": "Hoopla",
+     "type": "free",
+     "logo": "/gtjNBzAoGgUtYzt0UKXmwG34WWL.png"
+    },
+    {
+     "name": "Amazon Video",
+     "type": "buy",
+     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+    },
+    {
+     "name": "Apple TV Store",
+     "type": "buy",
+     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+    },
+    {
+     "name": "Google Play Movies",
+     "type": "buy",
+     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+    },
+    {
+     "name": "Fandango At Home",
+     "type": "buy",
+     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+    }
+   ],
+   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "seasons": [
+    {
+     "number": 1,
+     "name": "Season 1",
+     "episodes": 6,
+     "aired": 6,
+     "airDate": "2011-02-25",
+     "watched": false
+    },
+    {
+     "number": 2,
+     "name": "Season 2",
+     "episodes": 6,
+     "aired": 6,
+     "airDate": "2012-10-06",
+     "watched": false
+    },
+    {
+     "number": 3,
+     "name": "Season 3",
+     "episodes": 6,
+     "aired": 6,
+     "airDate": "2014-06-20",
+     "watched": false
+    },
+    {
+     "number": 4,
+     "name": "Season 4",
+     "episodes": 6,
+     "aired": 6,
+     "airDate": "2016-07-22",
+     "watched": false
+    },
+    {
+     "number": 5,
+     "name": "Season 5",
+     "episodes": 6,
+     "aired": 6,
+     "airDate": "2018-05-04",
+     "watched": false
+    },
+    {
+     "number": 6,
+     "name": "Season 6",
+     "episodes": 6,
+     "aired": 6,
+     "airDate": "2020-03-27",
+     "watched": false
+    }
+   ],
+   "votes": {
+    "weekly": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "hour": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "half": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "mini": {
+     "scotty": 0,
+     "shelby": 0
+    }
+   },
+   "addedAt": "2026-12-02T06:22:03.052Z",
+   "runtimeMinutes": 24,
    "runtimeFrom": "episodes",
    "runtimeSeason": 6
   },
@@ -35144,6 +37816,81 @@
    "runtimeSeason": 11
   },
   {
+   "id": "galavant",
+   "title": "Galavant",
+   "runtime": 30,
+   "format": "series",
+   "franchise": null,
+   "universe": null,
+   "status": "ended",
+   "nextAirDate": null,
+   "tmdbId": 61698,
+   "poster": "/3q9a5WFsf08v8RQYVfI2DzNd7B4.jpg",
+   "providers": [
+    {
+     "name": "Amazon Video",
+     "type": "buy",
+     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+    },
+    {
+     "name": "Apple TV Store",
+     "type": "buy",
+     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+    },
+    {
+     "name": "Google Play Movies",
+     "type": "buy",
+     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+    },
+    {
+     "name": "Fandango At Home",
+     "type": "buy",
+     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+    }
+   ],
+   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "seasons": [
+    {
+     "number": 1,
+     "name": "Season 1",
+     "episodes": 8,
+     "aired": 8,
+     "airDate": "2015-01-04",
+     "watched": false
+    },
+    {
+     "number": 2,
+     "name": "Season 2",
+     "episodes": 10,
+     "aired": 10,
+     "airDate": "2016-01-03",
+     "watched": false
+    }
+   ],
+   "votes": {
+    "weekly": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "hour": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "half": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "mini": {
+     "scotty": 0,
+     "shelby": 0
+    }
+   },
+   "addedAt": "2026-12-02T06:22:03.052Z",
+   "runtimeMinutes": 22,
+   "runtimeFrom": "episodes",
+   "runtimeSeason": 2
+  },
+  {
    "id": "game-of-thrones",
    "title": "Game of Thrones",
    "runtime": 60,
@@ -35590,6 +38337,68 @@
    },
    "nextAirDate": null,
    "runtimeMinutes": 20,
+   "runtimeFrom": "episodes",
+   "runtimeSeason": 1
+  },
+  {
+   "id": "garth-marenghi-s-darkplace",
+   "title": "Garth Marenghi's Darkplace",
+   "runtime": 30,
+   "format": "series",
+   "franchise": null,
+   "universe": null,
+   "status": "ended",
+   "nextAirDate": null,
+   "tmdbId": 205,
+   "poster": "/gLzCDuW9BGJtReqf5VDNn33cKlV.jpg",
+   "providers": [
+    {
+     "name": "Amazon Prime Video",
+     "type": "flatrate",
+     "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+    },
+    {
+     "name": "Amazon Prime Video with Ads",
+     "type": "flatrate",
+     "logo": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
+    },
+    {
+     "name": "Pluto TV",
+     "type": "ads",
+     "logo": "/fN4czqaMQNLeF6sSSIjGbAWzvwK.png"
+    }
+   ],
+   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "seasons": [
+    {
+     "number": 1,
+     "name": "Miniseries",
+     "episodes": 6,
+     "aired": 6,
+     "airDate": "2004-01-29",
+     "watched": false
+    }
+   ],
+   "votes": {
+    "weekly": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "hour": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "half": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "mini": {
+     "scotty": 0,
+     "shelby": 0
+    }
+   },
+   "addedAt": "2026-12-02T06:22:03.052Z",
+   "runtimeMinutes": 24,
    "runtimeFrom": "episodes",
    "runtimeSeason": 1
   },
@@ -36135,6 +38944,91 @@
    "nextAirDate": null,
    "runtimeMinutes": 217,
    "runtimeFrom": "listed"
+  },
+  {
+   "id": "get-a-life",
+   "title": "Get a Life",
+   "runtime": 30,
+   "format": "series",
+   "franchise": null,
+   "universe": null,
+   "status": "ended",
+   "nextAirDate": null,
+   "tmdbId": 5030,
+   "poster": "/x5u3xjVAtOn5gCfOWXwXA8w9En1.jpg",
+   "providers": [
+    {
+     "name": "Amazon Prime Video",
+     "type": "flatrate",
+     "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+    },
+    {
+     "name": "Amazon Prime Video with Ads",
+     "type": "flatrate",
+     "logo": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
+    },
+    {
+     "name": "Shout! Factory Amazon Channel",
+     "type": "flatrate",
+     "logo": "/ydhPmamP2uIMipgq8qIEfmcw2hT.png"
+    },
+    {
+     "name": "Shout! Factory TV",
+     "type": "ads",
+     "logo": "/ezTLm8lPMse9QRKTYInPOBD2jUM.png"
+    },
+    {
+     "name": "Plex",
+     "type": "ads",
+     "logo": "/blAEhvx3XX8sV0fFVFk88FFjubs.png"
+    },
+    {
+     "name": "Tubi TV",
+     "type": "ads",
+     "logo": "/9dEuvA8wg5TSeFBZlPxSVxFdimJ.png"
+    }
+   ],
+   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "seasons": [
+    {
+     "number": 1,
+     "name": "Season 1",
+     "episodes": 22,
+     "aired": 22,
+     "airDate": "1990-09-23",
+     "watched": false
+    },
+    {
+     "number": 2,
+     "name": "Season 2",
+     "episodes": 13,
+     "aired": 13,
+     "airDate": "1991-11-09",
+     "watched": false
+    }
+   ],
+   "votes": {
+    "weekly": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "hour": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "half": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "mini": {
+     "scotty": 0,
+     "shelby": 0
+    }
+   },
+   "addedAt": "2026-12-02T06:22:03.052Z",
+   "runtimeMinutes": 23,
+   "runtimeFrom": "episodes",
+   "runtimeSeason": 2
   },
   {
    "id": "get-down",
@@ -41577,6 +44471,115 @@
    "runtimeSeason": 4
   },
   {
+   "id": "harley-quinn",
+   "title": "Harley Quinn",
+   "runtime": 30,
+   "format": "series",
+   "franchise": null,
+   "universe": null,
+   "status": "ended",
+   "nextAirDate": null,
+   "tmdbId": 74440,
+   "poster": "/9Dm1SEh8Wxt8LNNg02exHQ595zg.jpg",
+   "providers": [
+    {
+     "name": "HBO Max Amazon Channel",
+     "type": "flatrate",
+     "logo": "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png"
+    },
+    {
+     "name": "HBO Max",
+     "type": "flatrate",
+     "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
+    },
+    {
+     "name": "Amazon Video",
+     "type": "buy",
+     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+    },
+    {
+     "name": "Apple TV Store",
+     "type": "buy",
+     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+    },
+    {
+     "name": "Google Play Movies",
+     "type": "buy",
+     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+    },
+    {
+     "name": "Fandango At Home",
+     "type": "buy",
+     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+    }
+   ],
+   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "seasons": [
+    {
+     "number": 1,
+     "name": "Season 1",
+     "episodes": 13,
+     "aired": 13,
+     "airDate": "2019-11-29",
+     "watched": false
+    },
+    {
+     "number": 2,
+     "name": "Season 2",
+     "episodes": 13,
+     "aired": 13,
+     "airDate": "2020-04-03",
+     "watched": false
+    },
+    {
+     "number": 3,
+     "name": "Season 3",
+     "episodes": 11,
+     "aired": 11,
+     "airDate": "2022-07-28",
+     "watched": false
+    },
+    {
+     "number": 4,
+     "name": "Season 4",
+     "episodes": 10,
+     "aired": 10,
+     "airDate": "2023-07-27",
+     "watched": false
+    },
+    {
+     "number": 5,
+     "name": "Season 5",
+     "episodes": 10,
+     "aired": 10,
+     "airDate": "2025-01-16",
+     "watched": false
+    }
+   ],
+   "votes": {
+    "weekly": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "hour": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "half": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "mini": {
+     "scotty": 0,
+     "shelby": 0
+    }
+   },
+   "addedAt": "2026-12-02T06:22:03.052Z",
+   "runtimeMinutes": 23,
+   "runtimeFrom": "episodes",
+   "runtimeSeason": 5
+  },
+  {
    "id": "harvey-birdman-attorney-at-law",
    "title": "Harvey Birdman, Attorney at Law",
    "runtime": 30,
@@ -43381,6 +46384,96 @@
    "runtimeMinutes": 49,
    "runtimeFrom": "episodes",
    "runtimeSeason": 8
+  },
+  {
+   "id": "home-movies",
+   "title": "Home Movies",
+   "runtime": 30,
+   "format": "series",
+   "franchise": null,
+   "universe": null,
+   "status": "ended",
+   "nextAirDate": null,
+   "tmdbId": 2274,
+   "poster": "/m3yC4oIdb6vMxgoghXGPbGQNxu7.jpg",
+   "providers": [
+    {
+     "name": "HBO Max Amazon Channel",
+     "type": "flatrate",
+     "logo": "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png"
+    },
+    {
+     "name": "YouTube TV",
+     "type": "flatrate",
+     "logo": "/48bVXEIyCLSL9pZUQ7gB9ToyWto.png"
+    },
+    {
+     "name": "Adult Swim",
+     "type": "flatrate",
+     "logo": "/lEboSJfLzmtWaoLsms0jYBxYqka.png"
+    },
+    {
+     "name": "HBO Max",
+     "type": "flatrate",
+     "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
+    }
+   ],
+   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "seasons": [
+    {
+     "number": 1,
+     "name": "Season 1",
+     "episodes": 13,
+     "aired": 13,
+     "airDate": "1999-04-26",
+     "watched": false
+    },
+    {
+     "number": 2,
+     "name": "Season 2",
+     "episodes": 13,
+     "aired": 13,
+     "airDate": "2002-01-06",
+     "watched": false
+    },
+    {
+     "number": 3,
+     "name": "Season 3",
+     "episodes": 13,
+     "aired": 13,
+     "airDate": "2002-08-04",
+     "watched": false
+    },
+    {
+     "number": 4,
+     "name": "Season 4",
+     "episodes": 13,
+     "aired": 13,
+     "airDate": "2003-11-11",
+     "watched": false
+    }
+   ],
+   "votes": {
+    "weekly": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "hour": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "half": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "mini": {
+     "scotty": 0,
+     "shelby": 0
+    }
+   },
+   "addedAt": "2026-12-02T06:22:03.052Z",
+   "runtimeMinutes": 26,
+   "runtimeFrom": "listed"
   },
   {
    "id": "homicide-life-on-the-street",
@@ -46189,6 +49282,132 @@
    "runtimeMinutes": 60,
    "runtimeFrom": "episodes",
    "runtimeSeason": 1
+  },
+  {
+   "id": "inside-no-9",
+   "title": "Inside No. 9",
+   "runtime": 30,
+   "format": "series",
+   "franchise": null,
+   "universe": null,
+   "status": "ended",
+   "nextAirDate": null,
+   "tmdbId": 61746,
+   "poster": "/lbHTsN5x7h6aCt7DqPQN4kYHfky.jpg",
+   "providers": [
+    {
+     "name": "Apple TV Store",
+     "type": "buy",
+     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+    },
+    {
+     "name": "Google Play Movies",
+     "type": "buy",
+     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+    },
+    {
+     "name": "Fandango At Home",
+     "type": "buy",
+     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+    }
+   ],
+   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "seasons": [
+    {
+     "number": 1,
+     "name": "Series 1",
+     "episodes": 6,
+     "aired": 6,
+     "airDate": "2014-02-05",
+     "watched": false
+    },
+    {
+     "number": 2,
+     "name": "Series 2",
+     "episodes": 6,
+     "aired": 6,
+     "airDate": "2015-03-26",
+     "watched": false
+    },
+    {
+     "number": 3,
+     "name": "Series 3",
+     "episodes": 5,
+     "aired": 5,
+     "airDate": "2017-02-21",
+     "watched": false
+    },
+    {
+     "number": 4,
+     "name": "Series 4",
+     "episodes": 6,
+     "aired": 6,
+     "airDate": "2018-01-02",
+     "watched": false
+    },
+    {
+     "number": 5,
+     "name": "Series 5",
+     "episodes": 6,
+     "aired": 6,
+     "airDate": "2020-02-03",
+     "watched": false
+    },
+    {
+     "number": 6,
+     "name": "Series 6",
+     "episodes": 6,
+     "aired": 6,
+     "airDate": "2021-05-10",
+     "watched": false
+    },
+    {
+     "number": 7,
+     "name": "Series 7",
+     "episodes": 6,
+     "aired": 6,
+     "airDate": "2022-04-20",
+     "watched": false
+    },
+    {
+     "number": 8,
+     "name": "Series 8",
+     "episodes": 6,
+     "aired": 6,
+     "airDate": "2022-12-22",
+     "watched": false
+    },
+    {
+     "number": 9,
+     "name": "Series 9",
+     "episodes": 6,
+     "aired": 6,
+     "airDate": "2024-05-08",
+     "watched": false
+    }
+   ],
+   "votes": {
+    "weekly": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "hour": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "half": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "mini": {
+     "scotty": 0,
+     "shelby": 0
+    }
+   },
+   "addedAt": "2026-12-02T06:22:03.052Z",
+   "runtimeMinutes": 30,
+   "runtimeFrom": "episodes",
+   "runtimeSeason": 9
   },
   {
    "id": "inside-pixar",
@@ -49843,78 +53062,6 @@
    "runtimeSeason": 2
   },
   {
-   "id": "kill-jackie",
-   "title": "Kill Jackie",
-   "runtime": 60,
-   "format": "series",
-   "franchise": null,
-   "universe": null,
-   "status": "returning",
-   "tmdbId": 284558,
-   "poster": "/xECrN4jpKMhTOxUbnCdiKo7QWdL.jpg",
-   "providers": [
-    {
-     "name": "Philo",
-     "type": "flatrate",
-     "logo": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png"
-    },
-    {
-     "name": "AMC Plus Apple TV channel",
-     "type": "flatrate",
-     "logo": "/wLl5LRLVC6UOSaUlsmuzY0H9LS1.png"
-    },
-    {
-     "name": "AMC+ Amazon Channel",
-     "type": "flatrate",
-     "logo": "/tg5ufQ1GkYDCMxSSxemfeKWcvRe.png"
-    },
-    {
-     "name": "AMC+ Roku Premium Channel",
-     "type": "flatrate",
-     "logo": "/xMyod7PSWlER7Q8FLDqVckKeyyB.png"
-    },
-    {
-     "name": "AMC+",
-     "type": "flatrate",
-     "logo": "/wsCUflcmL4dCkzBUaGP8cj1cTkh.png"
-    }
-   ],
-   "providersUpdated": "2026-11-28T15:57:29.787Z",
-   "seasons": [
-    {
-     "number": 1,
-     "name": "Season 1",
-     "episodes": 8,
-     "aired": 8,
-     "airDate": "2026-10-02",
-     "watched": false
-    }
-   ],
-   "votes": {
-    "weekly": {
-     "scotty": 0,
-     "shelby": 0
-    },
-    "hour": {
-     "scotty": 0,
-     "shelby": 0
-    },
-    "half": {
-     "scotty": 0,
-     "shelby": 0
-    },
-    "mini": {
-     "scotty": 0,
-     "shelby": 0
-    }
-   },
-   "addedAt": "2026-10-05T15:58:05.362Z",
-   "nextAirDate": null,
-   "runtimeMinutes": 44,
-   "runtimeFrom": "episodes",
-   "runtimeSeason": 1
-  },
-  {
    "id": "killer-inside-the-mind-of-aaron-hernandez",
    "title": "Killer Inside: The Mind of Aaron Hernandez",
    "runtime": 60,
@@ -50183,6 +53330,78 @@
    "runtimeMinutes": 31,
    "runtimeFrom": "episodes",
    "runtimeSeason": 2
+  },
+  {
+   "id": "kill-jackie",
+   "title": "Kill Jackie",
+   "runtime": 60,
+   "format": "series",
+   "franchise": null,
+   "universe": null,
+   "status": "returning",
+   "tmdbId": 284558,
+   "poster": "/xECrN4jpKMhTOxUbnCdiKo7QWdL.jpg",
+   "providers": [
+    {
+     "name": "Philo",
+     "type": "flatrate",
+     "logo": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png"
+    },
+    {
+     "name": "AMC Plus Apple TV channel",
+     "type": "flatrate",
+     "logo": "/wLl5LRLVC6UOSaUlsmuzY0H9LS1.png"
+    },
+    {
+     "name": "AMC+ Amazon Channel",
+     "type": "flatrate",
+     "logo": "/tg5ufQ1GkYDCMxSSxemfeKWcvRe.png"
+    },
+    {
+     "name": "AMC+ Roku Premium Channel",
+     "type": "flatrate",
+     "logo": "/xMyod7PSWlER7Q8FLDqVckKeyyB.png"
+    },
+    {
+     "name": "AMC+",
+     "type": "flatrate",
+     "logo": "/wsCUflcmL4dCkzBUaGP8cj1cTkh.png"
+    }
+   ],
+   "providersUpdated": "2026-11-28T15:57:29.787Z",
+   "seasons": [
+    {
+     "number": 1,
+     "name": "Season 1",
+     "episodes": 8,
+     "aired": 8,
+     "airDate": "2026-10-02",
+     "watched": false
+    }
+   ],
+   "votes": {
+    "weekly": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "hour": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "half": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "mini": {
+     "scotty": 0,
+     "shelby": 0
+    }
+   },
+   "addedAt": "2026-10-05T15:58:05.362Z",
+   "nextAirDate": null,
+   "runtimeMinutes": 44,
+   "runtimeFrom": "episodes",
+   "runtimeSeason": 1
   },
   {
    "id": "kim-s-convenience",
@@ -51763,62 +54982,6 @@
    "runtimeFrom": "listed"
   },
   {
-   "id": "land-of-women",
-   "title": "Land of Women",
-   "runtime": 60,
-   "format": "series",
-   "franchise": null,
-   "universe": null,
-   "status": "ended",
-   "tmdbId": 208251,
-   "poster": "/5mcJEOFZplTgnZ8N9YjYGhlb7LF.jpg",
-   "providers": [
-    {
-     "name": "Apple TV",
-     "type": "flatrate",
-     "logo": "/v9SnyvYt0U3KGgBH3Sbh3z4yODe.png"
-    },
-    {
-     "name": "Apple TV Amazon Channel",
-     "type": "flatrate",
-     "logo": "/giKLP7saeUA0WykEPRyZUcOVv92.png"
-    }
-   ],
-   "providersUpdated": "2026-11-27T17:13:02.877Z",
-   "seasons": [
-    {
-     "number": 1,
-     "name": "Season 1",
-     "episodes": 6,
-     "aired": 6,
-     "airDate": "2024-06-26",
-     "watched": false
-    }
-   ],
-   "votes": {
-    "weekly": {
-     "scotty": 0,
-     "shelby": 0
-    },
-    "hour": {
-     "scotty": 0,
-     "shelby": 0
-    },
-    "half": {
-     "scotty": 0,
-     "shelby": 0
-    },
-    "mini": {
-     "scotty": 0,
-     "shelby": 0
-    }
-   },
-   "nextAirDate": null,
-   "runtimeMinutes": 43,
-   "runtimeFrom": "episodes",
-   "runtimeSeason": 1
-  },
-  {
    "id": "landman",
    "title": "Landman",
    "runtime": 60,
@@ -51917,6 +55080,62 @@
    "runtimeMinutes": 55,
    "runtimeFrom": "episodes",
    "runtimeSeason": 2
+  },
+  {
+   "id": "land-of-women",
+   "title": "Land of Women",
+   "runtime": 60,
+   "format": "series",
+   "franchise": null,
+   "universe": null,
+   "status": "ended",
+   "tmdbId": 208251,
+   "poster": "/5mcJEOFZplTgnZ8N9YjYGhlb7LF.jpg",
+   "providers": [
+    {
+     "name": "Apple TV",
+     "type": "flatrate",
+     "logo": "/v9SnyvYt0U3KGgBH3Sbh3z4yODe.png"
+    },
+    {
+     "name": "Apple TV Amazon Channel",
+     "type": "flatrate",
+     "logo": "/giKLP7saeUA0WykEPRyZUcOVv92.png"
+    }
+   ],
+   "providersUpdated": "2026-11-27T17:13:02.877Z",
+   "seasons": [
+    {
+     "number": 1,
+     "name": "Season 1",
+     "episodes": 6,
+     "aired": 6,
+     "airDate": "2024-06-26",
+     "watched": false
+    }
+   ],
+   "votes": {
+    "weekly": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "hour": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "half": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "mini": {
+     "scotty": 0,
+     "shelby": 0
+    }
+   },
+   "nextAirDate": null,
+   "runtimeMinutes": 43,
+   "runtimeFrom": "episodes",
+   "runtimeSeason": 1
   },
   {
    "id": "landscapers",
@@ -54134,6 +57353,92 @@
    "runtimeMinutes": 42,
    "runtimeFrom": "episodes",
    "runtimeSeason": 28
+  },
+  {
+   "id": "lead-balloon",
+   "title": "Lead Balloon",
+   "runtime": 30,
+   "format": "series",
+   "franchise": null,
+   "universe": null,
+   "status": "ended",
+   "nextAirDate": null,
+   "tmdbId": 3181,
+   "poster": "/5O3nEmVUMzyJttSSuBqJp2Dk9nw.jpg",
+   "providers": [
+    {
+     "name": "Amazon Video",
+     "type": "buy",
+     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+    },
+    {
+     "name": "Apple TV Store",
+     "type": "buy",
+     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+    },
+    {
+     "name": "Fandango At Home",
+     "type": "buy",
+     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+    }
+   ],
+   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "seasons": [
+    {
+     "number": 1,
+     "name": "Season 1",
+     "episodes": 6,
+     "aired": 6,
+     "airDate": "2006-10-04",
+     "watched": false
+    },
+    {
+     "number": 2,
+     "name": "Season 2",
+     "episodes": 8,
+     "aired": 8,
+     "airDate": "2007-11-15",
+     "watched": false
+    },
+    {
+     "number": 3,
+     "name": "Season 3",
+     "episodes": 7,
+     "aired": 7,
+     "airDate": "2008-11-13",
+     "watched": false
+    },
+    {
+     "number": 4,
+     "name": "Season 4",
+     "episodes": 6,
+     "aired": 6,
+     "airDate": "2011-05-31",
+     "watched": false
+    }
+   ],
+   "votes": {
+    "weekly": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "hour": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "half": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "mini": {
+     "scotty": 0,
+     "shelby": 0
+    }
+   },
+   "addedAt": "2026-12-02T06:22:03.052Z",
+   "runtimeMinutes": 30,
+   "runtimeFrom": "episodes",
+   "runtimeSeason": 4
   },
   {
    "id": "league",
@@ -57356,6 +60661,91 @@
    "runtimeSeason": 1
   },
   {
+   "id": "los-espookys",
+   "title": "Los Espookys",
+   "runtime": 30,
+   "format": "series",
+   "franchise": null,
+   "universe": null,
+   "status": "ended",
+   "nextAirDate": null,
+   "tmdbId": 87107,
+   "poster": "/zsngYcv6LXsaTzLqSFD1HRIwWYW.jpg",
+   "providers": [
+    {
+     "name": "HBO Max Amazon Channel",
+     "type": "flatrate",
+     "logo": "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png"
+    },
+    {
+     "name": "HBO Max",
+     "type": "flatrate",
+     "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
+    },
+    {
+     "name": "Amazon Video",
+     "type": "buy",
+     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+    },
+    {
+     "name": "Apple TV Store",
+     "type": "buy",
+     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+    },
+    {
+     "name": "Google Play Movies",
+     "type": "buy",
+     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+    },
+    {
+     "name": "Fandango At Home",
+     "type": "buy",
+     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+    }
+   ],
+   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "seasons": [
+    {
+     "number": 1,
+     "name": "Season 1",
+     "episodes": 6,
+     "aired": 6,
+     "airDate": "2019-06-14",
+     "watched": false
+    },
+    {
+     "number": 2,
+     "name": "Season 2",
+     "episodes": 6,
+     "aired": 6,
+     "airDate": "2022-09-16",
+     "watched": false
+    }
+   ],
+   "votes": {
+    "weekly": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "hour": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "half": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "mini": {
+     "scotty": 0,
+     "shelby": 0
+    }
+   },
+   "addedAt": "2026-12-02T06:22:03.052Z",
+   "runtimeMinutes": 29,
+   "runtimeFrom": "episodes",
+   "runtimeSeason": 2
+  },
+  {
    "id": "lost",
    "title": "Lost",
    "runtime": 60,
@@ -59500,6 +62890,111 @@
    "runtimeSeason": 2
   },
   {
+   "id": "malcolm-in-the-middle",
+   "title": "Malcolm in the Middle",
+   "runtime": 30,
+   "format": "series",
+   "franchise": null,
+   "universe": null,
+   "status": "ended",
+   "nextAirDate": null,
+   "tmdbId": 2004,
+   "poster": "/ckLLIsNy3Z0Go1PYHA2PHzVymUA.jpg",
+   "providers": [
+    {
+     "name": "Disney Plus",
+     "type": "flatrate",
+     "logo": "/5eZ872CghnHFLB1j8grszbrx0dx.png"
+    },
+    {
+     "name": "Hulu",
+     "type": "flatrate",
+     "logo": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
+    }
+   ],
+   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "seasons": [
+    {
+     "number": 1,
+     "name": "Season 1",
+     "episodes": 16,
+     "aired": 16,
+     "airDate": "2000-01-09",
+     "watched": false
+    },
+    {
+     "number": 2,
+     "name": "Season 2",
+     "episodes": 25,
+     "aired": 25,
+     "airDate": "2000-11-05",
+     "watched": false
+    },
+    {
+     "number": 3,
+     "name": "Season 3",
+     "episodes": 22,
+     "aired": 22,
+     "airDate": "2001-11-11",
+     "watched": false
+    },
+    {
+     "number": 4,
+     "name": "Season 4",
+     "episodes": 22,
+     "aired": 22,
+     "airDate": "2002-11-03",
+     "watched": false
+    },
+    {
+     "number": 5,
+     "name": "Season 5",
+     "episodes": 22,
+     "aired": 22,
+     "airDate": "2003-11-02",
+     "watched": false
+    },
+    {
+     "number": 6,
+     "name": "Season 6",
+     "episodes": 22,
+     "aired": 22,
+     "airDate": "2004-11-07",
+     "watched": false
+    },
+    {
+     "number": 7,
+     "name": "Season 7",
+     "episodes": 22,
+     "aired": 22,
+     "airDate": "2005-09-30",
+     "watched": false
+    }
+   ],
+   "votes": {
+    "weekly": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "hour": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "half": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "mini": {
+     "scotty": 0,
+     "shelby": 0
+    }
+   },
+   "addedAt": "2026-12-02T06:22:03.052Z",
+   "runtimeMinutes": 22,
+   "runtimeFrom": "episodes",
+   "runtimeSeason": 7
+  },
+  {
    "id": "mallorca-files",
    "title": "The Mallorca Files",
    "runtime": 60,
@@ -59615,6 +63110,92 @@
    "runtimeMinutes": 48,
    "runtimeFrom": "episodes",
    "runtimeSeason": 3
+  },
+  {
+   "id": "man-down",
+   "title": "Man Down",
+   "runtime": 30,
+   "format": "series",
+   "franchise": null,
+   "universe": null,
+   "status": "ended",
+   "nextAirDate": null,
+   "tmdbId": 52268,
+   "poster": "/s00xvEkk6cTuZdHPvxght2ZR3JJ.jpg",
+   "providers": [
+    {
+     "name": "Britbox Apple TV channel",
+     "type": "flatrate",
+     "logo": "/r5LXOt96llVEmgwAQeheJuxUaMR.png"
+    },
+    {
+     "name": "BritBox",
+     "type": "flatrate",
+     "logo": "/eZeWGG6DDIi4Kmu1z9RfTeZtqZX.png"
+    },
+    {
+     "name": "BritBox Amazon Channel",
+     "type": "flatrate",
+     "logo": "/dneArfNvYnCY0LQwDs6n0wVLpPh.png"
+    }
+   ],
+   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "seasons": [
+    {
+     "number": 1,
+     "name": "Series 1",
+     "episodes": 6,
+     "aired": 6,
+     "airDate": "2013-10-18",
+     "watched": false
+    },
+    {
+     "number": 2,
+     "name": "Series 2",
+     "episodes": 6,
+     "aired": 6,
+     "airDate": "2015-06-01",
+     "watched": false
+    },
+    {
+     "number": 3,
+     "name": "Series 3",
+     "episodes": 6,
+     "aired": 6,
+     "airDate": "2016-07-13",
+     "watched": false
+    },
+    {
+     "number": 4,
+     "name": "Series 4",
+     "episodes": 6,
+     "aired": 6,
+     "airDate": "2017-10-25",
+     "watched": false
+    }
+   ],
+   "votes": {
+    "weekly": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "hour": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "half": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "mini": {
+     "scotty": 0,
+     "shelby": 0
+    }
+   },
+   "addedAt": "2026-12-02T06:22:03.052Z",
+   "runtimeMinutes": 22,
+   "runtimeFrom": "episodes",
+   "runtimeSeason": 4
   },
   {
    "id": "manhunt",
@@ -60576,6 +64157,104 @@
    "runtimeSeason": 5
   },
   {
+   "id": "marvelous-mrs-maisel",
+   "title": "The Marvelous Mrs. Maisel",
+   "runtime": 60,
+   "format": "series",
+   "franchise": null,
+   "universe": null,
+   "status": "ended",
+   "tmdbId": 70796,
+   "poster": "/zS7fQiOZiKCVH2vlYSiIsFWW8hh.jpg",
+   "providers": [
+    {
+     "name": "Amazon Prime Video",
+     "type": "flatrate",
+     "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+    },
+    {
+     "name": "Amazon Prime Video with Ads",
+     "type": "flatrate",
+     "logo": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
+    },
+    {
+     "name": "Amazon Prime Video Free with Ads",
+     "type": "ads",
+     "logo": "/fuVBtr57kxnYzOILZ38xqSmBeyR.png"
+    },
+    {
+     "name": "Amazon MX Player",
+     "type": "ads",
+     "logo": "/46U3TOB3PhVDjA7qaFOuYSaGMiq.png"
+    }
+   ],
+   "providersUpdated": "2026-11-27T17:13:02.877Z",
+   "seasons": [
+    {
+     "number": 1,
+     "name": "Season 1",
+     "episodes": 8,
+     "aired": 8,
+     "airDate": "2017-03-16",
+     "watched": false
+    },
+    {
+     "number": 2,
+     "name": "Season 2",
+     "episodes": 10,
+     "aired": 10,
+     "airDate": "2018-12-04",
+     "watched": false
+    },
+    {
+     "number": 3,
+     "name": "Season 3",
+     "episodes": 8,
+     "aired": 8,
+     "airDate": "2019-12-05",
+     "watched": false
+    },
+    {
+     "number": 4,
+     "name": "Season 4",
+     "episodes": 8,
+     "aired": 8,
+     "airDate": "2022-02-17",
+     "watched": false
+    },
+    {
+     "number": 5,
+     "name": "Season 5",
+     "episodes": 9,
+     "aired": 9,
+     "airDate": "2023-04-13",
+     "watched": false
+    }
+   ],
+   "votes": {
+    "weekly": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "hour": {
+     "scotty": 10,
+     "shelby": 0
+    },
+    "half": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "mini": {
+     "scotty": 0,
+     "shelby": 0
+    }
+   },
+   "nextAirDate": null,
+   "runtimeMinutes": 57,
+   "runtimeFrom": "episodes",
+   "runtimeSeason": 5
+  },
+  {
    "id": "marvel-s-agent-carter",
    "title": "Marvel's Agent Carter",
    "runtime": 60,
@@ -60774,104 +64453,6 @@
    "runtimeMinutes": 44,
    "runtimeFrom": "episodes",
    "runtimeSeason": 7
-  },
-  {
-   "id": "marvelous-mrs-maisel",
-   "title": "The Marvelous Mrs. Maisel",
-   "runtime": 60,
-   "format": "series",
-   "franchise": null,
-   "universe": null,
-   "status": "ended",
-   "tmdbId": 70796,
-   "poster": "/zS7fQiOZiKCVH2vlYSiIsFWW8hh.jpg",
-   "providers": [
-    {
-     "name": "Amazon Prime Video",
-     "type": "flatrate",
-     "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
-    },
-    {
-     "name": "Amazon Prime Video with Ads",
-     "type": "flatrate",
-     "logo": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
-    },
-    {
-     "name": "Amazon Prime Video Free with Ads",
-     "type": "ads",
-     "logo": "/fuVBtr57kxnYzOILZ38xqSmBeyR.png"
-    },
-    {
-     "name": "Amazon MX Player",
-     "type": "ads",
-     "logo": "/46U3TOB3PhVDjA7qaFOuYSaGMiq.png"
-    }
-   ],
-   "providersUpdated": "2026-11-27T17:13:02.877Z",
-   "seasons": [
-    {
-     "number": 1,
-     "name": "Season 1",
-     "episodes": 8,
-     "aired": 8,
-     "airDate": "2017-03-16",
-     "watched": false
-    },
-    {
-     "number": 2,
-     "name": "Season 2",
-     "episodes": 10,
-     "aired": 10,
-     "airDate": "2018-12-04",
-     "watched": false
-    },
-    {
-     "number": 3,
-     "name": "Season 3",
-     "episodes": 8,
-     "aired": 8,
-     "airDate": "2019-12-05",
-     "watched": false
-    },
-    {
-     "number": 4,
-     "name": "Season 4",
-     "episodes": 8,
-     "aired": 8,
-     "airDate": "2022-02-17",
-     "watched": false
-    },
-    {
-     "number": 5,
-     "name": "Season 5",
-     "episodes": 9,
-     "aired": 9,
-     "airDate": "2023-04-13",
-     "watched": false
-    }
-   ],
-   "votes": {
-    "weekly": {
-     "scotty": 0,
-     "shelby": 0
-    },
-    "hour": {
-     "scotty": 10,
-     "shelby": 0
-    },
-    "half": {
-     "scotty": 0,
-     "shelby": 0
-    },
-    "mini": {
-     "scotty": 0,
-     "shelby": 0
-    }
-   },
-   "nextAirDate": null,
-   "runtimeMinutes": 57,
-   "runtimeFrom": "episodes",
-   "runtimeSeason": 5
   },
   {
    "id": "marvel-s-what-if",
@@ -62571,6 +66152,107 @@
    "runtimeSeason": 1
   },
   {
+   "id": "metalocalypse",
+   "title": "Metalocalypse",
+   "runtime": 30,
+   "format": "series",
+   "franchise": null,
+   "universe": null,
+   "status": "ended",
+   "nextAirDate": null,
+   "tmdbId": 653,
+   "poster": "/aJ8e3EjggpnnGOPjLRUka6lt1Ly.jpg",
+   "providers": [
+    {
+     "name": "Adult Swim",
+     "type": "flatrate",
+     "logo": "/lEboSJfLzmtWaoLsms0jYBxYqka.png"
+    },
+    {
+     "name": "Spectrum On Demand",
+     "type": "free",
+     "logo": "/6qPtM96UZkt3Bu4ZFPsDeHFWUZ2.png"
+    },
+    {
+     "name": "Amazon Video",
+     "type": "buy",
+     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+    },
+    {
+     "name": "Apple TV Store",
+     "type": "buy",
+     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+    },
+    {
+     "name": "Google Play Movies",
+     "type": "buy",
+     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+    },
+    {
+     "name": "Fandango At Home",
+     "type": "buy",
+     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+    }
+   ],
+   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "seasons": [
+    {
+     "number": 1,
+     "name": "Season 1",
+     "episodes": 20,
+     "aired": 20,
+     "airDate": "2006-08-06",
+     "watched": false
+    },
+    {
+     "number": 2,
+     "name": "Season 2",
+     "episodes": 20,
+     "aired": 20,
+     "airDate": "2007-09-23",
+     "watched": false
+    },
+    {
+     "number": 3,
+     "name": "Season 3",
+     "episodes": 10,
+     "aired": 10,
+     "airDate": "2009-11-08",
+     "watched": false
+    },
+    {
+     "number": 4,
+     "name": "Season 4",
+     "episodes": 12,
+     "aired": 12,
+     "airDate": "2012-04-29",
+     "watched": false
+    }
+   ],
+   "votes": {
+    "weekly": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "hour": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "half": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "mini": {
+     "scotty": 0,
+     "shelby": 0
+    }
+   },
+   "addedAt": "2026-12-02T06:22:03.052Z",
+   "runtimeMinutes": 11,
+   "runtimeFrom": "episodes",
+   "runtimeSeason": 4
+  },
+  {
    "id": "mick",
    "title": "The Mick",
    "runtime": 30,
@@ -62653,6 +66335,63 @@
    "runtimeMinutes": 22,
    "runtimeFrom": "episodes",
    "runtimeSeason": 2
+  },
+  {
+   "id": "mid-century-modern",
+   "title": "Mid-Century Modern",
+   "runtime": 30,
+   "format": "series",
+   "franchise": null,
+   "universe": null,
+   "status": "ended",
+   "nextAirDate": null,
+   "tmdbId": 261363,
+   "poster": "/tiOqjhKjaxXlkKs5IPlmvR02ELv.jpg",
+   "providers": [
+    {
+     "name": "Disney Plus",
+     "type": "flatrate",
+     "logo": "/5eZ872CghnHFLB1j8grszbrx0dx.png"
+    },
+    {
+     "name": "Hulu",
+     "type": "flatrate",
+     "logo": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
+    }
+   ],
+   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "seasons": [
+    {
+     "number": 1,
+     "name": "Season 1",
+     "episodes": 10,
+     "aired": 10,
+     "airDate": "2025-03-28",
+     "watched": false
+    }
+   ],
+   "votes": {
+    "weekly": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "hour": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "half": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "mini": {
+     "scotty": 0,
+     "shelby": 0
+    }
+   },
+   "addedAt": "2026-12-02T06:22:03.052Z",
+   "runtimeMinutes": 23.5,
+   "runtimeFrom": "episodes",
+   "runtimeSeason": 1
   },
   {
    "id": "middle",
@@ -64345,6 +68084,62 @@
    "runtimeSeason": 1
   },
   {
+   "id": "monsters-inside-the-24-faces-of-billy-milligan",
+   "title": "Monsters Inside: The 24 Faces of Billy Milligan",
+   "runtime": 60,
+   "format": "mini",
+   "franchise": null,
+   "universe": null,
+   "status": "ended",
+   "tmdbId": 132105,
+   "poster": "/w4BvMx1wNVYFLeXHuGm66OENZEh.jpg",
+   "providers": [
+    {
+     "name": "Netflix",
+     "type": "flatrate",
+     "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+    },
+    {
+     "name": "Netflix Standard with Ads",
+     "type": "flatrate",
+     "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+    }
+   ],
+   "providersUpdated": "2026-11-30T19:57:03.863Z",
+   "seasons": [
+    {
+     "number": 1,
+     "name": "Season 1",
+     "episodes": 4,
+     "aired": 4,
+     "airDate": "2021-09-22",
+     "watched": false
+    }
+   ],
+   "votes": {
+    "weekly": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "hour": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "half": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "mini": {
+     "scotty": 0,
+     "shelby": 0
+    }
+   },
+   "nextAirDate": null,
+   "runtimeMinutes": 60,
+   "runtimeFrom": "episodes",
+   "runtimeSeason": 1
+  },
+  {
    "id": "monster-the-lizzie-borden-story",
    "title": "Monster: The Lizzie Borden Story",
    "runtime": 60,
@@ -64398,62 +68193,6 @@
    "addedAt": "2026-09-20T23:31:22.352Z",
    "nextAirDate": null,
    "runtimeMinutes": 48,
-   "runtimeFrom": "episodes",
-   "runtimeSeason": 1
-  },
-  {
-   "id": "monsters-inside-the-24-faces-of-billy-milligan",
-   "title": "Monsters Inside: The 24 Faces of Billy Milligan",
-   "runtime": 60,
-   "format": "mini",
-   "franchise": null,
-   "universe": null,
-   "status": "ended",
-   "tmdbId": 132105,
-   "poster": "/w4BvMx1wNVYFLeXHuGm66OENZEh.jpg",
-   "providers": [
-    {
-     "name": "Netflix",
-     "type": "flatrate",
-     "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
-    },
-    {
-     "name": "Netflix Standard with Ads",
-     "type": "flatrate",
-     "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
-    }
-   ],
-   "providersUpdated": "2026-11-30T19:57:03.863Z",
-   "seasons": [
-    {
-     "number": 1,
-     "name": "Season 1",
-     "episodes": 4,
-     "aired": 4,
-     "airDate": "2021-09-22",
-     "watched": false
-    }
-   ],
-   "votes": {
-    "weekly": {
-     "scotty": 0,
-     "shelby": 0
-    },
-    "hour": {
-     "scotty": 0,
-     "shelby": 0
-    },
-    "half": {
-     "scotty": 0,
-     "shelby": 0
-    },
-    "mini": {
-     "scotty": 0,
-     "shelby": 0
-    }
-   },
-   "nextAirDate": null,
-   "runtimeMinutes": 60,
    "runtimeFrom": "episodes",
    "runtimeSeason": 1
   },
@@ -64601,6 +68340,119 @@
    "runtimeMinutes": 28,
    "runtimeFrom": "episodes",
    "runtimeSeason": 4
+  },
+  {
+   "id": "moone-boy",
+   "title": "Moone Boy",
+   "runtime": 30,
+   "format": "series",
+   "franchise": null,
+   "universe": null,
+   "status": "ended",
+   "nextAirDate": null,
+   "tmdbId": 56817,
+   "poster": "/8xTjUsevqYd3lYRpbDHk4ZOezTN.jpg",
+   "providers": [
+    {
+     "name": "Amazon Prime Video",
+     "type": "flatrate",
+     "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+    },
+    {
+     "name": "Peacock Premium",
+     "type": "flatrate",
+     "logo": "/a1UIdq5BrkcAxnxcUhFsNbXnxeu.png"
+    },
+    {
+     "name": "Britbox Apple TV channel",
+     "type": "flatrate",
+     "logo": "/r5LXOt96llVEmgwAQeheJuxUaMR.png"
+    },
+    {
+     "name": "Amazon Prime Video with Ads",
+     "type": "flatrate",
+     "logo": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
+    },
+    {
+     "name": "Peacock Premium Plus",
+     "type": "flatrate",
+     "logo": "/yrEwyMzEKdqAoGhaWUARtIxByol.png"
+    },
+    {
+     "name": "Hoopla",
+     "type": "free",
+     "logo": "/gtjNBzAoGgUtYzt0UKXmwG34WWL.png"
+    },
+    {
+     "name": "Amazon Video",
+     "type": "buy",
+     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+    },
+    {
+     "name": "Apple TV Store",
+     "type": "buy",
+     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+    },
+    {
+     "name": "Google Play Movies",
+     "type": "buy",
+     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+    },
+    {
+     "name": "Fandango At Home",
+     "type": "buy",
+     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+    }
+   ],
+   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "seasons": [
+    {
+     "number": 1,
+     "name": "Series 1",
+     "episodes": 6,
+     "aired": 6,
+     "airDate": "2012-09-14",
+     "watched": false
+    },
+    {
+     "number": 2,
+     "name": "Series 2",
+     "episodes": 6,
+     "aired": 6,
+     "airDate": "2014-02-17",
+     "watched": false
+    },
+    {
+     "number": 3,
+     "name": "Series 3",
+     "episodes": 6,
+     "aired": 6,
+     "airDate": "2015-03-02",
+     "watched": false
+    }
+   ],
+   "votes": {
+    "weekly": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "hour": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "half": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "mini": {
+     "scotty": 0,
+     "shelby": 0
+    }
+   },
+   "addedAt": "2026-12-02T06:22:03.052Z",
+   "runtimeMinutes": 22,
+   "runtimeFrom": "episodes",
+   "runtimeSeason": 3
   },
   {
    "id": "moon-knight",
@@ -64909,6 +68761,124 @@
    "runtimeMinutes": 59,
    "runtimeFrom": "episodes",
    "runtimeSeason": 1
+  },
+  {
+   "id": "motherland",
+   "title": "Motherland",
+   "runtime": 30,
+   "format": "series",
+   "franchise": null,
+   "universe": null,
+   "status": "ended",
+   "nextAirDate": null,
+   "tmdbId": 67804,
+   "poster": "/n7usotT9Vc3is9Hw3dLsnTzLDxP.jpg",
+   "providers": [
+    {
+     "name": "Britbox Apple TV channel",
+     "type": "flatrate",
+     "logo": "/r5LXOt96llVEmgwAQeheJuxUaMR.png"
+    },
+    {
+     "name": "AMC+ Amazon Channel",
+     "type": "flatrate",
+     "logo": "/tg5ufQ1GkYDCMxSSxemfeKWcvRe.png"
+    },
+    {
+     "name": "BritBox",
+     "type": "flatrate",
+     "logo": "/eZeWGG6DDIi4Kmu1z9RfTeZtqZX.png"
+    },
+    {
+     "name": "BritBox Amazon Channel",
+     "type": "flatrate",
+     "logo": "/dneArfNvYnCY0LQwDs6n0wVLpPh.png"
+    },
+    {
+     "name": "Spectrum On Demand",
+     "type": "flatrate",
+     "logo": "/6qPtM96UZkt3Bu4ZFPsDeHFWUZ2.png"
+    },
+    {
+     "name": "Lionsgate+ Amazon Channel",
+     "type": "flatrate",
+     "logo": "/1356slxu4QrHOMrEVDKHJXRo5sW.png"
+    },
+    {
+     "name": "Amazon Prime Video",
+     "type": "free",
+     "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+    },
+    {
+     "name": "Amazon Video",
+     "type": "buy",
+     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+    },
+    {
+     "name": "Apple TV Store",
+     "type": "buy",
+     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+    },
+    {
+     "name": "Google Play Movies",
+     "type": "buy",
+     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+    },
+    {
+     "name": "Fandango At Home",
+     "type": "buy",
+     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+    }
+   ],
+   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "seasons": [
+    {
+     "number": 1,
+     "name": "Series 1",
+     "episodes": 6,
+     "aired": 6,
+     "airDate": "2017-11-07",
+     "watched": false
+    },
+    {
+     "number": 2,
+     "name": "Series 2",
+     "episodes": 6,
+     "aired": 6,
+     "airDate": "2019-10-07",
+     "watched": false
+    },
+    {
+     "number": 3,
+     "name": "Series 3",
+     "episodes": 5,
+     "aired": 5,
+     "airDate": "2021-05-10",
+     "watched": false
+    }
+   ],
+   "votes": {
+    "weekly": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "hour": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "half": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "mini": {
+     "scotty": 0,
+     "shelby": 0
+    }
+   },
+   "addedAt": "2026-12-02T06:22:03.052Z",
+   "runtimeMinutes": 29,
+   "runtimeFrom": "episodes",
+   "runtimeSeason": 3
   },
   {
    "id": "movies-that-made-us",
@@ -65450,107 +69420,6 @@
    "runtimeSeason": 4
   },
   {
-   "id": "mr-show-with-bob-and-david",
-   "title": "Mr. Show with Bob and David",
-   "runtime": 30,
-   "format": "series",
-   "franchise": null,
-   "universe": null,
-   "status": "ended",
-   "nextAirDate": null,
-   "tmdbId": 610,
-   "poster": "/rNPF7Zad87aXa7bQt4W4AYmnwL4.jpg",
-   "providers": [
-    {
-     "name": "HBO Max Amazon Channel",
-     "type": "flatrate",
-     "logo": "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png"
-    },
-    {
-     "name": "HBO Max",
-     "type": "flatrate",
-     "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
-    },
-    {
-     "name": "Amazon Video",
-     "type": "buy",
-     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
-    },
-    {
-     "name": "Apple TV Store",
-     "type": "buy",
-     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
-    },
-    {
-     "name": "Google Play Movies",
-     "type": "buy",
-     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
-    },
-    {
-     "name": "Fandango At Home",
-     "type": "buy",
-     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
-    }
-   ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
-   "seasons": [
-    {
-     "number": 1,
-     "name": "Season 1",
-     "episodes": 4,
-     "aired": 4,
-     "airDate": "1995-11-03",
-     "watched": false
-    },
-    {
-     "number": 2,
-     "name": "Season 2",
-     "episodes": 6,
-     "aired": 6,
-     "airDate": "1996-11-15",
-     "watched": false
-    },
-    {
-     "number": 3,
-     "name": "Season 3",
-     "episodes": 10,
-     "aired": 10,
-     "airDate": "1997-09-12",
-     "watched": false
-    },
-    {
-     "number": 4,
-     "name": "Season 4",
-     "episodes": 10,
-     "aired": 10,
-     "airDate": "1998-10-26",
-     "watched": false
-    }
-   ],
-   "votes": {
-    "weekly": {
-     "scotty": 0,
-     "shelby": 0
-    },
-    "hour": {
-     "scotty": 0,
-     "shelby": 0
-    },
-    "half": {
-     "scotty": 0,
-     "shelby": 0
-    },
-    "mini": {
-     "scotty": 0,
-     "shelby": 0
-    }
-   },
-   "addedAt": "2026-09-14T14:56:32.331Z",
-   "runtimeMinutes": 27.5,
-   "runtimeFrom": "episodes",
-   "runtimeSeason": 4
-  },
-  {
    "id": "mrs-america",
    "title": "Mrs. America",
    "runtime": 60,
@@ -65755,6 +69624,107 @@
      "shelby": 0
     }
    }
+  },
+  {
+   "id": "mr-show-with-bob-and-david",
+   "title": "Mr. Show with Bob and David",
+   "runtime": 30,
+   "format": "series",
+   "franchise": null,
+   "universe": null,
+   "status": "ended",
+   "nextAirDate": null,
+   "tmdbId": 610,
+   "poster": "/rNPF7Zad87aXa7bQt4W4AYmnwL4.jpg",
+   "providers": [
+    {
+     "name": "HBO Max Amazon Channel",
+     "type": "flatrate",
+     "logo": "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png"
+    },
+    {
+     "name": "HBO Max",
+     "type": "flatrate",
+     "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
+    },
+    {
+     "name": "Amazon Video",
+     "type": "buy",
+     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+    },
+    {
+     "name": "Apple TV Store",
+     "type": "buy",
+     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+    },
+    {
+     "name": "Google Play Movies",
+     "type": "buy",
+     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+    },
+    {
+     "name": "Fandango At Home",
+     "type": "buy",
+     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+    }
+   ],
+   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "seasons": [
+    {
+     "number": 1,
+     "name": "Season 1",
+     "episodes": 4,
+     "aired": 4,
+     "airDate": "1995-11-03",
+     "watched": false
+    },
+    {
+     "number": 2,
+     "name": "Season 2",
+     "episodes": 6,
+     "aired": 6,
+     "airDate": "1996-11-15",
+     "watched": false
+    },
+    {
+     "number": 3,
+     "name": "Season 3",
+     "episodes": 10,
+     "aired": 10,
+     "airDate": "1997-09-12",
+     "watched": false
+    },
+    {
+     "number": 4,
+     "name": "Season 4",
+     "episodes": 10,
+     "aired": 10,
+     "airDate": "1998-10-26",
+     "watched": false
+    }
+   ],
+   "votes": {
+    "weekly": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "hour": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "half": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "mini": {
+     "scotty": 0,
+     "shelby": 0
+    }
+   },
+   "addedAt": "2026-09-14T14:56:32.331Z",
+   "runtimeMinutes": 27.5,
+   "runtimeFrom": "episodes",
+   "runtimeSeason": 4
   },
   {
    "id": "mr-throwback",
@@ -68513,6 +72483,130 @@
    "runtimeSeason": 1
   },
   {
+   "id": "newsradio",
+   "title": "NewsRadio",
+   "runtime": 30,
+   "format": "series",
+   "franchise": null,
+   "universe": null,
+   "status": "ended",
+   "nextAirDate": null,
+   "tmdbId": 3968,
+   "poster": "/nP698ZfQ9OqCXnxhEPapa8QOgdX.jpg",
+   "providers": [
+    {
+     "name": "Amazon Prime Video",
+     "type": "flatrate",
+     "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+    },
+    {
+     "name": "Amazon Prime Video with Ads",
+     "type": "flatrate",
+     "logo": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
+    },
+    {
+     "name": "The Roku Channel",
+     "type": "ads",
+     "logo": "/b7uhrYJtAe7b1ieJGg705vTbwrX.png"
+    },
+    {
+     "name": "Plex",
+     "type": "ads",
+     "logo": "/blAEhvx3XX8sV0fFVFk88FFjubs.png"
+    },
+    {
+     "name": "Tubi TV",
+     "type": "ads",
+     "logo": "/9dEuvA8wg5TSeFBZlPxSVxFdimJ.png"
+    },
+    {
+     "name": "Amazon Video",
+     "type": "buy",
+     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+    },
+    {
+     "name": "Apple TV Store",
+     "type": "buy",
+     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+    },
+    {
+     "name": "Google Play Movies",
+     "type": "buy",
+     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+    },
+    {
+     "name": "Fandango At Home",
+     "type": "buy",
+     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+    }
+   ],
+   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "seasons": [
+    {
+     "number": 1,
+     "name": "Season 1",
+     "episodes": 7,
+     "aired": 7,
+     "airDate": "1995-03-21",
+     "watched": false
+    },
+    {
+     "number": 2,
+     "name": "Season 2",
+     "episodes": 21,
+     "aired": 21,
+     "airDate": "1995-09-19",
+     "watched": false
+    },
+    {
+     "number": 3,
+     "name": "Season 3",
+     "episodes": 25,
+     "aired": 25,
+     "airDate": "1996-09-18",
+     "watched": false
+    },
+    {
+     "number": 4,
+     "name": "Season 4",
+     "episodes": 22,
+     "aired": 22,
+     "airDate": "1997-09-23",
+     "watched": false
+    },
+    {
+     "number": 5,
+     "name": "Season 5",
+     "episodes": 22,
+     "aired": 22,
+     "airDate": "1998-09-23",
+     "watched": false
+    }
+   ],
+   "votes": {
+    "weekly": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "hour": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "half": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "mini": {
+     "scotty": 0,
+     "shelby": 0
+    }
+   },
+   "addedAt": "2026-12-02T06:22:03.052Z",
+   "runtimeMinutes": 30,
+   "runtimeFrom": "episodes",
+   "runtimeSeason": 5
+  },
+  {
    "id": "newsroom",
    "title": "The Newsroom",
    "runtime": 60,
@@ -68675,6 +72769,157 @@
    "runtimeMinutes": 52.5,
    "runtimeFrom": "episodes",
    "runtimeSeason": 3
+  },
+  {
+   "id": "night-court",
+   "title": "Night Court",
+   "runtime": 30,
+   "format": "series",
+   "franchise": null,
+   "universe": null,
+   "status": "ended",
+   "nextAirDate": null,
+   "tmdbId": 162,
+   "poster": "/bpEVtr4NCkbmTdponemKSjt9POc.jpg",
+   "providers": [
+    {
+     "name": "Amazon Prime Video",
+     "type": "flatrate",
+     "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+    },
+    {
+     "name": "Philo",
+     "type": "flatrate",
+     "logo": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png"
+    },
+    {
+     "name": "YouTube TV",
+     "type": "flatrate",
+     "logo": "/48bVXEIyCLSL9pZUQ7gB9ToyWto.png"
+    },
+    {
+     "name": "Amazon Prime Video with Ads",
+     "type": "flatrate",
+     "logo": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
+    },
+    {
+     "name": "Amazon Video",
+     "type": "rent",
+     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+    },
+    {
+     "name": "Apple TV Store",
+     "type": "buy",
+     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+    },
+    {
+     "name": "Google Play Movies",
+     "type": "buy",
+     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+    },
+    {
+     "name": "Fandango At Home",
+     "type": "buy",
+     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+    }
+   ],
+   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "seasons": [
+    {
+     "number": 1,
+     "name": "Season 1",
+     "episodes": 13,
+     "aired": 13,
+     "airDate": "1984-01-04",
+     "watched": false
+    },
+    {
+     "number": 2,
+     "name": "Season 2",
+     "episodes": 22,
+     "aired": 22,
+     "airDate": "1984-09-27",
+     "watched": false
+    },
+    {
+     "number": 3,
+     "name": "Season 3",
+     "episodes": 22,
+     "aired": 22,
+     "airDate": "1985-09-26",
+     "watched": false
+    },
+    {
+     "number": 4,
+     "name": "Season 4",
+     "episodes": 22,
+     "aired": 22,
+     "airDate": "1986-10-02",
+     "watched": false
+    },
+    {
+     "number": 5,
+     "name": "Season 5",
+     "episodes": 22,
+     "aired": 22,
+     "airDate": "1987-09-17",
+     "watched": false
+    },
+    {
+     "number": 6,
+     "name": "Season 6",
+     "episodes": 22,
+     "aired": 22,
+     "airDate": "1988-10-26",
+     "watched": false
+    },
+    {
+     "number": 7,
+     "name": "Season 7",
+     "episodes": 24,
+     "aired": 24,
+     "airDate": "1989-09-27",
+     "watched": false
+    },
+    {
+     "number": 8,
+     "name": "Season 8",
+     "episodes": 24,
+     "aired": 24,
+     "airDate": "1990-09-28",
+     "watched": false
+    },
+    {
+     "number": 9,
+     "name": "Season 9",
+     "episodes": 22,
+     "aired": 22,
+     "airDate": "1991-09-18",
+     "watched": false
+    }
+   ],
+   "votes": {
+    "weekly": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "hour": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "half": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "mini": {
+     "scotty": 0,
+     "shelby": 0
+    }
+   },
+   "addedAt": "2026-12-02T06:22:03.052Z",
+   "runtimeMinutes": 24,
+   "runtimeFrom": "episodes",
+   "runtimeSeason": 9
   },
   {
    "id": "night-manager",
@@ -69097,6 +73342,79 @@
    "runtimeSeason": 1
   },
   {
+   "id": "nobody-wants-this",
+   "title": "Nobody Wants This",
+   "runtime": 30,
+   "format": "series",
+   "franchise": null,
+   "universe": null,
+   "status": "returning",
+   "nextAirDate": null,
+   "tmdbId": 250923,
+   "poster": "/1RNtqMeSNNBkXqK8WPUMf72vGrt.jpg",
+   "providers": [
+    {
+     "name": "Netflix",
+     "type": "flatrate",
+     "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+    },
+    {
+     "name": "Netflix Standard with Ads",
+     "type": "flatrate",
+     "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+    }
+   ],
+   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "seasons": [
+    {
+     "number": 1,
+     "name": "Season 1",
+     "episodes": 10,
+     "aired": 10,
+     "airDate": "2024-09-26",
+     "watched": false
+    },
+    {
+     "number": 2,
+     "name": "Season 2",
+     "episodes": 10,
+     "aired": 10,
+     "airDate": "2025-10-23",
+     "watched": false
+    },
+    {
+     "number": 3,
+     "name": "Season 3",
+     "episodes": 10,
+     "aired": 10,
+     "airDate": "2026-10-22",
+     "watched": false
+    }
+   ],
+   "votes": {
+    "weekly": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "hour": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "half": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "mini": {
+     "scotty": 0,
+     "shelby": 0
+    }
+   },
+   "addedAt": "2026-12-02T06:22:03.052Z",
+   "runtimeMinutes": 28.5,
+   "runtimeFrom": "episodes",
+   "runtimeSeason": 3
+  },
+  {
    "id": "nora-from-queens",
    "title": "Nora from Queens",
    "runtime": 30,
@@ -69127,83 +73445,6 @@
      "shelby": 0
     }
    }
-  },
-  {
-   "id": "norm-show",
-   "title": "The Norm Show",
-   "runtime": 30,
-   "format": "series",
-   "franchise": null,
-   "universe": null,
-   "status": "ended",
-   "nextAirDate": null,
-   "tmdbId": 1320,
-   "poster": "/wP6ZoZQ7d14vY50UqnV1VNhwF2I.jpg",
-   "providers": [
-    {
-     "name": "Amazon Video",
-     "type": "buy",
-     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
-    },
-    {
-     "name": "Apple TV Store",
-     "type": "buy",
-     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
-    },
-    {
-     "name": "Fandango At Home",
-     "type": "buy",
-     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
-    }
-   ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
-   "seasons": [
-    {
-     "number": 1,
-     "name": "Season 1",
-     "episodes": 10,
-     "aired": 10,
-     "airDate": "1999-03-24",
-     "watched": false
-    },
-    {
-     "number": 2,
-     "name": "Season 2",
-     "episodes": 20,
-     "aired": 20,
-     "airDate": "1999-09-22",
-     "watched": false
-    },
-    {
-     "number": 3,
-     "name": "Season 3",
-     "episodes": 24,
-     "aired": 24,
-     "airDate": "2000-10-03",
-     "watched": false
-    }
-   ],
-   "votes": {
-    "weekly": {
-     "scotty": 0,
-     "shelby": 0
-    },
-    "hour": {
-     "scotty": 0,
-     "shelby": 0
-    },
-    "half": {
-     "scotty": 0,
-     "shelby": 0
-    },
-    "mini": {
-     "scotty": 0,
-     "shelby": 0
-    }
-   },
-   "addedAt": "2026-09-15T23:53:59.270Z",
-   "runtimeMinutes": 22,
-   "runtimeFrom": "listed"
   },
   {
    "id": "normal-people",
@@ -69326,6 +73567,83 @@
    "runtimeMinutes": 30,
    "runtimeFrom": "episodes",
    "runtimeSeason": 1
+  },
+  {
+   "id": "norm-show",
+   "title": "The Norm Show",
+   "runtime": 30,
+   "format": "series",
+   "franchise": null,
+   "universe": null,
+   "status": "ended",
+   "nextAirDate": null,
+   "tmdbId": 1320,
+   "poster": "/wP6ZoZQ7d14vY50UqnV1VNhwF2I.jpg",
+   "providers": [
+    {
+     "name": "Amazon Video",
+     "type": "buy",
+     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+    },
+    {
+     "name": "Apple TV Store",
+     "type": "buy",
+     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+    },
+    {
+     "name": "Fandango At Home",
+     "type": "buy",
+     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+    }
+   ],
+   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "seasons": [
+    {
+     "number": 1,
+     "name": "Season 1",
+     "episodes": 10,
+     "aired": 10,
+     "airDate": "1999-03-24",
+     "watched": false
+    },
+    {
+     "number": 2,
+     "name": "Season 2",
+     "episodes": 20,
+     "aired": 20,
+     "airDate": "1999-09-22",
+     "watched": false
+    },
+    {
+     "number": 3,
+     "name": "Season 3",
+     "episodes": 24,
+     "aired": 24,
+     "airDate": "2000-10-03",
+     "watched": false
+    }
+   ],
+   "votes": {
+    "weekly": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "hour": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "half": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "mini": {
+     "scotty": 0,
+     "shelby": 0
+    }
+   },
+   "addedAt": "2026-09-15T23:53:59.270Z",
+   "runtimeMinutes": 22,
+   "runtimeFrom": "listed"
   },
   {
    "id": "northern-exposure",
@@ -72429,6 +76747,83 @@
    "runtimeSeason": 1
   },
   {
+   "id": "over-the-garden-wall",
+   "title": "Over the Garden Wall",
+   "runtime": 30,
+   "format": "mini",
+   "franchise": null,
+   "universe": null,
+   "status": "ended",
+   "nextAirDate": null,
+   "tmdbId": 61617,
+   "poster": "/m3lU8n7WxzMecxKZcqhq5y5ESy.jpg",
+   "providers": [
+    {
+     "name": "Amazon Prime Video",
+     "type": "flatrate",
+     "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+    },
+    {
+     "name": "Hulu",
+     "type": "flatrate",
+     "logo": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
+    },
+    {
+     "name": "Amazon Prime Video with Ads",
+     "type": "flatrate",
+     "logo": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
+    },
+    {
+     "name": "Amazon Video",
+     "type": "buy",
+     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+    },
+    {
+     "name": "Google Play Movies",
+     "type": "buy",
+     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+    },
+    {
+     "name": "Fandango At Home",
+     "type": "buy",
+     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+    }
+   ],
+   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "seasons": [
+    {
+     "number": 1,
+     "name": "Miniseries",
+     "episodes": 10,
+     "aired": 10,
+     "airDate": "2014-11-03",
+     "watched": false
+    }
+   ],
+   "votes": {
+    "weekly": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "hour": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "half": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "mini": {
+     "scotty": 0,
+     "shelby": 0
+    }
+   },
+   "addedAt": "2026-12-02T06:22:03.052Z",
+   "runtimeMinutes": 12,
+   "runtimeFrom": "episodes",
+   "runtimeSeason": 1
+  },
+  {
    "id": "oz",
    "title": "Oz",
    "runtime": 60,
@@ -72885,6 +77280,38 @@
    "runtimeSeason": 2
   },
   {
+   "id": "pam-and-tommy",
+   "title": "Pam and Tommy",
+   "runtime": 60,
+   "format": "mini",
+   "franchise": null,
+   "universe": null,
+   "status": "unknown",
+   "tmdbId": null,
+   "poster": null,
+   "providers": [],
+   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "seasons": [],
+   "votes": {
+    "weekly": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "hour": {
+     "scotty": 2,
+     "shelby": 0
+    },
+    "half": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "mini": {
+     "scotty": 15,
+     "shelby": 0
+    }
+   }
+  },
+  {
    "id": "pam-tommy",
    "title": "Pam & Tommy",
    "runtime": 60,
@@ -72960,38 +77387,6 @@
    "runtimeMinutes": 42.5,
    "runtimeFrom": "episodes",
    "runtimeSeason": 1
-  },
-  {
-   "id": "pam-and-tommy",
-   "title": "Pam and Tommy",
-   "runtime": 60,
-   "format": "mini",
-   "franchise": null,
-   "universe": null,
-   "status": "unknown",
-   "tmdbId": null,
-   "poster": null,
-   "providers": [],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
-   "seasons": [],
-   "votes": {
-    "weekly": {
-     "scotty": 0,
-     "shelby": 0
-    },
-    "hour": {
-     "scotty": 2,
-     "shelby": 0
-    },
-    "half": {
-     "scotty": 0,
-     "shelby": 0
-    },
-    "mini": {
-     "scotty": 15,
-     "shelby": 0
-    }
-   }
   },
   {
    "id": "paper",
@@ -73921,81 +78316,6 @@
    "runtimeSeason": 6
   },
   {
-   "id": "pee-wee-as-himself",
-   "title": "Pee-Wee As Himself",
-   "runtime": 60,
-   "format": "mini",
-   "franchise": null,
-   "universe": null,
-   "status": "ended",
-   "tmdbId": 277685,
-   "poster": "/245axX0GN2QQE8KwXGKEvAVl1YP.jpg",
-   "providers": [
-    {
-     "name": "HBO Max Amazon Channel",
-     "type": "flatrate",
-     "logo": "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png"
-    },
-    {
-     "name": "HBO Max",
-     "type": "flatrate",
-     "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
-    },
-    {
-     "name": "Amazon Video",
-     "type": "buy",
-     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
-    },
-    {
-     "name": "Apple TV Store",
-     "type": "buy",
-     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
-    },
-    {
-     "name": "Google Play Movies",
-     "type": "buy",
-     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
-    },
-    {
-     "name": "Fandango At Home",
-     "type": "buy",
-     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
-    }
-   ],
-   "providersUpdated": "2026-11-30T19:57:03.863Z",
-   "seasons": [
-    {
-     "number": 1,
-     "name": "Miniseries",
-     "episodes": 2,
-     "aired": 2,
-     "airDate": "2025-05-23",
-     "watched": false
-    }
-   ],
-   "votes": {
-    "weekly": {
-     "scotty": 0,
-     "shelby": 0
-    },
-    "hour": {
-     "scotty": 0,
-     "shelby": 0
-    },
-    "half": {
-     "scotty": 0,
-     "shelby": 0
-    },
-    "mini": {
-     "scotty": 0,
-     "shelby": 0
-    }
-   },
-   "nextAirDate": null,
-   "runtimeMinutes": 102,
-   "runtimeFrom": "last"
-  },
-  {
    "id": "peep-show",
    "title": "Peep Show",
    "runtime": 30,
@@ -74180,6 +78500,81 @@
    "runtimeMinutes": 24,
    "runtimeFrom": "episodes",
    "runtimeSeason": 9
+  },
+  {
+   "id": "pee-wee-as-himself",
+   "title": "Pee-Wee As Himself",
+   "runtime": 60,
+   "format": "mini",
+   "franchise": null,
+   "universe": null,
+   "status": "ended",
+   "tmdbId": 277685,
+   "poster": "/245axX0GN2QQE8KwXGKEvAVl1YP.jpg",
+   "providers": [
+    {
+     "name": "HBO Max Amazon Channel",
+     "type": "flatrate",
+     "logo": "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png"
+    },
+    {
+     "name": "HBO Max",
+     "type": "flatrate",
+     "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
+    },
+    {
+     "name": "Amazon Video",
+     "type": "buy",
+     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+    },
+    {
+     "name": "Apple TV Store",
+     "type": "buy",
+     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+    },
+    {
+     "name": "Google Play Movies",
+     "type": "buy",
+     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+    },
+    {
+     "name": "Fandango At Home",
+     "type": "buy",
+     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+    }
+   ],
+   "providersUpdated": "2026-11-30T19:57:03.863Z",
+   "seasons": [
+    {
+     "number": 1,
+     "name": "Miniseries",
+     "episodes": 2,
+     "aired": 2,
+     "airDate": "2025-05-23",
+     "watched": false
+    }
+   ],
+   "votes": {
+    "weekly": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "hour": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "half": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "mini": {
+     "scotty": 0,
+     "shelby": 0
+    }
+   },
+   "nextAirDate": null,
+   "runtimeMinutes": 102,
+   "runtimeFrom": "last"
   },
   {
    "id": "pen15",
@@ -75913,6 +80308,211 @@
    "runtimeSeason": 2
   },
   {
+   "id": "please-like-me",
+   "title": "Please Like Me",
+   "runtime": 30,
+   "format": "series",
+   "franchise": null,
+   "universe": null,
+   "status": "ended",
+   "nextAirDate": null,
+   "tmdbId": 61350,
+   "poster": "/dgzpboEMxpHVI3Isy5lZOCP2e6X.jpg",
+   "providers": [
+    {
+     "name": "Amazon Video",
+     "type": "buy",
+     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+    },
+    {
+     "name": "Apple TV Store",
+     "type": "buy",
+     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+    },
+    {
+     "name": "Google Play Movies",
+     "type": "buy",
+     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+    }
+   ],
+   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "seasons": [
+    {
+     "number": 1,
+     "name": "Season 1",
+     "episodes": 6,
+     "aired": 6,
+     "airDate": "2013-02-28",
+     "watched": false
+    },
+    {
+     "number": 2,
+     "name": "Season 2",
+     "episodes": 10,
+     "aired": 10,
+     "airDate": "2014-08-12",
+     "watched": false
+    },
+    {
+     "number": 3,
+     "name": "Season 3",
+     "episodes": 10,
+     "aired": 10,
+     "airDate": "2015-10-15",
+     "watched": false
+    },
+    {
+     "number": 4,
+     "name": "Season 4",
+     "episodes": 6,
+     "aired": 6,
+     "airDate": "2016-11-09",
+     "watched": false
+    }
+   ],
+   "votes": {
+    "weekly": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "hour": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "half": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "mini": {
+     "scotty": 0,
+     "shelby": 0
+    }
+   },
+   "addedAt": "2026-12-02T06:22:03.052Z",
+   "runtimeMinutes": 25,
+   "runtimeFrom": "episodes",
+   "runtimeSeason": 4
+  },
+  {
+   "id": "plebs",
+   "title": "Plebs",
+   "runtime": 30,
+   "format": "series",
+   "franchise": null,
+   "universe": null,
+   "status": "ended",
+   "nextAirDate": null,
+   "tmdbId": 46973,
+   "poster": "/ip8wfdDPhvps9lASCX94MMOSjil.jpg",
+   "providers": [
+    {
+     "name": "Amazon Prime Video",
+     "type": "flatrate",
+     "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+    },
+    {
+     "name": "fuboTV",
+     "type": "flatrate",
+     "logo": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
+    },
+    {
+     "name": "Amazon Prime Video with Ads",
+     "type": "flatrate",
+     "logo": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
+    },
+    {
+     "name": "Fawesome",
+     "type": "free",
+     "logo": "/dNF4vWhF3TduWvOyfVxEyTqSNRl.png"
+    },
+    {
+     "name": "Plex",
+     "type": "ads",
+     "logo": "/blAEhvx3XX8sV0fFVFk88FFjubs.png"
+    },
+    {
+     "name": "Amazon Prime Video Free with Ads",
+     "type": "ads",
+     "logo": "/fuVBtr57kxnYzOILZ38xqSmBeyR.png"
+    },
+    {
+     "name": "Tubi TV",
+     "type": "ads",
+     "logo": "/9dEuvA8wg5TSeFBZlPxSVxFdimJ.png"
+    },
+    {
+     "name": "Amazon MX Player",
+     "type": "ads",
+     "logo": "/46U3TOB3PhVDjA7qaFOuYSaGMiq.png"
+    }
+   ],
+   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "seasons": [
+    {
+     "number": 1,
+     "name": "Series 1",
+     "episodes": 6,
+     "aired": 6,
+     "airDate": "2013-03-25",
+     "watched": false
+    },
+    {
+     "number": 2,
+     "name": "Series 2",
+     "episodes": 8,
+     "aired": 8,
+     "airDate": "2014-09-22",
+     "watched": false
+    },
+    {
+     "number": 3,
+     "name": "Series 3",
+     "episodes": 8,
+     "aired": 8,
+     "airDate": "2016-04-04",
+     "watched": false
+    },
+    {
+     "number": 4,
+     "name": "Season 4",
+     "episodes": 8,
+     "aired": 8,
+     "airDate": "2018-04-09",
+     "watched": false
+    },
+    {
+     "number": 5,
+     "name": "Season 5",
+     "episodes": 8,
+     "aired": 8,
+     "airDate": "2019-09-30",
+     "watched": false
+    }
+   ],
+   "votes": {
+    "weekly": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "hour": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "half": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "mini": {
+     "scotty": 0,
+     "shelby": 0
+    }
+   },
+   "addedAt": "2026-12-02T06:22:03.052Z",
+   "runtimeMinutes": 22,
+   "runtimeFrom": "episodes",
+   "runtimeSeason": 5
+  },
+  {
    "id": "plot-against-america",
    "title": "The Plot Against America",
    "runtime": 60,
@@ -76828,6 +81428,104 @@
    "runtimeMinutes": 43,
    "runtimeFrom": "episodes",
    "runtimeSeason": 7
+  },
+  {
+   "id": "primal",
+   "title": "Primal",
+   "runtime": 30,
+   "format": "series",
+   "franchise": null,
+   "universe": null,
+   "status": "returning",
+   "nextAirDate": null,
+   "tmdbId": 89456,
+   "poster": "/mf12pRakr3eYdJtv6klQtoznnbU.jpg",
+   "providers": [
+    {
+     "name": "HBO Max Amazon Channel",
+     "type": "flatrate",
+     "logo": "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png"
+    },
+    {
+     "name": "YouTube TV",
+     "type": "flatrate",
+     "logo": "/48bVXEIyCLSL9pZUQ7gB9ToyWto.png"
+    },
+    {
+     "name": "Adult Swim",
+     "type": "flatrate",
+     "logo": "/lEboSJfLzmtWaoLsms0jYBxYqka.png"
+    },
+    {
+     "name": "HBO Max",
+     "type": "flatrate",
+     "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
+    },
+    {
+     "name": "Amazon Video",
+     "type": "buy",
+     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+    },
+    {
+     "name": "Apple TV Store",
+     "type": "buy",
+     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+    },
+    {
+     "name": "Google Play Movies",
+     "type": "buy",
+     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+    }
+   ],
+   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "seasons": [
+    {
+     "number": 1,
+     "name": "Season 1",
+     "episodes": 10,
+     "aired": 10,
+     "airDate": "2019-10-08",
+     "watched": false
+    },
+    {
+     "number": 2,
+     "name": "Season 2",
+     "episodes": 10,
+     "aired": 10,
+     "airDate": "2022-07-22",
+     "watched": false
+    },
+    {
+     "number": 3,
+     "name": "Season 3",
+     "episodes": 10,
+     "aired": 10,
+     "airDate": "2026-01-11",
+     "watched": false
+    }
+   ],
+   "votes": {
+    "weekly": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "hour": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "half": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "mini": {
+     "scotty": 0,
+     "shelby": 0
+    }
+   },
+   "addedAt": "2026-12-02T06:22:03.052Z",
+   "runtimeMinutes": 22.5,
+   "runtimeFrom": "episodes",
+   "runtimeSeason": 3
   },
   {
    "id": "principal",
@@ -79682,6 +84380,74 @@
    "runtimeSeason": 7
   },
   {
+   "id": "reservation-dogs",
+   "title": "Reservation Dogs",
+   "runtime": 30,
+   "format": "series",
+   "franchise": null,
+   "universe": null,
+   "status": "ended",
+   "nextAirDate": null,
+   "tmdbId": 95215,
+   "poster": "/t6hqwD5oQRGgNrZKN71BQYxteC1.jpg",
+   "providers": [
+    {
+     "name": "Hulu",
+     "type": "flatrate",
+     "logo": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
+    }
+   ],
+   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "seasons": [
+    {
+     "number": 1,
+     "name": "Season 1",
+     "episodes": 8,
+     "aired": 8,
+     "airDate": "2021-08-09",
+     "watched": false
+    },
+    {
+     "number": 2,
+     "name": "Season 2",
+     "episodes": 10,
+     "aired": 10,
+     "airDate": "2022-08-03",
+     "watched": false
+    },
+    {
+     "number": 3,
+     "name": "Season 3",
+     "episodes": 10,
+     "aired": 10,
+     "airDate": "2023-08-02",
+     "watched": false
+    }
+   ],
+   "votes": {
+    "weekly": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "hour": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "half": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "mini": {
+     "scotty": 0,
+     "shelby": 0
+    }
+   },
+   "addedAt": "2026-12-02T06:22:03.052Z",
+   "runtimeMinutes": 28.5,
+   "runtimeFrom": "episodes",
+   "runtimeSeason": 3
+  },
+  {
    "id": "resident",
    "title": "The Resident",
    "runtime": 60,
@@ -81321,6 +86087,84 @@
    "runtimeSeason": 1
   },
   {
+   "id": "rosehaven",
+   "title": "Rosehaven",
+   "runtime": 30,
+   "format": "series",
+   "franchise": null,
+   "universe": null,
+   "status": "ended",
+   "nextAirDate": null,
+   "tmdbId": 68248,
+   "poster": "/dQpsurcTmqPr64bVMEbzmTzmV4r.jpg",
+   "providers": [],
+   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "seasons": [
+    {
+     "number": 1,
+     "name": "Season 1",
+     "episodes": 8,
+     "aired": 8,
+     "airDate": "2016-10-12",
+     "watched": false
+    },
+    {
+     "number": 2,
+     "name": "Season 2",
+     "episodes": 8,
+     "aired": 8,
+     "airDate": "2017-10-25",
+     "watched": false
+    },
+    {
+     "number": 3,
+     "name": "Season 3",
+     "episodes": 8,
+     "aired": 8,
+     "airDate": "2019-01-30",
+     "watched": false
+    },
+    {
+     "number": 4,
+     "name": "Season 4",
+     "episodes": 8,
+     "aired": 8,
+     "airDate": "2020-07-08",
+     "watched": false
+    },
+    {
+     "number": 5,
+     "name": "Season 5",
+     "episodes": 8,
+     "aired": 8,
+     "airDate": "2021-08-04",
+     "watched": false
+    }
+   ],
+   "votes": {
+    "weekly": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "hour": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "half": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "mini": {
+     "scotty": 0,
+     "shelby": 0
+    }
+   },
+   "addedAt": "2026-12-02T06:22:03.052Z",
+   "runtimeMinutes": 30,
+   "runtimeFrom": "episodes",
+   "runtimeSeason": 5
+  },
+  {
    "id": "royal-pains",
    "title": "Royal Pains",
    "runtime": 60,
@@ -81693,6 +86537,91 @@
    "runtimeMinutes": 48,
    "runtimeFrom": "episodes",
    "runtimeSeason": 1
+  },
+  {
+   "id": "running-point",
+   "title": "Running Point",
+   "runtime": 30,
+   "format": "series",
+   "franchise": null,
+   "universe": null,
+   "status": "returning",
+   "nextAirDate": null,
+   "tmdbId": 244623,
+   "poster": "/66EyhDRHAFqE6OQDasY7Nz2LXTw.jpg",
+   "providers": [
+    {
+     "name": "Netflix",
+     "type": "flatrate",
+     "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+    },
+    {
+     "name": "Netflix Standard with Ads",
+     "type": "flatrate",
+     "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+    },
+    {
+     "name": "Amazon Video",
+     "type": "buy",
+     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+    },
+    {
+     "name": "Apple TV Store",
+     "type": "buy",
+     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+    },
+    {
+     "name": "Google Play Movies",
+     "type": "buy",
+     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+    },
+    {
+     "name": "Fandango At Home",
+     "type": "buy",
+     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+    }
+   ],
+   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "seasons": [
+    {
+     "number": 1,
+     "name": "Season 1",
+     "episodes": 10,
+     "aired": 10,
+     "airDate": "2025-02-27",
+     "watched": false
+    },
+    {
+     "number": 2,
+     "name": "Season 2",
+     "episodes": 10,
+     "aired": 10,
+     "airDate": "2026-04-23",
+     "watched": false
+    }
+   ],
+   "votes": {
+    "weekly": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "hour": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "half": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "mini": {
+     "scotty": 0,
+     "shelby": 0
+    }
+   },
+   "addedAt": "2026-12-02T06:22:03.052Z",
+   "runtimeMinutes": 29,
+   "runtimeFrom": "episodes",
+   "runtimeSeason": 2
   },
   {
    "id": "russian-doll",
@@ -86371,6 +91300,90 @@
    }
   },
   {
+   "id": "shoresy",
+   "title": "Shoresy",
+   "runtime": 30,
+   "format": "series",
+   "franchise": null,
+   "universe": null,
+   "status": "returning",
+   "nextAirDate": null,
+   "tmdbId": 158756,
+   "poster": "/ai5Bf8eRcroeEAAyVrKmrE8wW74.jpg",
+   "providers": [
+    {
+     "name": "Hulu",
+     "type": "flatrate",
+     "logo": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
+    }
+   ],
+   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "seasons": [
+    {
+     "number": 1,
+     "name": "Season 1",
+     "episodes": 6,
+     "aired": 6,
+     "airDate": "2022-05-13",
+     "watched": false
+    },
+    {
+     "number": 2,
+     "name": "Season 2",
+     "episodes": 6,
+     "aired": 6,
+     "airDate": "2023-09-29",
+     "watched": false
+    },
+    {
+     "number": 3,
+     "name": "Season 3",
+     "episodes": 6,
+     "aired": 6,
+     "airDate": "2024-05-24",
+     "watched": false
+    },
+    {
+     "number": 4,
+     "name": "Season 4",
+     "episodes": 6,
+     "aired": 6,
+     "airDate": "2025-01-24",
+     "watched": false
+    },
+    {
+     "number": 5,
+     "name": "Season 5",
+     "episodes": 6,
+     "aired": 6,
+     "airDate": "2025-12-25",
+     "watched": false
+    }
+   ],
+   "votes": {
+    "weekly": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "hour": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "half": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "mini": {
+     "scotty": 0,
+     "shelby": 0
+    }
+   },
+   "addedAt": "2026-12-02T06:22:03.052Z",
+   "runtimeMinutes": 24.5,
+   "runtimeFrom": "episodes",
+   "runtimeSeason": 5
+  },
+  {
    "id": "show-me-a-hero",
    "title": "Show Me a Hero",
    "runtime": 60,
@@ -88001,6 +93014,104 @@
    "runtimeSeason": 2
   },
   {
+   "id": "smiling-friends",
+   "title": "Smiling Friends",
+   "runtime": 30,
+   "format": "series",
+   "franchise": null,
+   "universe": null,
+   "status": "ended",
+   "nextAirDate": null,
+   "tmdbId": 126506,
+   "poster": "/q3CSxl3G06MBc73TpHWwBYYTPxL.jpg",
+   "providers": [
+    {
+     "name": "HBO Max Amazon Channel",
+     "type": "flatrate",
+     "logo": "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png"
+    },
+    {
+     "name": "Adult Swim",
+     "type": "flatrate",
+     "logo": "/lEboSJfLzmtWaoLsms0jYBxYqka.png"
+    },
+    {
+     "name": "HBO Max",
+     "type": "flatrate",
+     "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
+    },
+    {
+     "name": "Amazon Video",
+     "type": "buy",
+     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+    },
+    {
+     "name": "Apple TV Store",
+     "type": "buy",
+     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+    },
+    {
+     "name": "Google Play Movies",
+     "type": "buy",
+     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+    },
+    {
+     "name": "Fandango At Home",
+     "type": "buy",
+     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+    }
+   ],
+   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "seasons": [
+    {
+     "number": 1,
+     "name": "Season 1",
+     "episodes": 9,
+     "aired": 9,
+     "airDate": "2020-04-01",
+     "watched": false
+    },
+    {
+     "number": 2,
+     "name": "Season 2",
+     "episodes": 8,
+     "aired": 8,
+     "airDate": "2024-04-01",
+     "watched": false
+    },
+    {
+     "number": 3,
+     "name": "Season 3",
+     "episodes": 10,
+     "aired": 10,
+     "airDate": "2025-10-05",
+     "watched": false
+    }
+   ],
+   "votes": {
+    "weekly": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "hour": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "half": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "mini": {
+     "scotty": 0,
+     "shelby": 0
+    }
+   },
+   "addedAt": "2026-12-02T06:22:03.052Z",
+   "runtimeMinutes": 12,
+   "runtimeFrom": "episodes",
+   "runtimeSeason": 3
+  },
+  {
    "id": "sneaky-pete",
    "title": "Sneaky Pete",
    "runtime": 60,
@@ -88404,6 +93515,92 @@
    "runtimeSeason": 4
   },
   {
+   "id": "soap",
+   "title": "Soap",
+   "runtime": 30,
+   "format": "series",
+   "franchise": null,
+   "universe": null,
+   "status": "ended",
+   "nextAirDate": null,
+   "tmdbId": 3295,
+   "poster": "/kq2G0SjdVcZnKh5cpq9hp0MKvWL.jpg",
+   "providers": [
+    {
+     "name": "Howdy Amazon Channel",
+     "type": "flatrate",
+     "logo": "/dI7GHS1st3jWH8eW21x5YnJdUFN.png"
+    },
+    {
+     "name": "The Roku Channel",
+     "type": "ads",
+     "logo": "/b7uhrYJtAe7b1ieJGg705vTbwrX.png"
+    },
+    {
+     "name": "Tubi TV",
+     "type": "ads",
+     "logo": "/9dEuvA8wg5TSeFBZlPxSVxFdimJ.png"
+    }
+   ],
+   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "seasons": [
+    {
+     "number": 1,
+     "name": "Season 1",
+     "episodes": 25,
+     "aired": 25,
+     "airDate": "1977-09-13",
+     "watched": false
+    },
+    {
+     "number": 2,
+     "name": "Season 2",
+     "episodes": 22,
+     "aired": 22,
+     "airDate": "1978-09-14",
+     "watched": false
+    },
+    {
+     "number": 3,
+     "name": "Season 3",
+     "episodes": 22,
+     "aired": 22,
+     "airDate": "1979-09-13",
+     "watched": false
+    },
+    {
+     "number": 4,
+     "name": "Season 4",
+     "episodes": 16,
+     "aired": 16,
+     "airDate": "1980-11-12",
+     "watched": false
+    }
+   ],
+   "votes": {
+    "weekly": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "hour": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "half": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "mini": {
+     "scotty": 0,
+     "shelby": 0
+    }
+   },
+   "addedAt": "2026-12-02T06:22:03.052Z",
+   "runtimeMinutes": 25,
+   "runtimeFrom": "episodes",
+   "runtimeSeason": 4
+  },
+  {
    "id": "so-help-me-todd",
    "title": "So Help Me Todd",
    "runtime": 60,
@@ -88476,6 +93673,133 @@
    "runtimeMinutes": 44,
    "runtimeFrom": "episodes",
    "runtimeSeason": 2
+  },
+  {
+   "id": "solar-opposites",
+   "title": "Solar Opposites",
+   "runtime": 30,
+   "format": "series",
+   "franchise": null,
+   "universe": null,
+   "status": "ended",
+   "nextAirDate": null,
+   "tmdbId": 97645,
+   "poster": "/nuBD4dlO7gfg4RhW0sS0pTeiYRc.jpg",
+   "providers": [
+    {
+     "name": "Netflix",
+     "type": "flatrate",
+     "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+    },
+    {
+     "name": "Disney Plus",
+     "type": "flatrate",
+     "logo": "/5eZ872CghnHFLB1j8grszbrx0dx.png"
+    },
+    {
+     "name": "Hulu",
+     "type": "flatrate",
+     "logo": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
+    },
+    {
+     "name": "Netflix Standard with Ads",
+     "type": "flatrate",
+     "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+    },
+    {
+     "name": "Amazon Video",
+     "type": "buy",
+     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+    },
+    {
+     "name": "Apple TV Store",
+     "type": "buy",
+     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+    },
+    {
+     "name": "Google Play Movies",
+     "type": "buy",
+     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+    },
+    {
+     "name": "Fandango At Home",
+     "type": "buy",
+     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+    }
+   ],
+   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "seasons": [
+    {
+     "number": 1,
+     "name": "Season 1",
+     "episodes": 8,
+     "aired": 8,
+     "airDate": "2020-05-08",
+     "watched": false
+    },
+    {
+     "number": 2,
+     "name": "Season 2",
+     "episodes": 8,
+     "aired": 8,
+     "airDate": "2021-03-26",
+     "watched": false
+    },
+    {
+     "number": 3,
+     "name": "Season 3",
+     "episodes": 11,
+     "aired": 11,
+     "airDate": "2022-07-13",
+     "watched": false
+    },
+    {
+     "number": 4,
+     "name": "Season 4",
+     "episodes": 11,
+     "aired": 11,
+     "airDate": "2023-08-14",
+     "watched": false
+    },
+    {
+     "number": 5,
+     "name": "Season 5",
+     "episodes": 11,
+     "aired": 11,
+     "airDate": "2024-08-12",
+     "watched": false
+    },
+    {
+     "number": 6,
+     "name": "Season 6",
+     "episodes": 10,
+     "aired": 10,
+     "airDate": "2025-10-13",
+     "watched": false
+    }
+   ],
+   "votes": {
+    "weekly": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "hour": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "half": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "mini": {
+     "scotty": 0,
+     "shelby": 0
+    }
+   },
+   "addedAt": "2026-12-02T06:22:03.052Z",
+   "runtimeMinutes": 24.5,
+   "runtimeFrom": "episodes",
+   "runtimeSeason": 6
   },
   {
    "id": "somebody-somewhere",
@@ -89145,149 +94469,6 @@
    "runtimeSeason": 3
   },
   {
-   "id": "space-ghost-coast-to-coast",
-   "title": "Space Ghost Coast to Coast",
-   "runtime": 30,
-   "format": "series",
-   "franchise": null,
-   "universe": null,
-   "status": "ended",
-   "nextAirDate": null,
-   "tmdbId": 2798,
-   "poster": "/pxoYF6XKKRE6jY0U4xaVVhneIh0.jpg",
-   "providers": [
-    {
-     "name": "YouTube TV",
-     "type": "flatrate",
-     "logo": "/48bVXEIyCLSL9pZUQ7gB9ToyWto.png"
-    },
-    {
-     "name": "Adult Swim",
-     "type": "flatrate",
-     "logo": "/lEboSJfLzmtWaoLsms0jYBxYqka.png"
-    },
-    {
-     "name": "Spectrum On Demand",
-     "type": "free",
-     "logo": "/6qPtM96UZkt3Bu4ZFPsDeHFWUZ2.png"
-    },
-    {
-     "name": "Apple TV Store",
-     "type": "buy",
-     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
-    },
-    {
-     "name": "Fandango At Home",
-     "type": "buy",
-     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
-    }
-   ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
-   "seasons": [
-    {
-     "number": 1,
-     "name": "Season 1",
-     "episodes": 10,
-     "aired": 10,
-     "airDate": "1994-04-15",
-     "watched": false
-    },
-    {
-     "number": 2,
-     "name": "Season 2",
-     "episodes": 9,
-     "aired": 9,
-     "airDate": "1995-02-20",
-     "watched": false
-    },
-    {
-     "number": 3,
-     "name": "Season 3",
-     "episodes": 15,
-     "aired": 15,
-     "airDate": "1996-02-02",
-     "watched": false
-    },
-    {
-     "number": 4,
-     "name": "Season 4",
-     "episodes": 25,
-     "aired": 25,
-     "airDate": "1997-07-18",
-     "watched": false
-    },
-    {
-     "number": 5,
-     "name": "Season 5",
-     "episodes": 11,
-     "aired": 11,
-     "airDate": "1998-08-07",
-     "watched": false
-    },
-    {
-     "number": 6,
-     "name": "Season 6",
-     "episodes": 10,
-     "aired": 10,
-     "airDate": "1999-10-08",
-     "watched": false
-    },
-    {
-     "number": 7,
-     "name": "Season 7",
-     "episodes": 8,
-     "aired": 8,
-     "airDate": "2001-05-07",
-     "watched": false
-    },
-    {
-     "number": 8,
-     "name": "Season 8",
-     "episodes": 7,
-     "aired": 7,
-     "airDate": "2003-01-01",
-     "watched": false
-    },
-    {
-     "number": 9,
-     "name": "Season 9",
-     "episodes": 8,
-     "aired": 8,
-     "airDate": "2006-05-30",
-     "watched": false
-    },
-    {
-     "number": 10,
-     "name": "Season 10",
-     "episodes": 6,
-     "aired": 6,
-     "airDate": "2007-09-11",
-     "watched": false
-    }
-   ],
-   "votes": {
-    "weekly": {
-     "scotty": 0,
-     "shelby": 0
-    },
-    "hour": {
-     "scotty": 0,
-     "shelby": 0
-    },
-    "half": {
-     "scotty": 0,
-     "shelby": 0
-    },
-    "mini": {
-     "scotty": 0,
-     "shelby": 0
-    }
-   },
-   "addedAt": "2026-09-16T00:06:09.995Z",
-   "runtimeMinutes": 13,
-   "runtimeFrom": "listed"
-  },
-  {
    "id": "spaced",
    "title": "Spaced",
    "runtime": 30,
@@ -89431,6 +94612,149 @@
    "runtimeMinutes": 28,
    "runtimeFrom": "episodes",
    "runtimeSeason": 2
+  },
+  {
+   "id": "space-ghost-coast-to-coast",
+   "title": "Space Ghost Coast to Coast",
+   "runtime": 30,
+   "format": "series",
+   "franchise": null,
+   "universe": null,
+   "status": "ended",
+   "nextAirDate": null,
+   "tmdbId": 2798,
+   "poster": "/pxoYF6XKKRE6jY0U4xaVVhneIh0.jpg",
+   "providers": [
+    {
+     "name": "YouTube TV",
+     "type": "flatrate",
+     "logo": "/48bVXEIyCLSL9pZUQ7gB9ToyWto.png"
+    },
+    {
+     "name": "Adult Swim",
+     "type": "flatrate",
+     "logo": "/lEboSJfLzmtWaoLsms0jYBxYqka.png"
+    },
+    {
+     "name": "Spectrum On Demand",
+     "type": "free",
+     "logo": "/6qPtM96UZkt3Bu4ZFPsDeHFWUZ2.png"
+    },
+    {
+     "name": "Apple TV Store",
+     "type": "buy",
+     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+    },
+    {
+     "name": "Fandango At Home",
+     "type": "buy",
+     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+    }
+   ],
+   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "seasons": [
+    {
+     "number": 1,
+     "name": "Season 1",
+     "episodes": 10,
+     "aired": 10,
+     "airDate": "1994-04-15",
+     "watched": false
+    },
+    {
+     "number": 2,
+     "name": "Season 2",
+     "episodes": 9,
+     "aired": 9,
+     "airDate": "1995-02-20",
+     "watched": false
+    },
+    {
+     "number": 3,
+     "name": "Season 3",
+     "episodes": 15,
+     "aired": 15,
+     "airDate": "1996-02-02",
+     "watched": false
+    },
+    {
+     "number": 4,
+     "name": "Season 4",
+     "episodes": 25,
+     "aired": 25,
+     "airDate": "1997-07-18",
+     "watched": false
+    },
+    {
+     "number": 5,
+     "name": "Season 5",
+     "episodes": 11,
+     "aired": 11,
+     "airDate": "1998-08-07",
+     "watched": false
+    },
+    {
+     "number": 6,
+     "name": "Season 6",
+     "episodes": 10,
+     "aired": 10,
+     "airDate": "1999-10-08",
+     "watched": false
+    },
+    {
+     "number": 7,
+     "name": "Season 7",
+     "episodes": 8,
+     "aired": 8,
+     "airDate": "2001-05-07",
+     "watched": false
+    },
+    {
+     "number": 8,
+     "name": "Season 8",
+     "episodes": 7,
+     "aired": 7,
+     "airDate": "2003-01-01",
+     "watched": false
+    },
+    {
+     "number": 9,
+     "name": "Season 9",
+     "episodes": 8,
+     "aired": 8,
+     "airDate": "2006-05-30",
+     "watched": false
+    },
+    {
+     "number": 10,
+     "name": "Season 10",
+     "episodes": 6,
+     "aired": 6,
+     "airDate": "2007-09-11",
+     "watched": false
+    }
+   ],
+   "votes": {
+    "weekly": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "hour": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "half": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "mini": {
+     "scotty": 0,
+     "shelby": 0
+    }
+   },
+   "addedAt": "2026-09-16T00:06:09.995Z",
+   "runtimeMinutes": 13,
+   "runtimeFrom": "listed"
   },
   {
    "id": "special",
@@ -89648,52 +94972,6 @@
    "runtimeSeason": 6
   },
   {
-   "id": "split-up",
-   "title": "The Split Up",
-   "runtime": 60,
-   "format": "series",
-   "franchise": null,
-   "universe": null,
-   "status": "returning",
-   "tmdbId": 334653,
-   "poster": "/jzuDyQQLpJcNM1l7kKcjgg8QsjE.jpg",
-   "providers": [],
-   "providersUpdated": "2026-11-28T15:57:29.787Z",
-   "seasons": [
-    {
-     "number": 1,
-     "name": "Series 1",
-     "episodes": 6,
-     "aired": 6,
-     "airDate": "2026-09-20",
-     "watched": false
-    }
-   ],
-   "votes": {
-    "weekly": {
-     "scotty": 0,
-     "shelby": 0
-    },
-    "hour": {
-     "scotty": 0,
-     "shelby": 0
-    },
-    "half": {
-     "scotty": 0,
-     "shelby": 0
-    },
-    "mini": {
-     "scotty": 0,
-     "shelby": 0
-    }
-   },
-   "addedAt": "2026-10-05T15:58:00.879Z",
-   "nextAirDate": null,
-   "runtimeMinutes": 57,
-   "runtimeFrom": "episodes",
-   "runtimeSeason": 1
-  },
-  {
    "id": "splitting-up-together",
    "title": "Splitting Up Together",
    "runtime": 30,
@@ -89752,6 +95030,52 @@
    "runtimeMinutes": 22,
    "runtimeFrom": "episodes",
    "runtimeSeason": 2
+  },
+  {
+   "id": "split-up",
+   "title": "The Split Up",
+   "runtime": 60,
+   "format": "series",
+   "franchise": null,
+   "universe": null,
+   "status": "returning",
+   "tmdbId": 334653,
+   "poster": "/jzuDyQQLpJcNM1l7kKcjgg8QsjE.jpg",
+   "providers": [],
+   "providersUpdated": "2026-11-28T15:57:29.787Z",
+   "seasons": [
+    {
+     "number": 1,
+     "name": "Series 1",
+     "episodes": 6,
+     "aired": 6,
+     "airDate": "2026-09-20",
+     "watched": false
+    }
+   ],
+   "votes": {
+    "weekly": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "hour": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "half": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "mini": {
+     "scotty": 0,
+     "shelby": 0
+    }
+   },
+   "addedAt": "2026-10-05T15:58:00.879Z",
+   "nextAirDate": null,
+   "runtimeMinutes": 57,
+   "runtimeFrom": "episodes",
+   "runtimeSeason": 1
   },
   {
    "id": "spongebob-squarepants",
@@ -90014,6 +95338,81 @@
    "runtimeMinutes": 11,
    "runtimeFrom": "episodes",
    "runtimeSeason": 17
+  },
+  {
+   "id": "sports-night",
+   "title": "Sports Night",
+   "runtime": 30,
+   "format": "series",
+   "franchise": null,
+   "universe": null,
+   "status": "ended",
+   "nextAirDate": null,
+   "tmdbId": 2003,
+   "poster": "/zIQdj3rmx036qCNYcZlLvmqcCPW.jpg",
+   "providers": [
+    {
+     "name": "Amazon Video",
+     "type": "buy",
+     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+    },
+    {
+     "name": "Apple TV Store",
+     "type": "buy",
+     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+    },
+    {
+     "name": "Google Play Movies",
+     "type": "buy",
+     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+    },
+    {
+     "name": "Fandango At Home",
+     "type": "buy",
+     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+    }
+   ],
+   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "seasons": [
+    {
+     "number": 1,
+     "name": "Season 1",
+     "episodes": 23,
+     "aired": 23,
+     "airDate": "1998-09-22",
+     "watched": false
+    },
+    {
+     "number": 2,
+     "name": "Season 2",
+     "episodes": 22,
+     "aired": 22,
+     "airDate": "1999-10-05",
+     "watched": false
+    }
+   ],
+   "votes": {
+    "weekly": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "hour": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "half": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "mini": {
+     "scotty": 0,
+     "shelby": 0
+    }
+   },
+   "addedAt": "2026-12-02T06:22:03.052Z",
+   "runtimeMinutes": 22,
+   "runtimeFrom": "episodes",
+   "runtimeSeason": 2
   },
   {
    "id": "spy",
@@ -90423,6 +95822,110 @@
    "runtimeSeason": 1
   },
   {
+   "id": "stargirl",
+   "title": "Stargirl",
+   "runtime": 60,
+   "format": "series",
+   "franchise": null,
+   "universe": "arrowverse",
+   "status": "unknown",
+   "tmdbId": null,
+   "poster": null,
+   "providers": [],
+   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "seasons": [],
+   "votes": {
+    "weekly": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "hour": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "half": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "mini": {
+     "scotty": 0,
+     "shelby": 0
+    }
+   }
+  },
+  {
+   "id": "starstruck",
+   "title": "Starstruck",
+   "runtime": 30,
+   "format": "series",
+   "franchise": null,
+   "universe": null,
+   "status": "ended",
+   "tmdbId": 93288,
+   "poster": "/edwRHGJyn3mcQuOxPJwWVENKqL0.jpg",
+   "providers": [
+    {
+     "name": "HBO Max Amazon Channel",
+     "type": "flatrate",
+     "logo": "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png"
+    },
+    {
+     "name": "HBO Max",
+     "type": "flatrate",
+     "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
+    }
+   ],
+   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "seasons": [
+    {
+     "number": 1,
+     "name": "Series 1",
+     "episodes": 6,
+     "aired": 6,
+     "airDate": "2021-04-25",
+     "watched": false
+    },
+    {
+     "number": 2,
+     "name": "Series 2",
+     "episodes": 6,
+     "aired": 6,
+     "airDate": "2022-02-07",
+     "watched": false
+    },
+    {
+     "number": 3,
+     "name": "Series 3",
+     "episodes": 6,
+     "aired": 6,
+     "airDate": "2023-08-28",
+     "watched": false
+    }
+   ],
+   "votes": {
+    "weekly": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "hour": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "half": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "mini": {
+     "scotty": 0,
+     "shelby": 0
+    }
+   },
+   "nextAirDate": null,
+   "runtimeMinutes": 21.5,
+   "runtimeFrom": "episodes",
+   "runtimeSeason": 3
+  },
+  {
    "id": "star-trek",
    "title": "Star Trek",
    "runtime": 60,
@@ -90644,6 +96147,130 @@
    "runtimeSeason": 3
   },
   {
+   "id": "star-trek-strange-new-worlds",
+   "title": "Star Trek: Strange New Worlds",
+   "runtime": 60,
+   "format": "series",
+   "franchise": null,
+   "universe": null,
+   "status": "returning",
+   "tmdbId": 103516,
+   "poster": "/97TTJuqiSMfU0DuXx1B4NG5QNP7.jpg",
+   "providers": [
+    {
+     "name": "Paramount Plus Premium",
+     "type": "flatrate",
+     "logo": "/4N4BMd0Mm0kHAmF7RZgL5lW3cwc.png"
+    },
+    {
+     "name": "Paramount Plus Essential",
+     "type": "flatrate",
+     "logo": "/uPWQPyF4nqwtfPNmGcFcenU57HG.png"
+    },
+    {
+     "name": "Paramount Plus Apple TV channel",
+     "type": "flatrate",
+     "logo": "/xu4LyKTwasTbta1Z0qWtZG48yZ3.png"
+    },
+    {
+     "name": "Paramount+ Amazon Channel",
+     "type": "flatrate",
+     "logo": "/bxX0YVOCY7bI85BKRlJAAQ2EjUR.png"
+    },
+    {
+     "name": "Paramount+ Roku Premium Channel",
+     "type": "flatrate",
+     "logo": "/tnZCMxbcKdxuVmjxefyXCaip7q3.png"
+    },
+    {
+     "name": "Amazon Video",
+     "type": "buy",
+     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+    },
+    {
+     "name": "Apple TV Store",
+     "type": "buy",
+     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+    },
+    {
+     "name": "Google Play Movies",
+     "type": "buy",
+     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+    },
+    {
+     "name": "Fandango At Home",
+     "type": "buy",
+     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+    }
+   ],
+   "providersUpdated": "2026-11-28T15:57:29.787Z",
+   "seasons": [
+    {
+     "number": 1,
+     "name": "Season 1",
+     "episodes": 10,
+     "aired": 10,
+     "airDate": "2022-05-05",
+     "watched": false
+    },
+    {
+     "number": 2,
+     "name": "Season 2",
+     "episodes": 10,
+     "aired": 10,
+     "airDate": "2023-06-15",
+     "watched": false
+    },
+    {
+     "number": 3,
+     "name": "Season 3",
+     "episodes": 10,
+     "aired": 10,
+     "airDate": "2025-07-17",
+     "watched": false
+    },
+    {
+     "number": 4,
+     "name": "Season 4",
+     "episodes": 10,
+     "aired": 10,
+     "airDate": "2026-07-23",
+     "watched": false
+    },
+    {
+     "number": 5,
+     "name": "Season 5",
+     "episodes": 6,
+     "aired": 0,
+     "airDate": null,
+     "watched": false
+    }
+   ],
+   "votes": {
+    "weekly": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "hour": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "half": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "mini": {
+     "scotty": 0,
+     "shelby": 0
+    }
+   },
+   "addedAt": "2026-09-11T00:00:00.000Z",
+   "nextAirDate": null,
+   "runtimeMinutes": 56,
+   "runtimeFrom": "episodes",
+   "runtimeSeason": 4
+  },
+  {
    "id": "star-trek-the-next-generation",
    "title": "Star Trek: The Next Generation",
    "runtime": 60,
@@ -90787,234 +96414,6 @@
    "runtimeMinutes": 45,
    "runtimeFrom": "episodes",
    "runtimeSeason": 7
-  },
-  {
-   "id": "stargirl",
-   "title": "Stargirl",
-   "runtime": 60,
-   "format": "series",
-   "franchise": null,
-   "universe": "arrowverse",
-   "status": "unknown",
-   "tmdbId": null,
-   "poster": null,
-   "providers": [],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
-   "seasons": [],
-   "votes": {
-    "weekly": {
-     "scotty": 0,
-     "shelby": 0
-    },
-    "hour": {
-     "scotty": 0,
-     "shelby": 0
-    },
-    "half": {
-     "scotty": 0,
-     "shelby": 0
-    },
-    "mini": {
-     "scotty": 0,
-     "shelby": 0
-    }
-   }
-  },
-  {
-   "id": "starstruck",
-   "title": "Starstruck",
-   "runtime": 30,
-   "format": "series",
-   "franchise": null,
-   "universe": null,
-   "status": "ended",
-   "tmdbId": 93288,
-   "poster": "/edwRHGJyn3mcQuOxPJwWVENKqL0.jpg",
-   "providers": [
-    {
-     "name": "HBO Max Amazon Channel",
-     "type": "flatrate",
-     "logo": "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png"
-    },
-    {
-     "name": "HBO Max",
-     "type": "flatrate",
-     "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
-    }
-   ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
-   "seasons": [
-    {
-     "number": 1,
-     "name": "Series 1",
-     "episodes": 6,
-     "aired": 6,
-     "airDate": "2021-04-25",
-     "watched": false
-    },
-    {
-     "number": 2,
-     "name": "Series 2",
-     "episodes": 6,
-     "aired": 6,
-     "airDate": "2022-02-07",
-     "watched": false
-    },
-    {
-     "number": 3,
-     "name": "Series 3",
-     "episodes": 6,
-     "aired": 6,
-     "airDate": "2023-08-28",
-     "watched": false
-    }
-   ],
-   "votes": {
-    "weekly": {
-     "scotty": 0,
-     "shelby": 0
-    },
-    "hour": {
-     "scotty": 0,
-     "shelby": 0
-    },
-    "half": {
-     "scotty": 0,
-     "shelby": 0
-    },
-    "mini": {
-     "scotty": 0,
-     "shelby": 0
-    }
-   },
-   "nextAirDate": null,
-   "runtimeMinutes": 21.5,
-   "runtimeFrom": "episodes",
-   "runtimeSeason": 3
-  },
-  {
-   "id": "star-trek-strange-new-worlds",
-   "title": "Star Trek: Strange New Worlds",
-   "runtime": 60,
-   "format": "series",
-   "franchise": null,
-   "universe": null,
-   "status": "returning",
-   "tmdbId": 103516,
-   "poster": "/97TTJuqiSMfU0DuXx1B4NG5QNP7.jpg",
-   "providers": [
-    {
-     "name": "Paramount Plus Premium",
-     "type": "flatrate",
-     "logo": "/4N4BMd0Mm0kHAmF7RZgL5lW3cwc.png"
-    },
-    {
-     "name": "Paramount Plus Essential",
-     "type": "flatrate",
-     "logo": "/uPWQPyF4nqwtfPNmGcFcenU57HG.png"
-    },
-    {
-     "name": "Paramount Plus Apple TV channel",
-     "type": "flatrate",
-     "logo": "/xu4LyKTwasTbta1Z0qWtZG48yZ3.png"
-    },
-    {
-     "name": "Paramount+ Amazon Channel",
-     "type": "flatrate",
-     "logo": "/bxX0YVOCY7bI85BKRlJAAQ2EjUR.png"
-    },
-    {
-     "name": "Paramount+ Roku Premium Channel",
-     "type": "flatrate",
-     "logo": "/tnZCMxbcKdxuVmjxefyXCaip7q3.png"
-    },
-    {
-     "name": "Amazon Video",
-     "type": "buy",
-     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
-    },
-    {
-     "name": "Apple TV Store",
-     "type": "buy",
-     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
-    },
-    {
-     "name": "Google Play Movies",
-     "type": "buy",
-     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
-    },
-    {
-     "name": "Fandango At Home",
-     "type": "buy",
-     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
-    }
-   ],
-   "providersUpdated": "2026-11-28T15:57:29.787Z",
-   "seasons": [
-    {
-     "number": 1,
-     "name": "Season 1",
-     "episodes": 10,
-     "aired": 10,
-     "airDate": "2022-05-05",
-     "watched": false
-    },
-    {
-     "number": 2,
-     "name": "Season 2",
-     "episodes": 10,
-     "aired": 10,
-     "airDate": "2023-06-15",
-     "watched": false
-    },
-    {
-     "number": 3,
-     "name": "Season 3",
-     "episodes": 10,
-     "aired": 10,
-     "airDate": "2025-07-17",
-     "watched": false
-    },
-    {
-     "number": 4,
-     "name": "Season 4",
-     "episodes": 10,
-     "aired": 10,
-     "airDate": "2026-07-23",
-     "watched": false
-    },
-    {
-     "number": 5,
-     "name": "Season 5",
-     "episodes": 6,
-     "aired": 0,
-     "airDate": null,
-     "watched": false
-    }
-   ],
-   "votes": {
-    "weekly": {
-     "scotty": 0,
-     "shelby": 0
-    },
-    "hour": {
-     "scotty": 0,
-     "shelby": 0
-    },
-    "half": {
-     "scotty": 0,
-     "shelby": 0
-    },
-    "mini": {
-     "scotty": 0,
-     "shelby": 0
-    }
-   },
-   "addedAt": "2026-09-11T00:00:00.000Z",
-   "nextAirDate": null,
-   "runtimeMinutes": 56,
-   "runtimeFrom": "episodes",
-   "runtimeSeason": 4
   },
   {
    "id": "stateless",
@@ -97088,6 +102487,68 @@
    "runtimeMinutes": 50.5,
    "runtimeFrom": "episodes",
    "runtimeSeason": 4
+  },
+  {
+   "id": "toast-of-london",
+   "title": "Toast of London",
+   "runtime": 30,
+   "format": "series",
+   "franchise": null,
+   "universe": null,
+   "status": "ended",
+   "nextAirDate": null,
+   "tmdbId": 61413,
+   "poster": "/gmcw8XDLWUA6Na6khKJdawhI41v.jpg",
+   "providers": [],
+   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "seasons": [
+    {
+     "number": 1,
+     "name": "Series 1",
+     "episodes": 6,
+     "aired": 6,
+     "airDate": "2013-10-20",
+     "watched": false
+    },
+    {
+     "number": 2,
+     "name": "Series 2",
+     "episodes": 6,
+     "aired": 6,
+     "airDate": "2014-11-03",
+     "watched": false
+    },
+    {
+     "number": 3,
+     "name": "Series 3",
+     "episodes": 6,
+     "aired": 6,
+     "airDate": "2015-11-18",
+     "watched": false
+    }
+   ],
+   "votes": {
+    "weekly": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "hour": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "half": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "mini": {
+     "scotty": 0,
+     "shelby": 0
+    }
+   },
+   "addedAt": "2026-12-02T06:22:03.052Z",
+   "runtimeMinutes": 24,
+   "runtimeFrom": "episodes",
+   "runtimeSeason": 3
   },
   {
    "id": "tokyo-vice",
@@ -104141,6 +109602,94 @@
    "runtimeFrom": "listed"
   },
   {
+   "id": "what-s-new-scooby-doo",
+   "title": "What's New, Scooby-Doo?",
+   "runtime": 30,
+   "format": "series",
+   "franchise": null,
+   "universe": null,
+   "status": "ended",
+   "nextAirDate": null,
+   "tmdbId": 652,
+   "poster": "/qP3DZrKLSPe5WR2N066BIfB2dIq.jpg",
+   "providers": [
+    {
+     "name": "Tubi TV",
+     "type": "ads",
+     "logo": "/9dEuvA8wg5TSeFBZlPxSVxFdimJ.png"
+    },
+    {
+     "name": "Amazon Video",
+     "type": "buy",
+     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+    },
+    {
+     "name": "Apple TV Store",
+     "type": "buy",
+     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+    },
+    {
+     "name": "Google Play Movies",
+     "type": "buy",
+     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+    },
+    {
+     "name": "Fandango At Home",
+     "type": "buy",
+     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+    }
+   ],
+   "providersUpdated": "2026-12-01T02:57:53.995Z",
+   "seasons": [
+    {
+     "number": 1,
+     "name": "Season 1",
+     "episodes": 14,
+     "aired": 14,
+     "airDate": "2002-09-14",
+     "watched": false
+    },
+    {
+     "number": 2,
+     "name": "Season 2",
+     "episodes": 14,
+     "aired": 14,
+     "airDate": "2003-09-13",
+     "watched": false
+    },
+    {
+     "number": 3,
+     "name": "Season 3",
+     "episodes": 14,
+     "aired": 14,
+     "airDate": "2005-01-29",
+     "watched": false
+    }
+   ],
+   "votes": {
+    "weekly": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "hour": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "half": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "mini": {
+     "scotty": 0,
+     "shelby": 0
+    }
+   },
+   "addedAt": "2026-12-01T02:57:53.995Z",
+   "runtimeMinutes": 21,
+   "runtimeFrom": "episodes",
+   "runtimeSeason": 3
+  },
+  {
    "id": "what-we-do-in-the-shadows",
    "title": "What We Do in the Shadows",
    "runtime": 30,
@@ -104250,94 +109799,6 @@
    "runtimeMinutes": 27,
    "runtimeFrom": "episodes",
    "runtimeSeason": 6
-  },
-  {
-   "id": "what-s-new-scooby-doo",
-   "title": "What's New, Scooby-Doo?",
-   "runtime": 30,
-   "format": "series",
-   "franchise": null,
-   "universe": null,
-   "status": "ended",
-   "nextAirDate": null,
-   "tmdbId": 652,
-   "poster": "/qP3DZrKLSPe5WR2N066BIfB2dIq.jpg",
-   "providers": [
-    {
-     "name": "Tubi TV",
-     "type": "ads",
-     "logo": "/9dEuvA8wg5TSeFBZlPxSVxFdimJ.png"
-    },
-    {
-     "name": "Amazon Video",
-     "type": "buy",
-     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
-    },
-    {
-     "name": "Apple TV Store",
-     "type": "buy",
-     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
-    },
-    {
-     "name": "Google Play Movies",
-     "type": "buy",
-     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
-    },
-    {
-     "name": "Fandango At Home",
-     "type": "buy",
-     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
-    }
-   ],
-   "providersUpdated": "2026-12-01T02:57:53.995Z",
-   "seasons": [
-    {
-     "number": 1,
-     "name": "Season 1",
-     "episodes": 14,
-     "aired": 14,
-     "airDate": "2002-09-14",
-     "watched": false
-    },
-    {
-     "number": 2,
-     "name": "Season 2",
-     "episodes": 14,
-     "aired": 14,
-     "airDate": "2003-09-13",
-     "watched": false
-    },
-    {
-     "number": 3,
-     "name": "Season 3",
-     "episodes": 14,
-     "aired": 14,
-     "airDate": "2005-01-29",
-     "watched": false
-    }
-   ],
-   "votes": {
-    "weekly": {
-     "scotty": 0,
-     "shelby": 0
-    },
-    "hour": {
-     "scotty": 0,
-     "shelby": 0
-    },
-    "half": {
-     "scotty": 0,
-     "shelby": 0
-    },
-    "mini": {
-     "scotty": 0,
-     "shelby": 0
-    }
-   },
-   "addedAt": "2026-12-01T02:57:53.995Z",
-   "runtimeMinutes": 21,
-   "runtimeFrom": "episodes",
-   "runtimeSeason": 3
   },
   {
    "id": "wheel-of-time",
@@ -105551,6 +111012,95 @@
    "runtimeSeason": 1
   },
   {
+   "id": "wilds",
+   "title": "The Wilds",
+   "runtime": 60,
+   "format": "series",
+   "franchise": null,
+   "universe": null,
+   "status": "ended",
+   "tmdbId": 113367,
+   "poster": "/gHBtyMdHbWoM3tpM8VZymer8HfF.jpg",
+   "providers": [
+    {
+     "name": "Amazon Prime Video",
+     "type": "flatrate",
+     "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+    },
+    {
+     "name": "Amazon Prime Video with Ads",
+     "type": "flatrate",
+     "logo": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
+    },
+    {
+     "name": "Amazon Prime Video Free with Ads",
+     "type": "ads",
+     "logo": "/fuVBtr57kxnYzOILZ38xqSmBeyR.png"
+    },
+    {
+     "name": "Amazon MX Player",
+     "type": "ads",
+     "logo": "/46U3TOB3PhVDjA7qaFOuYSaGMiq.png"
+    },
+    {
+     "name": "Apple TV Store",
+     "type": "buy",
+     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+    },
+    {
+     "name": "Google Play Movies",
+     "type": "buy",
+     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+    },
+    {
+     "name": "Fandango At Home",
+     "type": "buy",
+     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+    }
+   ],
+   "providersUpdated": "2026-11-25T17:47:51.593Z",
+   "seasons": [
+    {
+     "number": 1,
+     "name": "Season 1",
+     "episodes": 10,
+     "aired": 10,
+     "airDate": "2020-12-11",
+     "watched": false
+    },
+    {
+     "number": 2,
+     "name": "Season 2",
+     "episodes": 8,
+     "aired": 8,
+     "airDate": "2022-05-05",
+     "watched": false
+    }
+   ],
+   "votes": {
+    "weekly": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "hour": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "half": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "mini": {
+     "scotty": 0,
+     "shelby": 0
+    }
+   },
+   "nextAirDate": null,
+   "runtimeMinutes": 57,
+   "runtimeFrom": "episodes",
+   "runtimeSeason": 2
+  },
+  {
    "id": "wild-thornberrys",
    "title": "The Wild Thornberrys",
    "runtime": 30,
@@ -105667,95 +111217,6 @@
    "addedAt": "2026-09-16T00:19:29.254Z",
    "runtimeMinutes": 23,
    "runtimeFrom": "listed"
-  },
-  {
-   "id": "wilds",
-   "title": "The Wilds",
-   "runtime": 60,
-   "format": "series",
-   "franchise": null,
-   "universe": null,
-   "status": "ended",
-   "tmdbId": 113367,
-   "poster": "/gHBtyMdHbWoM3tpM8VZymer8HfF.jpg",
-   "providers": [
-    {
-     "name": "Amazon Prime Video",
-     "type": "flatrate",
-     "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
-    },
-    {
-     "name": "Amazon Prime Video with Ads",
-     "type": "flatrate",
-     "logo": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
-    },
-    {
-     "name": "Amazon Prime Video Free with Ads",
-     "type": "ads",
-     "logo": "/fuVBtr57kxnYzOILZ38xqSmBeyR.png"
-    },
-    {
-     "name": "Amazon MX Player",
-     "type": "ads",
-     "logo": "/46U3TOB3PhVDjA7qaFOuYSaGMiq.png"
-    },
-    {
-     "name": "Apple TV Store",
-     "type": "buy",
-     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
-    },
-    {
-     "name": "Google Play Movies",
-     "type": "buy",
-     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
-    },
-    {
-     "name": "Fandango At Home",
-     "type": "buy",
-     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
-    }
-   ],
-   "providersUpdated": "2026-11-25T17:47:51.593Z",
-   "seasons": [
-    {
-     "number": 1,
-     "name": "Season 1",
-     "episodes": 10,
-     "aired": 10,
-     "airDate": "2020-12-11",
-     "watched": false
-    },
-    {
-     "number": 2,
-     "name": "Season 2",
-     "episodes": 8,
-     "aired": 8,
-     "airDate": "2022-05-05",
-     "watched": false
-    }
-   ],
-   "votes": {
-    "weekly": {
-     "scotty": 0,
-     "shelby": 0
-    },
-    "hour": {
-     "scotty": 0,
-     "shelby": 0
-    },
-    "half": {
-     "scotty": 0,
-     "shelby": 0
-    },
-    "mini": {
-     "scotty": 0,
-     "shelby": 0
-    }
-   },
-   "nextAirDate": null,
-   "runtimeMinutes": 57,
-   "runtimeFrom": "episodes",
-   "runtimeSeason": 2
   },
   {
    "id": "wilfred",
@@ -106659,6 +112120,76 @@
    "runtimeMinutes": 43,
    "runtimeFrom": "episodes",
    "runtimeSeason": 7
+  },
+  {
+   "id": "wkrp-in-cincinnati",
+   "title": "WKRP in Cincinnati",
+   "runtime": 30,
+   "format": "series",
+   "franchise": null,
+   "universe": null,
+   "status": "ended",
+   "nextAirDate": null,
+   "tmdbId": 971,
+   "poster": "/dP3eGvgzztqbSr73UDNLh0o35hS.jpg",
+   "providers": [],
+   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "seasons": [
+    {
+     "number": 1,
+     "name": "Season 1",
+     "episodes": 22,
+     "aired": 22,
+     "airDate": "1978-09-18",
+     "watched": false
+    },
+    {
+     "number": 2,
+     "name": "Season 2",
+     "episodes": 24,
+     "aired": 24,
+     "airDate": "1979-09-17",
+     "watched": false
+    },
+    {
+     "number": 3,
+     "name": "Season 3",
+     "episodes": 22,
+     "aired": 22,
+     "airDate": "1980-11-01",
+     "watched": false
+    },
+    {
+     "number": 4,
+     "name": "Season 4",
+     "episodes": 22,
+     "aired": 22,
+     "airDate": "1981-10-07",
+     "watched": false
+    }
+   ],
+   "votes": {
+    "weekly": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "hour": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "half": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "mini": {
+     "scotty": 0,
+     "shelby": 0
+    }
+   },
+   "addedAt": "2026-12-02T06:22:03.052Z",
+   "runtimeMinutes": 25,
+   "runtimeFrom": "episodes",
+   "runtimeSeason": 4
   },
   {
    "id": "wolf-hall",

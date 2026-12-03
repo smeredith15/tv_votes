@@ -19,7 +19,12 @@
    "episode": 26,
    "startedOn": "2026-09-11",
    "startEpisode": 25,
-   "longWeekends": 0
+   "longWeekends": 1,
+   "seasons": [
+    3,
+    4,
+    5
+   ]
   },
   "half": {
    "showId": "dig",

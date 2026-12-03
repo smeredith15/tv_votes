@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T03:57:55.278Z",
+ "updatedAt": "2026-12-03T04:03:19.358Z",
  "shows": {
   "entourage": {
    "1": [
@@ -2716,6 +2716,60 @@
      "n": 13,
      "title": null,
      "airDate": null
+    }
+   ]
+  },
+  "dig": {
+   "1": [
+    {
+     "n": 1,
+     "title": "Pilot",
+     "airDate": "2026-11-23"
+    },
+    {
+     "n": 2,
+     "title": "Pretty Woman",
+     "airDate": "2026-11-23"
+    },
+    {
+     "n": 3,
+     "title": "Dirt Crush",
+     "airDate": "2026-11-23"
+    },
+    {
+     "n": 4,
+     "title": "How to Tell If You Are a Demigod",
+     "airDate": "2026-11-23"
+    },
+    {
+     "n": 5,
+     "title": "Hog's Best Day",
+     "airDate": "2026-11-23"
+    },
+    {
+     "n": 6,
+     "title": "Best Person in the World",
+     "airDate": "2026-11-23"
+    },
+    {
+     "n": 7,
+     "title": "Toss the Rooms",
+     "airDate": "2026-11-23"
+    },
+    {
+     "n": 8,
+     "title": "To Catch a Branzino",
+     "airDate": "2026-11-23"
+    },
+    {
+     "n": 9,
+     "title": "Only You",
+     "airDate": "2026-11-23"
+    },
+    {
+     "n": 10,
+     "title": "Last Day",
+     "airDate": "2026-11-23"
     }
    ]
   }

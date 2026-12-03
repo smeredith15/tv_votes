@@ -1,5 +1,26 @@
 {
- "pending": [],
+ "pending": [
+  {
+   "tmdbId": 343798,
+   "title": "World War II: Behind Enemy Lines",
+   "firstAirDate": "2026-12-02",
+   "overview": "Follows the 101st Airborne's daring missions inside Nazi-occupied Europe, from D-Day to VE-Day, using colorized and previously unseen archival footage.",
+   "poster": "/yOH3ZlaOSEGRlO0rLNR6TXuspNb.jpg",
+   "network": "Netflix",
+   "runtime": 60,
+   "suggestedAt": "2026-12-03T08:41:22.185Z"
+  },
+  {
+   "tmdbId": 340566,
+   "title": "The Witch Farm",
+   "firstAirDate": "2026-11-22",
+   "overview": "Follows Bill and Liz Rich who move to a remote Welsh farmhouse in 1989 for a fresh start, but after Liz sees a ghostly figure during a traumatic home birth, they face escalating paranormal disturbances.",
+   "poster": "/hglk1OHLnaqZkaEcqK8maEJP1t4.jpg",
+   "network": "BBC One",
+   "runtime": 60,
+   "suggestedAt": "2026-12-03T08:41:22.185Z"
+  }
+ ],
  "dismissed": [
   300507,
   318312,

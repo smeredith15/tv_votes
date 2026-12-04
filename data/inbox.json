@@ -19,6 +19,16 @@
    "network": "BBC One",
    "runtime": 60,
    "suggestedAt": "2026-12-03T08:41:22.185Z"
+  },
+  {
+   "tmdbId": 288672,
+   "title": "Pride and Prejudice",
+   "firstAirDate": "2026-12-03",
+   "overview": "When wealthy bachelors arrive in their neighbourhood, the five Bennet sisters must navigate love, family, and society's expectations to secure their futures. Jane falls for the charming Mr Bingley, while Elizabeth clashes with Bingley's proud friend, Mr Darcy. Unexpected encounters and family scandals force Elizabeth to reconsider her feelings and discover the true nature of love.",
+   "poster": "/aqJpnEB4Vo6ergqMD7Sc2G7T1pe.jpg",
+   "network": "Netflix",
+   "runtime": 60,
+   "suggestedAt": "2026-12-04T15:40:13.350Z"
   }
  ],
  "dismissed": [

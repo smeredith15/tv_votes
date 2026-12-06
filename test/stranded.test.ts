@@ -43,7 +43,7 @@ test("the reason matches the rule that actually excluded it", () => {
   assert.equal(strandedReason(auto, "hour"), "caught up — nothing left to watch");
 
   const waiting = makeShow({ id: "z", runtime: 60, autoResume: true, seasons: seasons(3, 2) });
-  assert.equal(strandedReason(waiting, "hour"), "set to start new seasons on its own");
+  assert.equal(strandedReason(waiting, "hour"), "set to go to the side list when a season starts");
 });
 
 test("a series on the mini ballot is told what it is", () => {

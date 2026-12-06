@@ -46,7 +46,7 @@ export function eligibleLedgers(show: Show): LedgerId[] {
   // A show watched inside a universe is voted on under the universe's own entry.
   if (show.universe && !show.universeEntry) return ledgers;
   if (caughtUp(show)) return ledgers;
-  // Set to pick itself back up when a season lands, so there is nothing to vote on.
+  // Goes to the side list when a season starts, so there is nothing to vote on.
   if (show.autoResume) return ledgers;
 
   ledgers.push("weekly");
@@ -192,7 +192,7 @@ export function strandedReason(show: Show, ledger: LedgerId, universeName?: stri
     return `watched inside ${universeName ?? "a universe"}`;
   }
   if (caughtUp(show)) return "caught up — nothing left to watch";
-  if (show.autoResume) return "set to start new seasons on its own";
+  if (show.autoResume) return "set to go to the side list when a season starts";
   if (show.exclude?.includes(ledger)) return "kept off this ballot by hand";
 
   const length = show.runtime === null ? "a show of unrecorded length" : `a ${show.runtime}-minute show`;

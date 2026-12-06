@@ -59,10 +59,16 @@ export interface Show {
   /** Carried over from the workbook as started-but-unfinished, seasons unticked. */
   startedNotFinished?: boolean;
   /**
-   * When a new season turns up, start watching it rather than putting it back
-   * to a vote. A show set this way stays off the ballots.
+   * When a new season starts, put the show on the side list rather than back
+   * on a ballot. A show set this way stays off the ballots: it is watched
+   * alongside what the voting chose, never in place of it.
    */
   autoResume?: boolean;
+  /**
+   * The last season that brought it back. Kept so a season does that once:
+   * dropping the show off the side list should stick until the next one.
+   */
+  resumedSeason?: number;
   /** Added as already finished; the next refresh ticks off what had aired. */
   assumeWatched?: boolean;
   status: ReturningStatus;

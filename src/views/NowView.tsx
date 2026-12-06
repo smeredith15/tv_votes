@@ -1,4 +1,4 @@
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import {
   airedEpisodes,
   airedIn,
@@ -22,6 +22,7 @@ import {
 } from "../lib/ledgers";
 import type { Store } from "../lib/store";
 import type { Dataset, LedgerId, Show } from "../lib/types";
+import { describeResume, toResume } from "../lib/resume";
 import { EpisodeTracker } from "./EpisodeTracker";
 import { Poster, ProviderTags, StatusPill } from "./ShowBits";
 
@@ -54,11 +55,26 @@ export function NowView({
   /** Send the ballot page to a ledger, for when a run has had its turn. */
   onVote: (ledger: LedgerId) => void;
 }) {
-  /** Shows set to pick themselves back up, with something waiting. */
-  const resuming = useMemo(
-    () => data.shows.filter((s) => s.autoResume && unwatchedSeasons(s).length > 0),
-    [data.shows],
-  );
+  /**
+   * Shows that bring themselves back: the moment a new season is out, onto
+   * the side list, rather than waiting to be noticed or taking a ballot's
+   * place. The season is written down with it, so dropping the show off that
+   * list holds until the season after.
+   */
+  const resuming = useMemo(() => toResume(data), [data]);
+  const { dispatch } = store;
+  useEffect(() => {
+    if (resuming.length === 0) return;
+    dispatch(
+      ...resuming.flatMap(({ show, season }) => [
+        { type: "aside" as const, showId: show.id, add: true },
+        { type: "field" as const, showId: show.id, patch: { resumedSeason: season } },
+      ]),
+    );
+  }, [resuming, dispatch]);
+
+  /** Every show set to come back on its own, so the arrangement is visible. */
+  const armed = useMemo(() => data.shows.filter((show) => show.autoResume), [data.shows]);
 
   return (
     <div className="now">
@@ -67,24 +83,29 @@ export function NowView({
           <PickCard key={ledger.id} store={store} data={data} ledger={ledger.id} onVote={onVote} />
         ))}
 
-        {resuming.length > 0 && (
+        {armed.length > 0 && (
           <div className="panel">
-            <strong>Picks itself back up</strong>
+            <strong>Comes back on its own</strong>
             <p className="small muted">
-              New seasons of shows you told the app not to put to a vote again.
+              A new season of these goes on the side list, never to a ballot — nothing you voted
+              for loses its place.
             </p>
-            {resuming.map((show) => (
+            {armed.map((show) => (
               <div key={show.id} className="row" style={{ justifyContent: "space-between", padding: "6px 0" }}>
                 <span className="stack">
                   <strong className="small">{show.title}</strong>
-                  <span className="small muted">
-                    Season{unwatchedSeasons(show).length > 1 ? "s" : ""} {unwatchedSeasons(show).join(", ")} waiting
-                  </span>
+                  <span className="small muted">{describeResume(show, data)}</span>
                 </span>
                 <span className="row small">
                   <ProviderTags show={show} limit={2} />
-                  <button className="small" onClick={() => store.dispatch({ type: "aside", showId: show.id, add: true })}>
-                    Add to the side list
+                  <button
+                    className="small"
+                    title="Stop bringing this one back"
+                    onClick={() =>
+                      store.dispatch({ type: "field", showId: show.id, patch: { autoResume: false } })
+                    }
+                  >
+                    Stop
                   </button>
                 </span>
               </div>
@@ -224,7 +245,7 @@ function PickBody({
               store.dispatch({ type: "field", showId: show.id, patch: { autoResume: e.target.checked } })
             }
           />
-          <span>When a new season lands, start it rather than putting it to a vote.</span>
+          <span>When a new season starts, put it on the side list rather than to a vote.</span>
         </label>
       )}
     </>

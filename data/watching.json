@@ -11,7 +11,8 @@
   "scrubs-2026",
   "fall-and-rise-of-reggie-dinkins",
   "animal-control",
-  "st-denis-medical"
+  "st-denis-medical",
+  "dig"
  ],
  "progress": {
   "weekly": {
@@ -28,7 +29,7 @@
   },
   "half": {
    "showId": "dig",
-   "episode": 3,
+   "episode": 4,
    "startEpisode": 0,
    "longWeekends": 0,
    "seasons": [

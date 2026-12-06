@@ -29191,7 +29191,9 @@
    "nextAirDate": null,
    "runtimeMinutes": 32,
    "runtimeFrom": "episodes",
-   "runtimeSeason": 1
+   "runtimeSeason": 1,
+   "autoResume": true,
+   "resumedSeason": 1
   },
   {
    "id": "diplomat",

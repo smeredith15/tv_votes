@@ -173,7 +173,7 @@ const ShowSeasons = memo(function ShowSeasons({ show, onPlex, guide, people, dis
         <strong className="small">{show.title}</strong>
         <span className="row small muted">
           {show.status === "returning" && (
-            <label className="row small" style={{ gap: 5 }} title="Start a new season rather than voting on it">
+            <label className="row small" style={{ gap: 5 }} title="A new season goes to the side list rather than to a vote">
               <input
                 type="checkbox"
                 checked={show.autoResume === true}
@@ -181,7 +181,7 @@ const ShowSeasons = memo(function ShowSeasons({ show, onPlex, guide, people, dis
                   dispatch({ type: "field", showId: show.id, patch: { autoResume: e.target.checked } })
                 }
               />
-              <span>auto</span>
+              <span>side</span>
             </label>
           )}
           {show.seasons.length > 0 && `${watched}/${show.seasons.length} watched`}

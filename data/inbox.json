@@ -1,5 +1,16 @@
 {
- "pending": [],
+ "pending": [
+  {
+   "tmdbId": 337600,
+   "title": "The Boy Who Stole Billions",
+   "firstAirDate": "2026-11-30",
+   "overview": "At 30, Sam Bankman-Fried ran a $32 billion crypto empire until he was convicted of stealing $8 billion in customer funds, one of the biggest frauds in U.S. history. For the first time, he tells his story from prison.",
+   "poster": "/hyeUQX6kwouMca3BY6afqbFkTwr.jpg",
+   "network": "Prime Video",
+   "runtime": 60,
+   "suggestedAt": "2026-12-06T16:09:10.838Z"
+  }
+ ],
  "dismissed": [
   300507,
   318312,

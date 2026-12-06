@@ -85826,6 +85826,39 @@
    "runtimeSeason": 7
   },
   {
+   "id": "pride-and-prejudice",
+   "title": "Pride and Prejudice",
+   "runtime": 60,
+   "format": "series",
+   "franchise": null,
+   "universe": null,
+   "status": "returning",
+   "tmdbId": 288672,
+   "poster": "/aqJpnEB4Vo6ergqMD7Sc2G7T1pe.jpg",
+   "providers": [],
+   "providersUpdated": null,
+   "seasons": [],
+   "votes": {
+    "weekly": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "hour": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "half": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "mini": {
+     "scotty": 0,
+     "shelby": 0
+    }
+   },
+   "addedAt": "2026-12-06T00:38:54.532Z"
+  },
+  {
    "id": "primal",
    "title": "Primal",
    "runtime": 30,

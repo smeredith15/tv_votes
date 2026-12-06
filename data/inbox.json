@@ -1,36 +1,5 @@
 {
- "pending": [
-  {
-   "tmdbId": 343798,
-   "title": "World War II: Behind Enemy Lines",
-   "firstAirDate": "2026-12-02",
-   "overview": "Follows the 101st Airborne's daring missions inside Nazi-occupied Europe, from D-Day to VE-Day, using colorized and previously unseen archival footage.",
-   "poster": "/yOH3ZlaOSEGRlO0rLNR6TXuspNb.jpg",
-   "network": "Netflix",
-   "runtime": 60,
-   "suggestedAt": "2026-12-03T08:41:22.185Z"
-  },
-  {
-   "tmdbId": 340566,
-   "title": "The Witch Farm",
-   "firstAirDate": "2026-11-22",
-   "overview": "Follows Bill and Liz Rich who move to a remote Welsh farmhouse in 1989 for a fresh start, but after Liz sees a ghostly figure during a traumatic home birth, they face escalating paranormal disturbances.",
-   "poster": "/hglk1OHLnaqZkaEcqK8maEJP1t4.jpg",
-   "network": "BBC One",
-   "runtime": 60,
-   "suggestedAt": "2026-12-03T08:41:22.185Z"
-  },
-  {
-   "tmdbId": 288672,
-   "title": "Pride and Prejudice",
-   "firstAirDate": "2026-12-03",
-   "overview": "When wealthy bachelors arrive in their neighbourhood, the five Bennet sisters must navigate love, family, and society's expectations to secure their futures. Jane falls for the charming Mr Bingley, while Elizabeth clashes with Bingley's proud friend, Mr Darcy. Unexpected encounters and family scandals force Elizabeth to reconsider her feelings and discover the true nature of love.",
-   "poster": "/aqJpnEB4Vo6ergqMD7Sc2G7T1pe.jpg",
-   "network": "Netflix",
-   "runtime": 60,
-   "suggestedAt": "2026-12-04T15:40:13.350Z"
-  }
- ],
+ "pending": [],
  "dismissed": [
   300507,
   318312,
@@ -50,6 +19,8 @@
   335536,
   286183,
   336418,
-  314131
+  314131,
+  343798,
+  340566
  ]
 }

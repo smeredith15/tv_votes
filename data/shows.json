@@ -2178,7 +2178,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T06:39:17.208Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -3202,6 +3202,11 @@
      "logo": "/48bVXEIyCLSL9pZUQ7gB9ToyWto.png"
     },
     {
+     "name": "Netflix Standard with Ads",
+     "type": "flatrate",
+     "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+    },
+    {
      "name": "The CW",
      "type": "free",
      "logo": "/6fcYLKQIjGnrswtH7WxjjoSiyy3.png"
@@ -3222,7 +3227,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -3636,7 +3641,7 @@
    "tmdbId": 106161,
    "poster": "/9EUlK8ZHZCKSC8TLi5bXocHwBzc.jpg",
    "providers": [],
-   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -5472,7 +5477,7 @@
    "tmdbId": 1460,
    "poster": "/8z1dMYyN40EKemSxxXfVWhZAy1b.jpg",
    "providers": [],
-   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -5562,7 +5567,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T06:39:17.208Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -6706,7 +6711,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T06:39:17.208Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -7185,7 +7190,7 @@
    "tmdbId": null,
    "poster": null,
    "providers": [],
-   "providersUpdated": "2026-12-08T19:18:25.392Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [],
    "votes": {
     "weekly": {
@@ -8246,7 +8251,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T06:39:17.208Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -8325,11 +8330,6 @@
    "poster": "/hr18RHPMQSA0zbCzAZN2asIOqy5.jpg",
    "providers": [
     {
-     "name": "Amazon Prime Video",
-     "type": "flatrate",
-     "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
-    },
-    {
      "name": "Kanopy",
      "type": "flatrate",
      "logo": "/cltb8XKan9ierp23ItPmCOcVLRa.png"
@@ -8343,11 +8343,6 @@
      "name": "Mhz Choice",
      "type": "flatrate",
      "logo": "/lLCtT8BA42vuYn23UxuPPQDrLap.png"
-    },
-    {
-     "name": "Amazon Prime Video with Ads",
-     "type": "flatrate",
-     "logo": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
     },
     {
      "name": "Hoopla",
@@ -8380,7 +8375,7 @@
      "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
     }
    ],
-   "providersUpdated": "2026-12-02T06:39:17.208Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -8646,7 +8641,7 @@
      "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
     }
    ],
-   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -9343,7 +9338,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -10472,7 +10467,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -10929,7 +10924,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -11459,7 +11454,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -11703,7 +11698,7 @@
      "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
     }
    ],
-   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -12481,7 +12476,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -12643,7 +12638,7 @@
      "logo": "/46U3TOB3PhVDjA7qaFOuYSaGMiq.png"
     }
    ],
-   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -13976,7 +13971,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T06:39:17.208Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -14380,7 +14375,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -15430,7 +15425,7 @@
      "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
     }
    ],
-   "providersUpdated": "2026-12-02T06:39:17.208Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -16434,11 +16429,6 @@
    "poster": "/v8V9hLWArWhoIdmZ1ujmWrJZL6J.jpg",
    "providers": [
     {
-     "name": "Amazon Prime Video",
-     "type": "flatrate",
-     "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
-    },
-    {
      "name": "MZ Choice Amazon Channel",
      "type": "flatrate",
      "logo": "/6kINh90KLGRqWa9HS2oj4JI1ipO.png"
@@ -16449,19 +16439,9 @@
      "logo": "/lLCtT8BA42vuYn23UxuPPQDrLap.png"
     },
     {
-     "name": "Amazon Prime Video with Ads",
-     "type": "flatrate",
-     "logo": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
-    },
-    {
      "name": "Howdy Amazon Channel",
      "type": "flatrate",
      "logo": "/dI7GHS1st3jWH8eW21x5YnJdUFN.png"
-    },
-    {
-     "name": "The Roku Channel",
-     "type": "ads",
-     "logo": "/b7uhrYJtAe7b1ieJGg705vTbwrX.png"
     },
     {
      "name": "Plex",
@@ -16474,7 +16454,7 @@
      "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
     }
    ],
-   "providersUpdated": "2026-12-02T06:39:17.208Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -17365,7 +17345,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T06:39:17.208Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -18465,7 +18445,7 @@
    "tmdbId": null,
    "poster": null,
    "providers": [],
-   "providersUpdated": "2026-12-08T19:18:25.392Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [],
    "votes": {
     "weekly": {
@@ -18667,7 +18647,7 @@
      "logo": "/46U3TOB3PhVDjA7qaFOuYSaGMiq.png"
     }
    ],
-   "providersUpdated": "2026-12-05T16:05:48.430Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -19092,7 +19072,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T06:39:17.208Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -20237,7 +20217,7 @@
      "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
     }
    ],
-   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -20865,7 +20845,7 @@
    "tmdbId": null,
    "poster": null,
    "providers": [],
-   "providersUpdated": "2026-12-08T19:18:25.392Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [],
    "votes": {
     "weekly": {
@@ -20909,7 +20889,7 @@
      "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
     }
    ],
-   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -21674,7 +21654,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T06:15:48.758Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -23128,7 +23108,7 @@
      "logo": "/blAEhvx3XX8sV0fFVFk88FFjubs.png"
     }
    ],
-   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -23815,7 +23795,7 @@
    "tmdbId": null,
    "poster": null,
    "providers": [],
-   "providersUpdated": "2026-12-08T19:18:25.392Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [],
    "votes": {
     "weekly": {
@@ -24383,7 +24363,7 @@
      "logo": "/9dEuvA8wg5TSeFBZlPxSVxFdimJ.png"
     }
    ],
-   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -25627,7 +25607,7 @@
    "tmdbId": null,
    "poster": null,
    "providers": [],
-   "providersUpdated": "2026-12-08T19:18:25.392Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [],
    "votes": {
     "weekly": {
@@ -25957,7 +25937,7 @@
    "tmdbId": null,
    "poster": null,
    "providers": [],
-   "providersUpdated": "2026-12-08T19:18:25.392Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [],
    "votes": {
     "weekly": {
@@ -26041,7 +26021,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -27577,7 +27557,7 @@
    "tmdbId": null,
    "poster": null,
    "providers": [],
-   "providersUpdated": "2026-12-08T19:18:25.392Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [],
    "votes": {
     "weekly": {
@@ -29770,7 +29750,7 @@
      "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
     }
    ],
-   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -33533,7 +33513,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -34071,7 +34051,7 @@
    "tmdbId": null,
    "poster": null,
    "providers": [],
-   "providersUpdated": "2026-12-08T19:18:25.392Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [],
    "votes": {
     "weekly": {
@@ -34629,7 +34609,7 @@
      "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
     }
    ],
-   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -36179,6 +36159,11 @@
      "logo": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
     },
     {
+     "name": "Howdy Amazon Channel",
+     "type": "flatrate",
+     "logo": "/dI7GHS1st3jWH8eW21x5YnJdUFN.png"
+    },
+    {
      "name": "Fawesome",
      "type": "free",
      "logo": "/dNF4vWhF3TduWvOyfVxEyTqSNRl.png"
@@ -36209,7 +36194,7 @@
      "logo": "/46U3TOB3PhVDjA7qaFOuYSaGMiq.png"
     }
    ],
-   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -36386,7 +36371,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -37222,7 +37207,7 @@
    "tmdbId": null,
    "poster": null,
    "providers": [],
-   "providersUpdated": "2026-12-08T19:18:25.392Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [],
    "votes": {
     "weekly": {
@@ -38490,7 +38475,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -39158,7 +39143,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -39675,7 +39660,7 @@
    "tmdbId": null,
    "poster": null,
    "providers": [],
-   "providersUpdated": "2026-12-08T19:18:25.392Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [],
    "votes": {
     "weekly": {
@@ -40292,7 +40277,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -40439,7 +40424,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -40949,7 +40934,7 @@
      "logo": "/fN4czqaMQNLeF6sSSIjGbAWzvwK.png"
     }
    ],
-   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -41569,7 +41554,7 @@
      "logo": "/9dEuvA8wg5TSeFBZlPxSVxFdimJ.png"
     }
    ],
-   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -41678,7 +41663,7 @@
    "tmdbId": null,
    "poster": null,
    "providers": [],
-   "providersUpdated": "2026-12-08T19:18:25.392Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [],
    "votes": {
     "weekly": {
@@ -41934,7 +41919,7 @@
    "tmdbId": null,
    "poster": null,
    "providers": [],
-   "providersUpdated": "2026-12-08T19:18:25.392Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [],
    "votes": {
     "weekly": {
@@ -47166,7 +47151,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -47290,7 +47275,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -48061,7 +48046,7 @@
    "tmdbId": null,
    "poster": null,
    "providers": [],
-   "providersUpdated": "2026-12-08T19:18:25.392Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [],
    "votes": {
     "weekly": {
@@ -49237,7 +49222,7 @@
      "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
     }
    ],
-   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -52248,7 +52233,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -53023,7 +53008,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -54336,7 +54321,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -54616,7 +54601,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -55138,7 +55123,7 @@
    "tmdbId": null,
    "poster": null,
    "providers": [],
-   "providersUpdated": "2026-12-08T19:18:25.392Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [],
    "votes": {
     "weekly": {
@@ -55344,7 +55329,7 @@
    "tmdbId": null,
    "poster": null,
    "providers": [],
-   "providersUpdated": "2026-12-08T19:18:25.392Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [],
    "votes": {
     "weekly": {
@@ -60581,7 +60566,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -61822,7 +61807,7 @@
    "tmdbId": null,
    "poster": null,
    "providers": [],
-   "providersUpdated": "2026-12-08T19:18:25.392Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [],
    "votes": {
     "weekly": {
@@ -63704,7 +63689,7 @@
    "tmdbId": null,
    "poster": null,
    "providers": [],
-   "providersUpdated": "2026-12-08T19:18:25.392Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [],
    "votes": {
     "weekly": {
@@ -63969,7 +63954,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -64281,7 +64266,7 @@
    "tmdbId": null,
    "poster": null,
    "providers": [],
-   "providersUpdated": "2026-12-08T19:18:25.392Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [],
    "votes": {
     "weekly": {
@@ -64724,7 +64709,7 @@
    "tmdbId": null,
    "poster": null,
    "providers": [],
-   "providersUpdated": "2026-12-08T19:18:25.392Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [],
    "votes": {
     "weekly": {
@@ -64756,7 +64741,7 @@
    "tmdbId": null,
    "poster": null,
    "providers": [],
-   "providersUpdated": "2026-12-08T19:18:25.392Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [],
    "votes": {
     "weekly": {
@@ -65247,7 +65232,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -66461,7 +66446,7 @@
      "logo": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
     }
    ],
-   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -66688,7 +66673,7 @@
      "logo": "/dneArfNvYnCY0LQwDs6n0wVLpPh.png"
     }
    ],
-   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -66876,7 +66861,7 @@
    "tmdbId": null,
    "poster": null,
    "providers": [],
-   "providersUpdated": "2026-12-08T19:18:25.392Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [],
    "votes": {
     "weekly": {
@@ -67064,7 +67049,7 @@
    "tmdbId": null,
    "poster": null,
    "providers": [],
-   "providersUpdated": "2026-12-08T19:18:25.392Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [],
    "votes": {
     "weekly": {
@@ -67906,7 +67891,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -67986,7 +67971,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -68079,7 +68064,7 @@
    "tmdbId": null,
    "poster": null,
    "providers": [],
-   "providersUpdated": "2026-12-08T19:18:25.392Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [],
    "votes": {
     "weekly": {
@@ -68934,7 +68919,7 @@
    "tmdbId": null,
    "poster": null,
    "providers": [],
-   "providersUpdated": "2026-12-08T19:18:25.392Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [],
    "votes": {
     "weekly": {
@@ -68966,7 +68951,7 @@
    "tmdbId": null,
    "poster": null,
    "providers": [],
-   "providersUpdated": "2026-12-08T19:18:25.392Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [],
    "votes": {
     "weekly": {
@@ -69061,7 +69046,7 @@
    "tmdbId": null,
    "poster": null,
    "providers": [],
-   "providersUpdated": "2026-12-08T19:18:25.392Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [],
    "votes": {
     "weekly": {
@@ -69813,7 +69798,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -70087,7 +70072,7 @@
      "logo": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
     }
    ],
-   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -71345,7 +71330,7 @@
    "tmdbId": null,
    "poster": null,
    "providers": [],
-   "providersUpdated": "2026-12-08T19:18:25.392Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [],
    "votes": {
     "weekly": {
@@ -72215,7 +72200,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -72649,7 +72634,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -73387,7 +73372,7 @@
    "tmdbId": null,
    "poster": null,
    "providers": [],
-   "providersUpdated": "2026-12-08T19:18:25.392Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [],
    "votes": {
     "weekly": {
@@ -73490,7 +73475,7 @@
    "tmdbId": null,
    "poster": null,
    "providers": [],
-   "providersUpdated": "2026-12-08T19:18:25.392Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [],
    "votes": {
     "weekly": {
@@ -73554,7 +73539,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -74070,7 +74055,7 @@
    "tmdbId": null,
    "poster": null,
    "providers": [],
-   "providersUpdated": "2026-12-08T19:18:25.392Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [],
    "votes": {
     "weekly": {
@@ -74332,7 +74317,7 @@
      "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -76528,7 +76513,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -76811,7 +76796,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -77480,7 +77465,7 @@
    "tmdbId": null,
    "poster": null,
    "providers": [],
-   "providersUpdated": "2026-12-08T19:18:25.392Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [],
    "votes": {
     "weekly": {
@@ -77651,7 +77636,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -81086,7 +81071,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -81587,7 +81572,7 @@
    "tmdbId": null,
    "poster": null,
    "providers": [],
-   "providersUpdated": "2026-12-08T19:18:25.392Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [],
    "votes": {
     "weekly": {
@@ -81651,7 +81636,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -83337,7 +83322,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -83496,7 +83481,7 @@
      "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -83662,7 +83647,7 @@
    "tmdbId": null,
    "poster": null,
    "providers": [],
-   "providersUpdated": "2026-12-08T19:18:25.392Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [],
    "votes": {
     "weekly": {
@@ -84008,7 +83993,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -84873,7 +84858,7 @@
      "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
     }
    ],
-   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -84984,7 +84969,7 @@
      "logo": "/46U3TOB3PhVDjA7qaFOuYSaGMiq.png"
     }
    ],
-   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -86828,7 +86813,7 @@
    "tmdbId": null,
    "poster": null,
    "providers": [],
-   "providersUpdated": "2026-12-08T19:18:25.392Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [],
    "votes": {
     "weekly": {
@@ -88179,7 +88164,7 @@
    "tmdbId": null,
    "poster": null,
    "providers": [],
-   "providersUpdated": "2026-12-08T19:18:25.392Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [],
    "votes": {
     "weekly": {
@@ -89339,7 +89324,7 @@
      "logo": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
     }
    ],
-   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -89784,6 +89769,11 @@
      "logo": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
     },
     {
+     "name": "The Roku Channel",
+     "type": "ads",
+     "logo": "/b7uhrYJtAe7b1ieJGg705vTbwrX.png"
+    },
+    {
      "name": "Amazon Video",
      "type": "buy",
      "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
@@ -89799,7 +89789,7 @@
      "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -89883,7 +89873,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -89973,7 +89963,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -90221,7 +90211,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -90429,7 +90419,7 @@
      "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -90505,7 +90495,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -90639,7 +90629,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -90858,7 +90848,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -91092,7 +91082,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -91234,7 +91224,7 @@
    "tmdbId": 68248,
    "poster": "/dQpsurcTmqPr64bVMEbzmTzmV4r.jpg",
    "providers": [],
-   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -91332,7 +91322,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -91531,7 +91521,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -91646,7 +91636,7 @@
      "logo": "/46U3TOB3PhVDjA7qaFOuYSaGMiq.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -91702,7 +91692,7 @@
      "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -91843,7 +91833,7 @@
      "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -91928,7 +91918,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -92032,7 +92022,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -92136,7 +92126,7 @@
      "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -92222,11 +92212,6 @@
      "logo": "/wsCUflcmL4dCkzBUaGP8cj1cTkh.png"
     },
     {
-     "name": "Shudder",
-     "type": "flatrate",
-     "logo": "/58O6yqUFM6qoOiBNAddJs7xNKc.png"
-    },
-    {
      "name": "Shudder Amazon Channel",
      "type": "flatrate",
      "logo": "/yb4PbHPVpvJ2JizOuZoJSLXsjcG.png"
@@ -92262,7 +92247,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -92324,7 +92309,7 @@
    "tmdbId": 16118,
    "poster": "/yaztNZUErjSmrVsuXEZiuIVyVj2.jpg",
    "providers": [],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -92405,7 +92390,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -92533,7 +92518,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -92626,7 +92611,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -92685,7 +92670,7 @@
      "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -92933,6 +92918,11 @@
      "logo": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
     },
     {
+     "name": "Paramount+ Roku Premium Channel",
+     "type": "flatrate",
+     "logo": "/tnZCMxbcKdxuVmjxefyXCaip7q3.png"
+    },
+    {
      "name": "Netflix Standard with Ads",
      "type": "flatrate",
      "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
@@ -92963,7 +92953,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -93170,7 +93160,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -93266,7 +93256,7 @@
      "logo": "/giKLP7saeUA0WykEPRyZUcOVv92.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -93345,7 +93335,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -93417,6 +93407,11 @@
      "logo": "/uPWQPyF4nqwtfPNmGcFcenU57HG.png"
     },
     {
+     "name": "Philo",
+     "type": "flatrate",
+     "logo": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png"
+    },
+    {
      "name": "Paramount Plus Apple TV channel",
      "type": "flatrate",
      "logo": "/xu4LyKTwasTbta1Z0qWtZG48yZ3.png"
@@ -93452,7 +93447,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -93562,7 +93557,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -93646,7 +93641,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -93872,7 +93867,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -94189,7 +94184,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -94240,7 +94235,7 @@
      "logo": "/5eZ872CghnHFLB1j8grszbrx0dx.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -94316,7 +94311,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -94530,7 +94525,7 @@
      "logo": "/giKLP7saeUA0WykEPRyZUcOVv92.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -94617,7 +94612,7 @@
      "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -94758,7 +94753,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -94814,7 +94809,7 @@
      "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -94878,7 +94873,7 @@
      "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -94934,7 +94929,7 @@
      "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -95006,7 +95001,7 @@
      "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -95102,7 +95097,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -95166,7 +95161,7 @@
      "logo": "/giKLP7saeUA0WykEPRyZUcOVv92.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -95235,7 +95230,7 @@
    "tmdbId": null,
    "poster": null,
    "providers": [],
-   "providersUpdated": "2026-12-08T19:18:25.392Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [],
    "votes": {
     "weekly": {
@@ -95278,7 +95273,7 @@
      "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -95359,7 +95354,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -95499,7 +95494,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -95605,7 +95600,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -95669,7 +95664,7 @@
      "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -95779,7 +95774,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -95851,7 +95846,7 @@
      "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -95935,7 +95930,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -96072,7 +96067,7 @@
      "logo": "/giKLP7saeUA0WykEPRyZUcOVv92.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -96128,7 +96123,7 @@
      "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -96204,7 +96199,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -96235,7 +96230,7 @@
    },
    "addedAt": "2026-09-11T00:00:00.000Z",
    "nextAirDate": null,
-   "runtimeMinutes": 53.5,
+   "runtimeMinutes": 53,
    "runtimeFrom": "episodes",
    "runtimeSeason": 1
   },
@@ -96336,7 +96331,7 @@
      "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -96531,7 +96526,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -96635,7 +96630,7 @@
      "logo": "/giKLP7saeUA0WykEPRyZUcOVv92.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -96680,7 +96675,7 @@
    "tmdbId": null,
    "poster": null,
    "providers": [],
-   "providersUpdated": "2026-12-08T19:18:25.392Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [],
    "votes": {
     "weekly": {
@@ -96827,7 +96822,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -96908,7 +96903,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -97052,7 +97047,7 @@
      "logo": "/giKLP7saeUA0WykEPRyZUcOVv92.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -97180,7 +97175,7 @@
    "tmdbId": 72313,
    "poster": "/iB6X3QqgVnwFAJxujK5BnxUbjxx.jpg",
    "providers": [],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -97245,7 +97240,7 @@
      "logo": "/giKLP7saeUA0WykEPRyZUcOVv92.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -97322,7 +97317,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -97509,7 +97504,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -97593,7 +97588,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -97688,7 +97683,7 @@
      "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -97780,7 +97775,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -97978,7 +97973,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -98059,7 +98054,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -98260,7 +98255,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -98336,7 +98331,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -98407,7 +98402,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -98565,7 +98560,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -98655,7 +98650,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -98757,7 +98752,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -98849,7 +98844,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -99050,7 +99045,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -99121,11 +99116,6 @@
    "poster": "/kq2G0SjdVcZnKh5cpq9hp0MKvWL.jpg",
    "providers": [
     {
-     "name": "Howdy Amazon Channel",
-     "type": "flatrate",
-     "logo": "/dI7GHS1st3jWH8eW21x5YnJdUFN.png"
-    },
-    {
      "name": "The Roku Channel",
      "type": "ads",
      "logo": "/b7uhrYJtAe7b1ieJGg705vTbwrX.png"
@@ -99136,7 +99126,7 @@
      "logo": "/9dEuvA8wg5TSeFBZlPxSVxFdimJ.png"
     }
    ],
-   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -99226,7 +99216,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -99321,7 +99311,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -99417,7 +99407,7 @@
      "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -99490,7 +99480,7 @@
      "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -99566,7 +99556,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -99675,7 +99665,7 @@
      "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -99720,7 +99710,7 @@
    "tmdbId": null,
    "poster": null,
    "providers": [],
-   "providersUpdated": "2026-12-08T19:18:25.392Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [],
    "votes": {
     "weekly": {
@@ -99783,7 +99773,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -99904,7 +99894,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -100012,7 +100002,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -100099,7 +100089,7 @@
      "logo": "/46U3TOB3PhVDjA7qaFOuYSaGMiq.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -100164,7 +100154,7 @@
      "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -100245,7 +100235,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -100372,7 +100362,7 @@
      "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -100446,7 +100436,7 @@
      "logo": "/46U3TOB3PhVDjA7qaFOuYSaGMiq.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -100491,7 +100481,7 @@
    "tmdbId": 2359,
    "poster": "/3Ksmbpg33PigXKWncD8rFMl24vF.jpg",
    "providers": [],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -100582,7 +100572,7 @@
      "logo": "/dI7GHS1st3jWH8eW21x5YnJdUFN.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -101160,7 +101150,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -101229,7 +101219,7 @@
      "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -101286,7 +101276,7 @@
      "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -101342,7 +101332,7 @@
      "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -101403,7 +101393,7 @@
    "tmdbId": null,
    "poster": null,
    "providers": [],
-   "providersUpdated": "2026-12-08T19:18:25.392Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [],
    "votes": {
     "weekly": {
@@ -101435,7 +101425,7 @@
    "tmdbId": null,
    "poster": null,
    "providers": [],
-   "providersUpdated": "2026-12-08T19:18:25.392Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [],
    "votes": {
     "weekly": {
@@ -101503,7 +101493,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -101829,7 +101819,7 @@
    "tmdbId": null,
    "poster": null,
    "providers": [],
-   "providersUpdated": "2026-12-08T19:18:25.392Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [],
    "votes": {
     "weekly": {
@@ -101872,7 +101862,7 @@
      "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -101985,7 +101975,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -102238,7 +102228,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -102475,7 +102465,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -102713,7 +102703,7 @@
    "tmdbId": 89446,
    "poster": "/i3GrdpvcYEIS3INh1Pj9sikcRIA.jpg",
    "providers": [],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -102820,7 +102810,7 @@
      "logo": "/dneArfNvYnCY0LQwDs6n0wVLpPh.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -102913,7 +102903,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -103017,7 +103007,7 @@
      "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -103201,7 +103191,7 @@
      "logo": "/46U3TOB3PhVDjA7qaFOuYSaGMiq.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -103262,7 +103252,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -103358,7 +103348,7 @@
      "logo": "/giKLP7saeUA0WykEPRyZUcOVv92.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -103428,7 +103418,7 @@
      "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -103608,7 +103598,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -103688,7 +103678,7 @@
      "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -103774,7 +103764,7 @@
      "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -103846,7 +103836,7 @@
      "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -104015,7 +104005,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -104092,7 +104082,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -104316,7 +104306,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -104436,7 +104426,7 @@
      "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -104508,7 +104498,7 @@
      "logo": "/giKLP7saeUA0WykEPRyZUcOVv92.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -104648,7 +104638,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -104744,7 +104734,7 @@
      "logo": "/giKLP7saeUA0WykEPRyZUcOVv92.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -104820,7 +104810,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -104925,7 +104915,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -105180,7 +105170,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -105316,7 +105306,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -105423,11 +105413,6 @@
      "logo": "/tKembbxL7cYdDvFK70xBecbN0G8.png"
     },
     {
-     "name": "The Roku Channel",
-     "type": "ads",
-     "logo": "/b7uhrYJtAe7b1ieJGg705vTbwrX.png"
-    },
-    {
      "name": "Amazon Video",
      "type": "buy",
      "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
@@ -105448,7 +105433,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -105600,7 +105585,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -105772,7 +105757,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -105898,7 +105883,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -105969,7 +105954,7 @@
      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -106048,7 +106033,7 @@
      "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
     }
    ],
-   "providersUpdated": "2026-12-02T03:57:41.674Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -108752,7 +108737,7 @@
    "tmdbId": null,
    "poster": null,
    "providers": [],
-   "providersUpdated": "2026-12-08T19:18:25.392Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [],
    "votes": {
     "weekly": {
@@ -109228,7 +109213,7 @@
    "tmdbId": 61413,
    "poster": "/gmcw8XDLWUA6Na6khKJdawhI41v.jpg",
    "providers": [],
-   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -115497,7 +115482,7 @@
    "tmdbId": null,
    "poster": null,
    "providers": [],
-   "providersUpdated": "2026-12-08T19:18:25.392Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [],
    "votes": {
     "weekly": {
@@ -119374,7 +119359,7 @@
    "tmdbId": 971,
    "poster": "/dP3eGvgzztqbSr73UDNLh0o35hS.jpg",
    "providers": [],
-   "providersUpdated": "2026-12-02T06:22:03.052Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [
     {
      "number": 1,
@@ -121676,7 +121661,7 @@
    "tmdbId": null,
    "poster": null,
    "providers": [],
-   "providersUpdated": "2026-12-08T19:18:25.392Z",
+   "providersUpdated": "2026-12-09T22:03:43.485Z",
    "seasons": [],
    "votes": {
     "weekly": {

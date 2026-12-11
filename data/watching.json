@@ -1,6 +1,6 @@
 {
  "picks": {
-  "half": "dig",
+  "half": "friends",
   "weekly": "wire",
   "mini": "crown"
  },
@@ -27,12 +27,16 @@
    ]
   },
   "half": {
-   "showId": "dig",
-   "episode": 10,
+   "showId": "friends",
+   "episode": 0,
    "startEpisode": 0,
    "longWeekends": 0,
    "seasons": [
-    1
+    1,
+    2,
+    3,
+    4,
+    5
    ]
   },
   "mini": {

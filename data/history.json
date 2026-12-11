@@ -682,5 +682,386 @@
     "weight": 5
    }
   ]
+ },
+ {
+  "id": "half-1796963411234",
+  "ledger": "half",
+  "drawnAt": "2026-12-11T04:30:11.234Z",
+  "allocations": {
+   "scotty": {
+    "30-rock": 25,
+    "atlanta": 40,
+    "bait": 5,
+    "beef": 5,
+    "better-things": 50,
+    "boy-meets-world": 5,
+    "broad-city": 20,
+    "brockmire": 5,
+    "brooklyn-nine-nine": 50,
+    "chad-powers": 5,
+    "chair-company": 75,
+    "colin-from-accounts": 30,
+    "comeback": 15,
+    "crazy-ex-girlfriend": 5,
+    "derry-girls": 5,
+    "detectorists": 5,
+    "documentary-now": 5,
+    "drew-carey-show": 5,
+    "dying-for-sex": 5,
+    "eric-andre-show": 10,
+    "everybody-loves-raymond": 5,
+    "four-seasons": 15,
+    "frasier": 5,
+    "glow": 5,
+    "hacks": 35,
+    "how-to-with-john-wilson": 75,
+    "it-crowd": 5,
+    "joe-pera-talks-with-you": 5,
+    "jury-duty": 70,
+    "key-peele": 15,
+    "kominsky-method": 15,
+    "last-man-on-earth": 35,
+    "man-on-the-inside": 250,
+    "margo-s-got-money-troubles": 80,
+    "married-with-children": 5,
+    "martin": 5,
+    "master-of-none": 5,
+    "maximum-pleasure-guaranteed": 15,
+    "miracle-workers": 5,
+    "mr-inbetween": 30,
+    "murderbot": 5,
+    "my-name-is-earl": 25,
+    "new-girl": 25,
+    "norm-show": 10,
+    "nurse-jackie": 10,
+    "other-two": 5,
+    "party-down": 15,
+    "pen15": 5,
+    "righteous-gemstones": 120,
+    "schitt-s-creek": 60,
+    "superstore": 20,
+    "swedish-dicks": 5,
+    "taxi": 5,
+    "tires": 70,
+    "weeds": 5,
+    "what-we-do-in-the-shadows": 25,
+    "widow-s-bay": 15,
+    "you-re-the-worst": 25
+   },
+   "shelby": {
+    "beef": 350,
+    "emily-in-paris": 50,
+    "friends": 800,
+    "schitt-s-creek": 300
+   }
+  },
+  "totalWeight": 3000,
+  "roll": 1145,
+  "seed": "342bca735495751c",
+  "winnerId": "friends",
+  "winnerTitle": "Friends",
+  "ballot": "Seasons 1–5",
+  "standings": [
+   {
+    "id": "friends",
+    "title": "Friends",
+    "weight": 800
+   },
+   {
+    "id": "schitt-s-creek",
+    "title": "Schitt's Creek",
+    "weight": 360
+   },
+   {
+    "id": "beef",
+    "title": "BEEF",
+    "weight": 355
+   },
+   {
+    "id": "man-on-the-inside",
+    "title": "A Man on the Inside",
+    "weight": 250
+   },
+   {
+    "id": "righteous-gemstones",
+    "title": "The Righteous Gemstones",
+    "weight": 120
+   },
+   {
+    "id": "margo-s-got-money-troubles",
+    "title": "Margo's Got Money Troubles",
+    "weight": 80
+   },
+   {
+    "id": "chair-company",
+    "title": "The Chair Company",
+    "weight": 75
+   },
+   {
+    "id": "how-to-with-john-wilson",
+    "title": "How to with John Wilson",
+    "weight": 75
+   },
+   {
+    "id": "jury-duty",
+    "title": "Jury Duty",
+    "weight": 70
+   },
+   {
+    "id": "tires",
+    "title": "Tires",
+    "weight": 70
+   },
+   {
+    "id": "better-things",
+    "title": "Better Things",
+    "weight": 50
+   },
+   {
+    "id": "brooklyn-nine-nine",
+    "title": "Brooklyn Nine-Nine",
+    "weight": 50
+   },
+   {
+    "id": "emily-in-paris",
+    "title": "Emily in Paris",
+    "weight": 50
+   },
+   {
+    "id": "atlanta",
+    "title": "Atlanta",
+    "weight": 40
+   },
+   {
+    "id": "hacks",
+    "title": "Hacks",
+    "weight": 35
+   },
+   {
+    "id": "last-man-on-earth",
+    "title": "The Last Man on Earth",
+    "weight": 35
+   },
+   {
+    "id": "colin-from-accounts",
+    "title": "Colin from Accounts",
+    "weight": 30
+   },
+   {
+    "id": "mr-inbetween",
+    "title": "Mr. Inbetween",
+    "weight": 30
+   },
+   {
+    "id": "30-rock",
+    "title": "30 Rock",
+    "weight": 25
+   },
+   {
+    "id": "my-name-is-earl",
+    "title": "My Name is Earl",
+    "weight": 25
+   },
+   {
+    "id": "new-girl",
+    "title": "New Girl",
+    "weight": 25
+   },
+   {
+    "id": "what-we-do-in-the-shadows",
+    "title": "What We Do in the Shadows",
+    "weight": 25
+   },
+   {
+    "id": "you-re-the-worst",
+    "title": "You're the Worst",
+    "weight": 25
+   },
+   {
+    "id": "broad-city",
+    "title": "Broad City",
+    "weight": 20
+   },
+   {
+    "id": "superstore",
+    "title": "Superstore",
+    "weight": 20
+   },
+   {
+    "id": "comeback",
+    "title": "The Comeback",
+    "weight": 15
+   },
+   {
+    "id": "four-seasons",
+    "title": "The Four Seasons",
+    "weight": 15
+   },
+   {
+    "id": "key-peele",
+    "title": "Key & Peele",
+    "weight": 15
+   },
+   {
+    "id": "kominsky-method",
+    "title": "The Kominsky Method",
+    "weight": 15
+   },
+   {
+    "id": "maximum-pleasure-guaranteed",
+    "title": "Maximum Pleasure Guaranteed",
+    "weight": 15
+   },
+   {
+    "id": "party-down",
+    "title": "Party Down",
+    "weight": 15
+   },
+   {
+    "id": "widow-s-bay",
+    "title": "Widow's Bay",
+    "weight": 15
+   },
+   {
+    "id": "eric-andre-show",
+    "title": "The Eric Andre Show",
+    "weight": 10
+   },
+   {
+    "id": "norm-show",
+    "title": "The Norm Show",
+    "weight": 10
+   },
+   {
+    "id": "nurse-jackie",
+    "title": "Nurse Jackie",
+    "weight": 10
+   },
+   {
+    "id": "bait",
+    "title": "Bait",
+    "weight": 5
+   },
+   {
+    "id": "boy-meets-world",
+    "title": "Boy Meets World",
+    "weight": 5
+   },
+   {
+    "id": "brockmire",
+    "title": "Brockmire",
+    "weight": 5
+   },
+   {
+    "id": "chad-powers",
+    "title": "Chad Powers",
+    "weight": 5
+   },
+   {
+    "id": "crazy-ex-girlfriend",
+    "title": "Crazy Ex-Girlfriend",
+    "weight": 5
+   },
+   {
+    "id": "derry-girls",
+    "title": "Derry Girls",
+    "weight": 5
+   },
+   {
+    "id": "detectorists",
+    "title": "Detectorists",
+    "weight": 5
+   },
+   {
+    "id": "documentary-now",
+    "title": "Documentary Now!",
+    "weight": 5
+   },
+   {
+    "id": "drew-carey-show",
+    "title": "The Drew Carey Show",
+    "weight": 5
+   },
+   {
+    "id": "dying-for-sex",
+    "title": "Dying for Sex",
+    "weight": 5
+   },
+   {
+    "id": "everybody-loves-raymond",
+    "title": "Everybody Loves Raymond",
+    "weight": 5
+   },
+   {
+    "id": "frasier",
+    "title": "Frasier",
+    "weight": 5
+   },
+   {
+    "id": "glow",
+    "title": "GLOW",
+    "weight": 5
+   },
+   {
+    "id": "it-crowd",
+    "title": "The IT Crowd",
+    "weight": 5
+   },
+   {
+    "id": "joe-pera-talks-with-you",
+    "title": "Joe Pera Talks with You",
+    "weight": 5
+   },
+   {
+    "id": "married-with-children",
+    "title": "Married… With Children",
+    "weight": 5
+   },
+   {
+    "id": "martin",
+    "title": "Martin",
+    "weight": 5
+   },
+   {
+    "id": "master-of-none",
+    "title": "Master of None",
+    "weight": 5
+   },
+   {
+    "id": "miracle-workers",
+    "title": "Miracle Workers",
+    "weight": 5
+   },
+   {
+    "id": "murderbot",
+    "title": "Murderbot",
+    "weight": 5
+   },
+   {
+    "id": "other-two",
+    "title": "The Other Two",
+    "weight": 5
+   },
+   {
+    "id": "pen15",
+    "title": "PEN15",
+    "weight": 5
+   },
+   {
+    "id": "swedish-dicks",
+    "title": "Swedish Dicks",
+    "weight": 5
+   },
+   {
+    "id": "taxi",
+    "title": "Taxi",
+    "weight": 5
+   },
+   {
+    "id": "weeds",
+    "title": "Weeds",
+    "weight": 5
+   }
+  ]
  }
 ]

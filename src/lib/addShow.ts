@@ -53,7 +53,12 @@ export function showFromTmdb(
   options: { people: string[]; taken: Set<string>; watched: boolean },
 ): Show {
   const year = details.first_air_date?.slice(0, 4) ?? null;
-  const seasons = toSeasons(details, []).map((season) => ({ ...season, watched: options.watched }));
+  // Nothing that has not aired counts as watched, whatever is assumed about
+  // the rest: a season listed for next year would otherwise read as seen.
+  const seasons = toSeasons(details, []).map((season) => ({
+    ...season,
+    watched: options.watched && (season.aired ?? season.episodes) > 0,
+  }));
 
   return {
     id: uniqueId(details.name, year, options.taken),

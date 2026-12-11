@@ -308,21 +308,35 @@ function HadItsTurn({
 function describeProgress(show: Show): string {
   if (show.seasons.length === 0) return "seasons not known yet";
   const left = unwatchedSeasons(show).length;
-  return left === 0 ? "finished" : `${left} season${left === 1 ? "" : "s"} left`;
+  if (left > 0) return `${left} season${left === 1 ? "" : "s"} left`;
+  // Level with it is not the same as done with it.
+  return show.status === "returning" ? "caught up — more to come" : "finished";
 }
 
 /** Search the whole list to put a ballot, or the side list, on something. */
-function ShowPicker({ data, onPick }: { data: Dataset; onPick: (id: string) => void }) {
+function ShowPicker({
+  data,
+  onPick,
+  caughtUpToo = false,
+}: {
+  data: Dataset;
+  onPick: (id: string) => void;
+  /**
+   * Offer shows with nothing left to watch as well. A ballot has no use for
+   * one, but the side list is exactly where a show you are level with
+   * belongs: that is what following it between seasons looks like.
+   */
+  caughtUpToo?: boolean;
+}) {
   const [query, setQuery] = useState("");
   const matches = useMemo(() => {
     const needle = query.trim().toLowerCase();
     if (needle.length < 2) return [];
     return data.shows
-      // Nothing to start on a show with every aired season ticked off.
-      .filter((show) => !caughtUp(show))
+      .filter((show) => caughtUpToo || !caughtUp(show))
       .filter((show) => show.title.toLowerCase().includes(needle))
       .slice(0, 12);
-  }, [data.shows, query]);
+  }, [data.shows, query, caughtUpToo]);
 
   return (
     <div className="stack" style={{ marginTop: 10 }}>
@@ -423,7 +437,10 @@ function AsidePanel({ store, data }: { store: Store; data: Dataset }) {
   const shows = data.watching.asides
     .map((id) => data.shows.find((s) => s.id === id))
     .filter((s): s is Show => s !== undefined);
-  const finished = shows.filter(caughtUp);
+  // Only the ones with nothing more coming. A returning show you are level
+  // with is the reason this list exists, and sweeping those out by accident
+  // is how a show quietly stops being followed.
+  const done = shows.filter((show) => caughtUp(show) && show.status === "ended");
 
   return (
     <aside className="now-side panel">
@@ -435,20 +452,22 @@ function AsidePanel({ store, data }: { store: Store; data: Dataset }) {
       </div>
       <p className="small muted">Watched outside the voting.</p>
 
-      {finished.length > 0 && (
+      {done.length > 0 && (
         <button
           className="small"
+          title={`Take off: ${done.map((show) => show.title).join(", ")}`}
           onClick={() =>
-            store.dispatch(...finished.map((show) => ({ type: "aside" as const, showId: show.id, add: false })))
+            store.dispatch(...done.map((show) => ({ type: "aside" as const, showId: show.id, add: false })))
           }
         >
-          Clear {finished.length} caught up
+          Clear {done.length} finished
         </button>
       )}
 
       {adding && (
         <ShowPicker
           data={data}
+          caughtUpToo
           onPick={(id) => {
             store.dispatch({ type: "aside", showId: id, add: true });
             setAdding(false);

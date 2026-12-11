@@ -79512,7 +79512,7 @@
      "logo": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
     }
    ],
-   "providersUpdated": "2026-12-07T20:29:59.842Z",
+   "providersUpdated": "2026-12-11T03:34:41.409Z",
    "seasons": [
     {
      "number": 1,
@@ -79558,9 +79558,9 @@
      "number": 6,
      "name": "Only Murders in London",
      "episodes": 10,
-     "aired": 0,
+     "aired": 2,
      "airDate": "2026-12-08",
-     "watched": true
+     "watched": false
     }
    ],
    "votes": {
@@ -79582,7 +79582,7 @@
     }
    },
    "addedAt": "2026-09-11T00:00:00.000Z",
-   "nextAirDate": "2026-12-08",
+   "nextAirDate": "2026-12-15",
    "runtimeMinutes": 37.5,
    "runtimeFrom": "episodes",
    "runtimeSeason": 5

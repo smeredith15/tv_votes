@@ -89,8 +89,14 @@ async function main() {
       show.format = toFormat(details, show.format);
       if (show.assumeWatched) {
         // Added as a show they had already finished: everything aired by now
-        // counts as seen, and anything that airs later will not.
-        show.seasons = toSeasons(details, show.seasons).map((season) => ({ ...season, watched: true }));
+        // counts as seen, and anything that airs later will not. A season
+        // TMDB has listed but not shown is in the second group, however old
+        // the show — ticking it would make the show read as caught up, which
+        // takes it off every ballot and out of reach of the side list.
+        show.seasons = toSeasons(details, show.seasons).map((season) => ({
+          ...season,
+          watched: (season.aired ?? season.episodes) > 0,
+        }));
         delete show.assumeWatched;
       } else {
         show.seasons = toSeasons(details, show.seasons);

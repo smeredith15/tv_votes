@@ -11,7 +11,8 @@
   "fall-and-rise-of-reggie-dinkins",
   "animal-control",
   "st-denis-medical",
-  "only-murders-in-the-building"
+  "only-murders-in-the-building",
+  "ghosts"
  ],
  "progress": {
   "weekly": {
@@ -112,6 +113,15 @@
    "showId": "only-murders-in-the-building",
    "episode": 52,
    "startEpisode": 50,
+   "longWeekends": 0,
+   "seasons": [
+    6
+   ]
+  },
+  "aside:ghosts": {
+   "showId": "ghosts",
+   "episode": 95,
+   "startEpisode": 94,
    "longWeekends": 0,
    "seasons": [
     6

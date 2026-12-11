@@ -57306,7 +57306,7 @@
   {
    "id": "knight-of-the-seven-kingdoms",
    "title": "A Knight of the Seven Kingdoms",
-   "runtime": 30,
+   "runtime": 60,
    "format": "series",
    "franchise": null,
    "universe": null,
@@ -57377,7 +57377,8 @@
    "nextAirDate": null,
    "runtimeMinutes": 33.5,
    "runtimeFrom": "episodes",
-   "runtimeSeason": 1
+   "runtimeSeason": 1,
+   "runtimeByHand": true
   },
   {
    "id": "kominsky-method",

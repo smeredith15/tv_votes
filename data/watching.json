@@ -11,7 +11,8 @@
   "scrubs-2026",
   "fall-and-rise-of-reggie-dinkins",
   "animal-control",
-  "st-denis-medical"
+  "st-denis-medical",
+  "only-murders-in-the-building"
  ],
  "progress": {
   "weekly": {
@@ -102,6 +103,15 @@
    "longWeekends": 0,
    "seasons": [
     2
+   ]
+  },
+  "aside:only-murders-in-the-building": {
+   "showId": "only-murders-in-the-building",
+   "episode": 51,
+   "startEpisode": 50,
+   "longWeekends": 0,
+   "seasons": [
+    6
    ]
   }
  }

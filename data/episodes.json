@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T03:56:55.614Z",
+ "updatedAt": "2026-12-12T00:07:25.748Z",
  "shows": {
   "dig": {
    "1": [
@@ -2316,6 +2316,45 @@
      "n": 10,
      "title": null,
      "airDate": "2027-01-26"
+    }
+   ]
+  },
+  "ghosts": {
+   "6": [
+    {
+     "n": 1,
+     "title": "Halloween 6: The Mirror (1)",
+     "airDate": "2026-10-29"
+    },
+    {
+     "n": 2,
+     "title": "Halloween 6: The Mirror (2)",
+     "airDate": "2026-10-29"
+    },
+    {
+     "n": 3,
+     "title": "Died Hard: A Ghosts Christmas (1)",
+     "airDate": "2026-12-10"
+    },
+    {
+     "n": 4,
+     "title": "Died Hard: A Ghosts Christmas (2)",
+     "airDate": "2026-12-10"
+    },
+    {
+     "n": 5,
+     "title": "Woodstoned",
+     "airDate": "2027-01-21"
+    },
+    {
+     "n": 6,
+     "title": "The One Hundredth",
+     "airDate": "2027-01-25"
+    },
+    {
+     "n": 7,
+     "title": "Scary Poppins",
+     "airDate": "2027-01-28"
     }
    ]
   }

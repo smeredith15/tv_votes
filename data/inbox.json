@@ -9,6 +9,26 @@
    "network": "Netflix",
    "runtime": 60,
    "suggestedAt": "2026-12-12T00:10:08.557Z"
+  },
+  {
+   "tmdbId": 331480,
+   "title": "Who the Hell Is Hamish?",
+   "firstAirDate": "2026-12-10",
+   "overview": "Inspired by an industrious fraudster, and the group of victims who eventually decided they had had enough of him, the charming and cultured Hamish sets his sights on Bec, a recently divorced single mother with three sons and access to a significant family trust. When Bec notices gaps in his story and some odd behaviour, what starts as private unease widens into something far larger: a pattern of deception spanning continents and suspected of leaving more than $70 million in its wake.",
+   "poster": "/eT2l6bIWCeovWd9DIOGr91m5hxN.jpg",
+   "network": "Paramount+",
+   "runtime": 60,
+   "suggestedAt": "2026-12-12T22:55:02.082Z"
+  },
+  {
+   "tmdbId": 345433,
+   "title": "The Amazing Digital Circus: Sideshow",
+   "firstAirDate": "2026-12-11",
+   "overview": "A 7-episode mini-series that follows the gang's adventures and pastimes before, between, and maybe even after the events of the main show.",
+   "poster": "/hLjMViEXxxJEWTVuslrW07PC0QX.jpg",
+   "network": null,
+   "runtime": 30,
+   "suggestedAt": "2026-12-12T22:55:02.082Z"
   }
  ],
  "dismissed": [

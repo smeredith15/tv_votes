@@ -1,5 +1,16 @@
 {
- "pending": [],
+ "pending": [
+  {
+   "tmdbId": 270596,
+   "title": "The Murder of JonBenét Ramsey",
+   "firstAirDate": "2026-12-10",
+   "overview": "Patsy and John Ramsey navigate grief and scrutiny after their daughter's murder — while a flawed investigation unravels amid conflict and media frenzy.",
+   "poster": "/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
+   "network": "Netflix",
+   "runtime": 60,
+   "suggestedAt": "2026-12-12T00:10:08.557Z"
+  }
+ ],
  "dismissed": [
   300507,
   318312,

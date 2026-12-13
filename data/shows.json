@@ -73892,6 +73892,39 @@
    "runtimeSeason": 1
   },
   {
+   "id": "murder-of-jonben-t-ramsey",
+   "title": "The Murder of JonBenét Ramsey",
+   "runtime": 60,
+   "format": "series",
+   "franchise": null,
+   "universe": null,
+   "status": "returning",
+   "tmdbId": 270596,
+   "poster": "/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
+   "providers": [],
+   "providersUpdated": null,
+   "seasons": [],
+   "votes": {
+    "weekly": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "hour": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "half": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "mini": {
+     "scotty": 0,
+     "shelby": 0
+    }
+   },
+   "addedAt": "2026-12-13T16:58:54.049Z"
+  },
+  {
    "id": "murderbot",
    "title": "Murderbot",
    "runtime": 30,
@@ -117843,6 +117876,39 @@
    "runtimeMinutes": 43,
    "runtimeFrom": "episodes",
    "runtimeSeason": 1
+  },
+  {
+   "id": "who-the-hell-is-hamish",
+   "title": "Who the Hell Is Hamish?",
+   "runtime": 60,
+   "format": "series",
+   "franchise": null,
+   "universe": null,
+   "status": "returning",
+   "tmdbId": 331480,
+   "poster": "/eT2l6bIWCeovWd9DIOGr91m5hxN.jpg",
+   "providers": [],
+   "providersUpdated": null,
+   "seasons": [],
+   "votes": {
+    "weekly": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "hour": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "half": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "mini": {
+     "scotty": 0,
+     "shelby": 0
+    }
+   },
+   "addedAt": "2026-12-13T16:59:00.564Z"
   },
   {
    "id": "whose-line-is-it-anyway",

@@ -1,5 +1,16 @@
 {
- "pending": [],
+ "pending": [
+  {
+   "tmdbId": 255834,
+   "title": "Garfield",
+   "firstAirDate": "2026-12-11",
+   "overview": "Follows Garfield, the lasagna-loving orange cat, along with his owner Jon Arbuckle and Odie the dog, as they navigate daily life and various adventures.",
+   "poster": "/2ce5kjic2Ed0QNiigGVsQnOW8LD.jpg",
+   "network": "Paramount+",
+   "runtime": 30,
+   "suggestedAt": "2026-12-16T02:48:06.139Z"
+  }
+ ],
  "dismissed": [
   300507,
   318312,

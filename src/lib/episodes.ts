@@ -1,4 +1,4 @@
-import type { EpisodeGuide, GuideEpisode, Season, Show } from "./types";
+import type { EpisodeGuide, GuideEpisode, Progress, Season, Show } from "./types";
 
 /**
  * Counting a run in episodes rather than seasons.
@@ -84,6 +84,17 @@ export function nextAiring(
   return null;
 }
 
+/**
+ * How far into a show you are.
+ *
+ * The run's own cursor where there is one, and otherwise whatever the season
+ * ticks already imply — a show picked up from the list rather than tracked
+ * episode by episode.
+ */
+export function cursorIn(show: Show, progress?: Progress): number {
+  return progress?.showId === show.id ? progress.episode : episodesFromSeasons(show);
+}
+
 /** Episodes accounted for by the seasons already ticked off. */
 export function episodesFromSeasons(show: Show): number {
   return show.seasons.filter((s) => s.watched).reduce((sum, s) => sum + s.episodes, 0);
@@ -136,7 +147,7 @@ export function airsNext(show: Show, guide?: EpisodeGuide, stamp = today()): str
 }
 
 /** "Nov 4", or "Nov 4 2027" when it is not this year. The panel is narrow. */
-function shortDate(date: string, stamp: string): string {
+export function shortDate(date: string, stamp: string): string {
   const when = new Date(`${date}T00:00:00`);
   const sameYear = date.slice(0, 4) === stamp.slice(0, 4);
   return when.toLocaleDateString(undefined, {

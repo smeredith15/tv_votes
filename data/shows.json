@@ -40833,6 +40833,39 @@
    "runtimeSeason": 3
   },
   {
+   "id": "garfield",
+   "title": "Garfield",
+   "runtime": 30,
+   "format": "series",
+   "franchise": null,
+   "universe": null,
+   "status": "returning",
+   "tmdbId": 255834,
+   "poster": "/2ce5kjic2Ed0QNiigGVsQnOW8LD.jpg",
+   "providers": [],
+   "providersUpdated": null,
+   "seasons": [],
+   "votes": {
+    "weekly": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "hour": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "half": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "mini": {
+     "scotty": 0,
+     "shelby": 0
+    }
+   },
+   "addedAt": "2026-12-16T03:04:00.267Z"
+  },
+  {
    "id": "garfunkel-and-oates",
    "title": "Garfunkel and Oates",
    "runtime": 30,

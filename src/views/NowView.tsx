@@ -90,56 +90,58 @@ export function NowView({
   }, [data.shows, data.watching.asides, waiting]);
 
   return (
-    <div className="now">
-      <div className="now-main">
-        {LEDGERS.map((ledger) => (
-          <PickCard key={ledger.id} store={store} data={data} ledger={ledger.id} onVote={onVote} />
-        ))}
+    <>
+      <div className="now">
+        <div className="now-main">
+          {LEDGERS.map((ledger) => (
+            <PickCard key={ledger.id} store={store} data={data} ledger={ledger.id} onVote={onVote} />
+          ))}
+        </div>
 
-        {comingBack.length > 0 && (
-          <div className="panel">
-            <strong>Comes back on its own</strong>
-            <p className="small muted">
-              Nothing to watch of these today. When a new season starts they go on the side list,
-              never to a ballot — nothing you voted for loses its place.
-            </p>
-            {comingBack.map((show) => (
-              <div key={show.id} className="row" style={{ justifyContent: "space-between", padding: "6px 0" }}>
-                <span className="stack">
-                  <strong className="small">{show.title}</strong>
-                  <span className="small muted">{describeWaiting(show, data)}</span>
-                </span>
-                <span className="row small">
-                  <ProviderTags show={show} limit={2} />
-                  {data.watching.asides.includes(show.id) && (
-                    <button
-                      className="small"
-                      title="Take it off the side list"
-                      onClick={() => store.dispatch({ type: "aside", showId: show.id, add: false })}
-                    >
-                      Remove
-                    </button>
-                  )}
-                  {show.autoResume && (
-                    <button
-                      className="small"
-                      title="Stop bringing this one back"
-                      onClick={() =>
-                        store.dispatch({ type: "field", showId: show.id, patch: { autoResume: false } })
-                      }
-                    >
-                      Stop
-                    </button>
-                  )}
-                </span>
-              </div>
-            ))}
-          </div>
-        )}
+        <AsidePanel store={store} data={data} shows={onTheSide} waiting={waiting.length} />
       </div>
 
-      <AsidePanel store={store} data={data} shows={onTheSide} waiting={waiting.length} />
-    </div>
+      {comingBack.length > 0 && (
+        <div className="panel">
+          <strong>Comes back on its own</strong>
+          <p className="small muted">
+            Nothing to watch of these today. When a new season starts they go on the side list,
+            never to a ballot — nothing you voted for loses its place.
+          </p>
+          {comingBack.map((show) => (
+            <div key={show.id} className="row" style={{ justifyContent: "space-between", padding: "6px 0" }}>
+              <span className="stack">
+                <strong className="small">{show.title}</strong>
+                <span className="small muted">{describeWaiting(show, data)}</span>
+              </span>
+              <span className="row small">
+                <ProviderTags show={show} limit={2} />
+                {data.watching.asides.includes(show.id) && (
+                  <button
+                    className="small"
+                    title="Take it off the side list"
+                    onClick={() => store.dispatch({ type: "aside", showId: show.id, add: false })}
+                  >
+                    Remove
+                  </button>
+                )}
+                {show.autoResume && (
+                  <button
+                    className="small"
+                    title="Stop bringing this one back"
+                    onClick={() =>
+                      store.dispatch({ type: "field", showId: show.id, patch: { autoResume: false } })
+                    }
+                  >
+                    Stop
+                  </button>
+                )}
+              </span>
+            </div>
+          ))}
+        </div>
+      )}
+    </>
   );
 }
 

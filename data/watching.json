@@ -12,7 +12,16 @@
   "animal-control",
   "st-denis-medical",
   "only-murders-in-the-building",
-  "ghosts"
+  "ghosts",
+  "bob-s-burgers",
+  "it-s-always-sunny-in-philadelphia",
+  "morning-show",
+  "paper",
+  "rehearsal",
+  "scrubs-2026",
+  "shrinking",
+  "studio",
+  "ted-lasso"
  ],
  "progress": {
   "weekly": {
@@ -93,7 +102,7 @@
   },
   "aside:st-denis-medical": {
    "showId": "st-denis-medical",
-   "episode": 41,
+   "episode": 42,
    "startEpisode": 36,
    "longWeekends": 0,
    "seasons": [
@@ -102,7 +111,7 @@
   },
   "aside:fall-and-rise-of-reggie-dinkins": {
    "showId": "fall-and-rise-of-reggie-dinkins",
-   "episode": 15,
+   "episode": 16,
    "startEpisode": 10,
    "longWeekends": 0,
    "seasons": [

@@ -9,6 +9,26 @@
    "network": "Netflix",
    "runtime": 60,
    "suggestedAt": "2026-12-18T13:39:19.416Z"
+  },
+  {
+   "tmdbId": 296244,
+   "title": "Frisco King",
+   "firstAirDate": "2026-12-18",
+   "overview": "New Orleans gangster Russell Lee Washington Jr. lands in Frisco, Texas, where he transforms small hustles into big business, with the help of an ambitious protégé, a loyal driver, and a growing network of eccentric partners.",
+   "poster": "/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
+   "network": "Paramount+",
+   "runtime": 30,
+   "suggestedAt": "2026-12-19T12:56:33.764Z"
+  },
+  {
+   "tmdbId": 291074,
+   "title": "ted: the animated series",
+   "firstAirDate": "2026-12-17",
+   "overview": "Now with families of their own, lovable stoners John and Ted continue enabling each other's bad ideas about marriage, parenting and adulthood.",
+   "poster": "/xG2uaXJfosfKPUzO3ZkaOgECvYy.jpg",
+   "network": "Peacock",
+   "runtime": null,
+   "suggestedAt": "2026-12-19T12:56:33.764Z"
   }
  ],
  "dismissed": [

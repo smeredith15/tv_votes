@@ -39770,6 +39770,39 @@
    "runtimeSeason": 5
   },
   {
+   "id": "frisco-king",
+   "title": "Frisco King",
+   "runtime": 30,
+   "format": "series",
+   "franchise": null,
+   "universe": null,
+   "status": "returning",
+   "tmdbId": 296244,
+   "poster": "/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
+   "providers": [],
+   "providersUpdated": null,
+   "seasons": [],
+   "votes": {
+    "weekly": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "hour": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "half": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "mini": {
+     "scotty": 0,
+     "shelby": 0
+    }
+   },
+   "addedAt": "2026-12-19T19:51:39.022Z"
+  },
+  {
    "id": "from",
    "title": "From",
    "runtime": 60,
@@ -107219,6 +107252,39 @@
    "runtimeSeason": 4
   },
   {
+   "id": "ted-the-animated-series",
+   "title": "ted: the animated series",
+   "runtime": null,
+   "format": "series",
+   "franchise": null,
+   "universe": null,
+   "status": "returning",
+   "tmdbId": 291074,
+   "poster": "/xG2uaXJfosfKPUzO3ZkaOgECvYy.jpg",
+   "providers": [],
+   "providersUpdated": null,
+   "seasons": [],
+   "votes": {
+    "weekly": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "hour": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "half": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "mini": {
+     "scotty": 0,
+     "shelby": 0
+    }
+   },
+   "addedAt": "2026-12-19T19:51:40.848Z"
+  },
+  {
    "id": "teen-wolf",
    "title": "Teen Wolf",
    "runtime": 60,
@@ -112506,6 +112572,39 @@
    "runtimeMinutes": 56.5,
    "runtimeFrom": "episodes",
    "runtimeSeason": 4
+  },
+  {
+   "id": "unaccustomed-earth",
+   "title": "Unaccustomed Earth",
+   "runtime": 60,
+   "format": "series",
+   "franchise": null,
+   "universe": null,
+   "status": "returning",
+   "tmdbId": 289729,
+   "poster": "/1XV6J5bX6u9AW0HdFKnxUOnsRob.jpg",
+   "providers": [],
+   "providersUpdated": null,
+   "seasons": [],
+   "votes": {
+    "weekly": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "hour": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "half": {
+     "scotty": 0,
+     "shelby": 0
+    },
+    "mini": {
+     "scotty": 0,
+     "shelby": 0
+    }
+   },
+   "addedAt": "2026-12-19T19:51:35.862Z"
   },
   {
    "id": "unbelievable",

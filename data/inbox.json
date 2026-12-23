@@ -1,16 +1,5 @@
 {
- "pending": [
-  {
-   "tmdbId": 329802,
-   "title": "Wentworth: Halfway Home",
-   "firstAirDate": "2026-12-07",
-   "overview": "From behind the bars to life on the outside Wentworth's spin off series delves into a new world of redemption and survival following life on parole and its challenges in a world that has changed before them.",
-   "poster": "/kPXEhMJocuL8VZTm4LNNa1s9wqm.jpg",
-   "network": "Binge",
-   "runtime": 60,
-   "suggestedAt": "2026-12-21T16:38:48.371Z"
-  }
- ],
+ "pending": [],
  "dismissed": [
   300507,
   318312,
@@ -33,6 +22,7 @@
   314131,
   343798,
   340566,
-  345433
+  345433,
+  329802
  ]
 }

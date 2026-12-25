@@ -9,6 +9,16 @@
    "network": "Apple TV",
    "runtime": 60,
    "suggestedAt": "2026-12-24T14:38:37.777Z"
+  },
+  {
+   "tmdbId": 224377,
+   "title": "Harry Potter",
+   "firstAirDate": "2026-12-25",
+   "overview": "There is nothing special about Harry Potter - at least that's what his Aunt Petunia always says. On his 11th birthday, a letter of admittance to Hogwarts School of Witchcraft and Wizardry opens up a hidden world for Harry: one of fun, friendship and magic. But with this new adventure comes great risk as Harry is forced to face a dangerous enemy from his past.",
+   "poster": "/zqhAvZvEQ51ocWegraztkwAEucN.jpg",
+   "network": "HBO",
+   "runtime": null,
+   "suggestedAt": "2026-12-25T14:30:48.594Z"
   }
  ],
  "dismissed": [

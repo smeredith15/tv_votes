@@ -218,15 +218,15 @@
     {
      "name": "Apple TV",
      "type": "flatrate",
-     "logo": "/v9SnyvYt0U3KGgBH3Sbh3z4yODe.png"
+     "logo": "/aeDW7YrusPzEnc2KJIptzfdxR4F.png"
     },
     {
      "name": "Apple TV Amazon Channel",
      "type": "flatrate",
-     "logo": "/giKLP7saeUA0WykEPRyZUcOVv92.png"
+     "logo": "/mqeYCtvvZeaF97MIl1GAEpUZIv6.png"
     }
    ],
-   "providersUpdated": "2026-12-24T14:38:26.106Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -257,7 +257,7 @@
    },
    "addedAt": "2026-11-22T22:59:34.517Z",
    "nextAirDate": null,
-   "runtimeMinutes": 53,
+   "runtimeMinutes": 53.5,
    "runtimeFrom": "episodes",
    "runtimeSeason": 1
   },
@@ -756,7 +756,7 @@
      "logo": "/uJkQsecNO1GuxGGpoDCX0TJNroq.png"
     }
    ],
-   "providersUpdated": "2026-12-27T14:13:57.169Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -1393,7 +1393,7 @@
      "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-27T14:13:57.169Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -1594,15 +1594,15 @@
     {
      "name": "Netflix",
      "type": "flatrate",
-     "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+     "logo": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
     },
     {
      "name": "Netflix Standard with Ads",
      "type": "flatrate",
-     "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+     "logo": "/5LI5vushNklC7TYvvKit2uLZP38.png"
     }
    ],
-   "providersUpdated": "2026-12-27T14:13:57.169Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -1762,7 +1762,7 @@
      "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-27T14:13:57.169Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -1986,7 +1986,7 @@
      "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-27T14:13:57.169Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -2140,30 +2140,30 @@
     {
      "name": "Hulu",
      "type": "flatrate",
-     "logo": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
+     "logo": "/liS0wrb71JJQaA3aAx1CqdXl04v.png"
     },
     {
      "name": "Amazon Video",
      "type": "buy",
-     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
     },
     {
      "name": "Apple TV Store",
      "type": "buy",
-     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
     },
     {
      "name": "Google Play Movies",
      "type": "buy",
-     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+     "logo": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png"
     },
     {
      "name": "Fandango At Home",
      "type": "buy",
-     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+     "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-24T14:38:26.106Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -3174,40 +3174,40 @@
     {
      "name": "Netflix",
      "type": "flatrate",
-     "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+     "logo": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
     },
     {
      "name": "YouTube TV",
      "type": "flatrate",
-     "logo": "/48bVXEIyCLSL9pZUQ7gB9ToyWto.png"
+     "logo": "/8IZzPSbNeBX72X5Jb3iRUVbSnK7.png"
     },
     {
      "name": "Netflix Standard with Ads",
      "type": "flatrate",
-     "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+     "logo": "/5LI5vushNklC7TYvvKit2uLZP38.png"
     },
     {
      "name": "The CW",
      "type": "free",
-     "logo": "/6fcYLKQIjGnrswtH7WxjjoSiyy3.png"
+     "logo": "/bnCAFLOb6yVCYtuOKXT9c7iLWWD.png"
     },
     {
      "name": "Amazon Video",
      "type": "buy",
-     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
     },
     {
      "name": "Google Play Movies",
      "type": "buy",
-     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+     "logo": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png"
     },
     {
      "name": "Fandango At Home",
      "type": "buy",
-     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+     "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-24T14:38:26.106Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -3621,7 +3621,7 @@
    "tmdbId": 106161,
    "poster": "/9EUlK8ZHZCKSC8TLi5bXocHwBzc.jpg",
    "providers": [],
-   "providersUpdated": "2026-12-24T14:38:26.106Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -4193,7 +4193,7 @@
      "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-27T14:13:57.169Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -4361,7 +4361,7 @@
      "logo": "/8JAY4r4aYkdQ7RipeB4eyGve4aH.png"
     }
    ],
-   "providersUpdated": "2026-12-27T14:13:57.169Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -5191,7 +5191,7 @@
      "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-27T14:13:57.169Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -5465,7 +5465,7 @@
    "tmdbId": 1460,
    "poster": "/8z1dMYyN40EKemSxxXfVWhZAy1b.jpg",
    "providers": [],
-   "providersUpdated": "2026-12-24T14:38:26.106Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -5522,35 +5522,35 @@
     {
      "name": "Hulu",
      "type": "flatrate",
-     "logo": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
+     "logo": "/liS0wrb71JJQaA3aAx1CqdXl04v.png"
     },
     {
      "name": "Tubi TV",
      "type": "ads",
-     "logo": "/9dEuvA8wg5TSeFBZlPxSVxFdimJ.png"
+     "logo": "/ixAeKfzAiL6N0ksQ7SlDHNZ1OuT.png"
     },
     {
      "name": "Amazon Video",
      "type": "buy",
-     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
     },
     {
      "name": "Apple TV Store",
      "type": "buy",
-     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
     },
     {
      "name": "Google Play Movies",
      "type": "buy",
-     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+     "logo": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png"
     },
     {
      "name": "Fandango At Home",
      "type": "buy",
-     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+     "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-24T14:38:26.106Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -5901,7 +5901,7 @@
      "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-27T14:13:57.169Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -5939,7 +5939,7 @@
      "number": 5,
      "name": "Season 5",
      "episodes": 12,
-     "aired": 11,
+     "aired": 12,
      "airDate": "2026-09-27",
      "watched": false
     }
@@ -5963,7 +5963,7 @@
     }
    },
    "addedAt": "2026-09-11T00:00:00.000Z",
-   "nextAirDate": "2026-12-27",
+   "nextAirDate": null,
    "runtimeMinutes": 22,
    "runtimeFrom": "episodes",
    "runtimeSeason": 5
@@ -6676,35 +6676,35 @@
     {
      "name": "Netflix",
      "type": "flatrate",
-     "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+     "logo": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
     },
     {
      "name": "Netflix Standard with Ads",
      "type": "flatrate",
-     "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+     "logo": "/5LI5vushNklC7TYvvKit2uLZP38.png"
     },
     {
      "name": "Amazon Video",
      "type": "buy",
-     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
     },
     {
      "name": "Apple TV Store",
      "type": "buy",
-     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
     },
     {
      "name": "Google Play Movies",
      "type": "buy",
-     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+     "logo": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png"
     },
     {
      "name": "Fandango At Home",
      "type": "buy",
-     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+     "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-24T14:38:26.106Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -7183,7 +7183,7 @@
    "tmdbId": null,
    "poster": null,
    "providers": [],
-   "providersUpdated": "2026-12-30T14:52:52.559Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [],
    "votes": {
     "weekly": {
@@ -7671,7 +7671,7 @@
      "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-27T14:13:57.169Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -7775,15 +7775,15 @@
     {
      "name": "Netflix",
      "type": "flatrate",
-     "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+     "logo": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
     },
     {
      "name": "Netflix Standard with Ads",
      "type": "flatrate",
-     "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+     "logo": "/5LI5vushNklC7TYvvKit2uLZP38.png"
     }
    ],
-   "providersUpdated": "2026-12-27T14:13:57.169Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -8226,20 +8226,20 @@
     {
      "name": "Amazon Video",
      "type": "buy",
-     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
     },
     {
      "name": "Apple TV Store",
      "type": "buy",
-     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
     },
     {
      "name": "Fandango At Home",
      "type": "buy",
-     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+     "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-24T14:38:26.106Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -8320,50 +8320,50 @@
     {
      "name": "Kanopy",
      "type": "flatrate",
-     "logo": "/cltb8XKan9ierp23ItPmCOcVLRa.png"
+     "logo": "/tz5X8LglTKvLbpnCYU15b3IybRY.png"
     },
     {
      "name": "MZ Choice Amazon Channel",
      "type": "flatrate",
-     "logo": "/6kINh90KLGRqWa9HS2oj4JI1ipO.png"
+     "logo": "/4hm2dxm9WlAiGMtCTJHmlLP9q46.png"
     },
     {
      "name": "Mhz Choice",
      "type": "flatrate",
-     "logo": "/lLCtT8BA42vuYn23UxuPPQDrLap.png"
+     "logo": "/5ldSzXkJWUdzAC4B9KMwiU7i66Z.png"
     },
     {
      "name": "Hoopla",
      "type": "free",
-     "logo": "/gtjNBzAoGgUtYzt0UKXmwG34WWL.png"
+     "logo": "/qlHxyyvtFt5M101P1ELnVUI6IGR.png"
     },
     {
      "name": "The Roku Channel",
      "type": "ads",
-     "logo": "/b7uhrYJtAe7b1ieJGg705vTbwrX.png"
+     "logo": "/iS5etKRskm6MU7gZ5T4MEiler0g.png"
     },
     {
      "name": "Plex",
      "type": "ads",
-     "logo": "/blAEhvx3XX8sV0fFVFk88FFjubs.png"
+     "logo": "/c9uUCqNjgwqgv9K6NlwDpmDQSjg.png"
     },
     {
      "name": "Xumo Play",
      "type": "ads",
-     "logo": "/n6E9OeoQicCDd43PnLsMpVIVYFK.png"
+     "logo": "/7cWl92bKom5hjRVIwJuqrHUhlkZ.png"
     },
     {
      "name": "Amazon Video",
      "type": "buy",
-     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
     },
     {
      "name": "Apple TV Store",
      "type": "buy",
-     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
     }
    ],
-   "providersUpdated": "2026-12-24T14:38:26.106Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -8576,60 +8576,60 @@
     {
      "name": "Amazon Prime Video",
      "type": "flatrate",
-     "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+     "logo": "/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
     },
     {
      "name": "Britbox Apple TV channel",
      "type": "flatrate",
-     "logo": "/r5LXOt96llVEmgwAQeheJuxUaMR.png"
+     "logo": "/5BAKAIBQc3vcQ1Omz0W8PAoEEIS.png"
     },
     {
      "name": "BritBox",
      "type": "flatrate",
-     "logo": "/eZeWGG6DDIi4Kmu1z9RfTeZtqZX.png"
+     "logo": "/nOQY4OdpY4S19XqX3z4jm3FrjM7.png"
     },
     {
      "name": "BritBox Amazon Channel",
      "type": "flatrate",
-     "logo": "/dneArfNvYnCY0LQwDs6n0wVLpPh.png"
+     "logo": "/m6yqD0bxwIkxiJhJSS9jOb1p0dY.png"
     },
     {
      "name": "Amazon Prime Video with Ads",
      "type": "flatrate",
-     "logo": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
+     "logo": "/qJ89rOiDeDFVbEwjTZv1QlCh0Ov.png"
     },
     {
      "name": "The Roku Channel",
      "type": "ads",
-     "logo": "/b7uhrYJtAe7b1ieJGg705vTbwrX.png"
+     "logo": "/iS5etKRskm6MU7gZ5T4MEiler0g.png"
     },
     {
      "name": "Pluto TV",
      "type": "ads",
-     "logo": "/fN4czqaMQNLeF6sSSIjGbAWzvwK.png"
+     "logo": "/7tzScXyBQRd9wasxm7Qk3MRDZ6J.png"
     },
     {
      "name": "Amazon Prime Video Free with Ads",
      "type": "ads",
-     "logo": "/fuVBtr57kxnYzOILZ38xqSmBeyR.png"
+     "logo": "/suzvUvpASlZRU5LChkfOFigyzDF.png"
     },
     {
      "name": "Tubi TV",
      "type": "ads",
-     "logo": "/9dEuvA8wg5TSeFBZlPxSVxFdimJ.png"
+     "logo": "/ixAeKfzAiL6N0ksQ7SlDHNZ1OuT.png"
     },
     {
      "name": "Amazon MX Player",
      "type": "ads",
-     "logo": "/46U3TOB3PhVDjA7qaFOuYSaGMiq.png"
+     "logo": "/uJkQsecNO1GuxGGpoDCX0TJNroq.png"
     },
     {
      "name": "Amazon Video",
      "type": "buy",
-     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
     }
    ],
-   "providersUpdated": "2026-12-24T14:38:26.106Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -8717,7 +8717,7 @@
      "logo": "/mqeYCtvvZeaF97MIl1GAEpUZIv6.png"
     }
    ],
-   "providersUpdated": "2026-12-27T14:13:57.169Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -8731,7 +8731,7 @@
      "number": 2,
      "name": "Season 2",
      "episodes": 10,
-     "aired": 4,
+     "aired": 5,
      "airDate": "2026-12-01",
      "watched": false
     }
@@ -8754,8 +8754,8 @@
      "shelby": 0
     }
    },
-   "nextAirDate": "2026-12-29",
-   "runtimeMinutes": 48,
+   "nextAirDate": "2027-01-05",
+   "runtimeMinutes": 48.5,
    "runtimeFrom": "episodes",
    "runtimeSeason": 2
   },
@@ -8967,7 +8967,7 @@
      "logo": "/uJkQsecNO1GuxGGpoDCX0TJNroq.png"
     }
    ],
-   "providersUpdated": "2026-12-27T14:13:57.169Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -9303,30 +9303,30 @@
     {
      "name": "Philo",
      "type": "flatrate",
-     "logo": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png"
+     "logo": "/ayl159JbbPi1VccsaNeLxkKTCgv.png"
     },
     {
      "name": "Tubi TV",
      "type": "ads",
-     "logo": "/9dEuvA8wg5TSeFBZlPxSVxFdimJ.png"
+     "logo": "/ixAeKfzAiL6N0ksQ7SlDHNZ1OuT.png"
     },
     {
      "name": "Amazon Video",
      "type": "buy",
-     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
     },
     {
      "name": "Apple TV Store",
      "type": "buy",
-     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
     },
     {
      "name": "Fandango At Home",
      "type": "buy",
-     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+     "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-24T14:38:26.106Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -10228,15 +10228,15 @@
     {
      "name": "Netflix",
      "type": "flatrate",
-     "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+     "logo": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
     },
     {
      "name": "Netflix Standard with Ads",
      "type": "flatrate",
-     "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+     "logo": "/5LI5vushNklC7TYvvKit2uLZP38.png"
     }
    ],
-   "providersUpdated": "2026-12-27T14:13:57.169Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -10392,60 +10392,60 @@
     {
      "name": "Paramount Plus Premium",
      "type": "flatrate",
-     "logo": "/4N4BMd0Mm0kHAmF7RZgL5lW3cwc.png"
+     "logo": "/g4Y6n2mUMQbkhEVvZwMKBLLRRTU.png"
     },
     {
      "name": "Paramount Plus Essential",
      "type": "flatrate",
-     "logo": "/uPWQPyF4nqwtfPNmGcFcenU57HG.png"
+     "logo": "/uNV1s3S8ygxzuj7H2VJas8ioeXV.png"
     },
     {
      "name": "Paramount Plus Apple TV channel",
      "type": "flatrate",
-     "logo": "/xu4LyKTwasTbta1Z0qWtZG48yZ3.png"
+     "logo": "/ds6NPHOgyb4YUg3CNxvjlVMlzhk.png"
     },
     {
      "name": "Paramount+ Amazon Channel",
      "type": "flatrate",
-     "logo": "/bxX0YVOCY7bI85BKRlJAAQ2EjUR.png"
+     "logo": "/lWi7AEUEPDkLKcUatGUPRGCZlv3.png"
     },
     {
      "name": "Paramount+ Roku Premium Channel",
      "type": "flatrate",
-     "logo": "/tnZCMxbcKdxuVmjxefyXCaip7q3.png"
+     "logo": "/bpsMryhgMJJ4OZuLoPc3jEKZvte.png"
     },
     {
      "name": "Hoopla",
      "type": "free",
-     "logo": "/gtjNBzAoGgUtYzt0UKXmwG34WWL.png"
+     "logo": "/qlHxyyvtFt5M101P1ELnVUI6IGR.png"
     },
     {
      "name": "Pluto TV",
      "type": "ads",
-     "logo": "/fN4czqaMQNLeF6sSSIjGbAWzvwK.png"
+     "logo": "/7tzScXyBQRd9wasxm7Qk3MRDZ6J.png"
     },
     {
      "name": "Amazon Video",
      "type": "buy",
-     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
     },
     {
      "name": "Apple TV Store",
      "type": "buy",
-     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
     },
     {
      "name": "Google Play Movies",
      "type": "buy",
-     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+     "logo": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png"
     },
     {
      "name": "Fandango At Home",
      "type": "buy",
-     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+     "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-24T14:38:26.106Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -10613,7 +10613,7 @@
      "logo": "/5LI5vushNklC7TYvvKit2uLZP38.png"
     }
    ],
-   "providersUpdated": "2026-12-27T14:13:57.169Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -10884,25 +10884,25 @@
     {
      "name": "Amazon Video",
      "type": "buy",
-     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
     },
     {
      "name": "Apple TV Store",
      "type": "buy",
-     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
     },
     {
      "name": "Google Play Movies",
      "type": "buy",
-     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+     "logo": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png"
     },
     {
      "name": "Fandango At Home",
      "type": "buy",
-     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+     "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-24T14:38:26.106Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -11409,35 +11409,35 @@
     {
      "name": "HBO Max Amazon Channel",
      "type": "flatrate",
-     "logo": "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png"
+     "logo": "/m7cewZTFp8XPc8srBKeEwdnOQCv.png"
     },
     {
      "name": "HBO Max",
      "type": "flatrate",
-     "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
+     "logo": "/726xnvmkuvv7jkz1byAdffROEX4.png"
     },
     {
      "name": "Amazon Video",
      "type": "buy",
-     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
     },
     {
      "name": "Apple TV Store",
      "type": "buy",
-     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
     },
     {
      "name": "Google Play Movies",
      "type": "buy",
-     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+     "logo": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png"
     },
     {
      "name": "Fandango At Home",
      "type": "buy",
-     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+     "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-24T14:38:26.106Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -11668,20 +11668,20 @@
     {
      "name": "Hulu",
      "type": "flatrate",
-     "logo": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
+     "logo": "/liS0wrb71JJQaA3aAx1CqdXl04v.png"
     },
     {
      "name": "Amazon Video",
      "type": "buy",
-     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
     },
     {
      "name": "Apple TV Store",
      "type": "buy",
-     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
     }
    ],
-   "providersUpdated": "2026-12-24T14:38:26.106Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -11894,7 +11894,7 @@
      "logo": "/5LI5vushNklC7TYvvKit2uLZP38.png"
     }
    ],
-   "providersUpdated": "2026-12-27T14:13:57.169Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -12406,60 +12406,60 @@
     {
      "name": "Amazon Prime Video",
      "type": "flatrate",
-     "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+     "logo": "/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
     },
     {
      "name": "Peacock Premium",
      "type": "flatrate",
-     "logo": "/a1UIdq5BrkcAxnxcUhFsNbXnxeu.png"
+     "logo": "/2ugN55zrPQldjWB3nATmI0Gq0Gx.png"
     },
     {
      "name": "Britbox Apple TV channel",
      "type": "flatrate",
-     "logo": "/r5LXOt96llVEmgwAQeheJuxUaMR.png"
+     "logo": "/5BAKAIBQc3vcQ1Omz0W8PAoEEIS.png"
     },
     {
      "name": "BritBox",
      "type": "flatrate",
-     "logo": "/eZeWGG6DDIi4Kmu1z9RfTeZtqZX.png"
+     "logo": "/nOQY4OdpY4S19XqX3z4jm3FrjM7.png"
     },
     {
      "name": "BritBox Amazon Channel",
      "type": "flatrate",
-     "logo": "/dneArfNvYnCY0LQwDs6n0wVLpPh.png"
+     "logo": "/m6yqD0bxwIkxiJhJSS9jOb1p0dY.png"
     },
     {
      "name": "Amazon Prime Video with Ads",
      "type": "flatrate",
-     "logo": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
+     "logo": "/qJ89rOiDeDFVbEwjTZv1QlCh0Ov.png"
     },
     {
      "name": "Peacock Premium Plus",
      "type": "flatrate",
-     "logo": "/yrEwyMzEKdqAoGhaWUARtIxByol.png"
+     "logo": "/6MvLdeqEyoOvqnkpiiaTWZ6isbJ.png"
     },
     {
      "name": "The Roku Channel",
      "type": "ads",
-     "logo": "/b7uhrYJtAe7b1ieJGg705vTbwrX.png"
+     "logo": "/iS5etKRskm6MU7gZ5T4MEiler0g.png"
     },
     {
      "name": "Amazon Video",
      "type": "buy",
-     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
     },
     {
      "name": "Apple TV Store",
      "type": "buy",
-     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
     },
     {
      "name": "Fandango At Home",
      "type": "buy",
-     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+     "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-24T14:38:26.106Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -12588,40 +12588,40 @@
     {
      "name": "fuboTV",
      "type": "flatrate",
-     "logo": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
+     "logo": "/7jEI6TaNr6V9jZrd19NFnxQAGUt.png"
     },
     {
      "name": "The Roku Channel",
      "type": "ads",
-     "logo": "/b7uhrYJtAe7b1ieJGg705vTbwrX.png"
+     "logo": "/iS5etKRskm6MU7gZ5T4MEiler0g.png"
     },
     {
      "name": "Plex",
      "type": "ads",
-     "logo": "/blAEhvx3XX8sV0fFVFk88FFjubs.png"
+     "logo": "/c9uUCqNjgwqgv9K6NlwDpmDQSjg.png"
     },
     {
      "name": "Amazon Prime Video Free with Ads",
      "type": "ads",
-     "logo": "/fuVBtr57kxnYzOILZ38xqSmBeyR.png"
+     "logo": "/suzvUvpASlZRU5LChkfOFigyzDF.png"
     },
     {
      "name": "Fawesome",
      "type": "ads",
-     "logo": "/dNF4vWhF3TduWvOyfVxEyTqSNRl.png"
+     "logo": "/j2eZiMDNQ6SDNZOu9LJ3wpN5tMx.png"
     },
     {
      "name": "Tubi TV",
      "type": "ads",
-     "logo": "/9dEuvA8wg5TSeFBZlPxSVxFdimJ.png"
+     "logo": "/ixAeKfzAiL6N0ksQ7SlDHNZ1OuT.png"
     },
     {
      "name": "Amazon MX Player",
      "type": "ads",
-     "logo": "/46U3TOB3PhVDjA7qaFOuYSaGMiq.png"
+     "logo": "/uJkQsecNO1GuxGGpoDCX0TJNroq.png"
     }
    ],
-   "providersUpdated": "2026-12-24T14:38:26.106Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -13476,7 +13476,7 @@
      "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
     }
    ],
-   "providersUpdated": "2026-12-27T14:13:57.169Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -13936,35 +13936,35 @@
     {
      "name": "Netflix",
      "type": "flatrate",
-     "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+     "logo": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
     },
     {
      "name": "Netflix Standard with Ads",
      "type": "flatrate",
-     "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+     "logo": "/5LI5vushNklC7TYvvKit2uLZP38.png"
     },
     {
      "name": "Amazon Video",
      "type": "buy",
-     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
     },
     {
      "name": "Apple TV Store",
      "type": "buy",
-     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
     },
     {
      "name": "Google Play Movies",
      "type": "buy",
-     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+     "logo": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png"
     },
     {
      "name": "Fandango At Home",
      "type": "buy",
-     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+     "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-24T14:38:26.106Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -14345,30 +14345,30 @@
     {
      "name": "Amazon Prime Video",
      "type": "flatrate",
-     "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+     "logo": "/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
     },
     {
      "name": "Amazon Prime Video with Ads",
      "type": "flatrate",
-     "logo": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
+     "logo": "/qJ89rOiDeDFVbEwjTZv1QlCh0Ov.png"
     },
     {
      "name": "Amazon Video",
      "type": "buy",
-     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
     },
     {
      "name": "Apple TV Store",
      "type": "buy",
-     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
     },
     {
      "name": "Fandango At Home",
      "type": "buy",
-     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+     "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-24T14:38:26.106Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -14503,7 +14503,7 @@
      "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-27T14:13:57.169Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -15413,15 +15413,15 @@
     {
      "name": "Netflix",
      "type": "flatrate",
-     "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+     "logo": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
     },
     {
      "name": "Netflix Standard with Ads",
      "type": "flatrate",
-     "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+     "logo": "/5LI5vushNklC7TYvvKit2uLZP38.png"
     }
    ],
-   "providersUpdated": "2026-12-24T14:38:26.106Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -16423,30 +16423,30 @@
     {
      "name": "MZ Choice Amazon Channel",
      "type": "flatrate",
-     "logo": "/6kINh90KLGRqWa9HS2oj4JI1ipO.png"
+     "logo": "/4hm2dxm9WlAiGMtCTJHmlLP9q46.png"
     },
     {
      "name": "Mhz Choice",
      "type": "flatrate",
-     "logo": "/lLCtT8BA42vuYn23UxuPPQDrLap.png"
+     "logo": "/5ldSzXkJWUdzAC4B9KMwiU7i66Z.png"
     },
     {
      "name": "Howdy Amazon Channel",
      "type": "flatrate",
-     "logo": "/dI7GHS1st3jWH8eW21x5YnJdUFN.png"
+     "logo": "/9O6CD5RT5SgPVmJorTBcPpvbAUf.png"
     },
     {
      "name": "Plex",
      "type": "ads",
-     "logo": "/blAEhvx3XX8sV0fFVFk88FFjubs.png"
+     "logo": "/c9uUCqNjgwqgv9K6NlwDpmDQSjg.png"
     },
     {
      "name": "Amazon Video",
      "type": "buy",
-     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
     }
    ],
-   "providersUpdated": "2026-12-24T14:38:26.106Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -16526,7 +16526,7 @@
      "logo": "/5LI5vushNklC7TYvvKit2uLZP38.png"
     }
    ],
-   "providersUpdated": "2026-12-27T14:13:57.169Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -17322,30 +17322,30 @@
     {
      "name": "Hulu",
      "type": "flatrate",
-     "logo": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
+     "logo": "/liS0wrb71JJQaA3aAx1CqdXl04v.png"
     },
     {
      "name": "Amazon Video",
      "type": "buy",
-     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
     },
     {
      "name": "Apple TV Store",
      "type": "buy",
-     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
     },
     {
      "name": "Google Play Movies",
      "type": "buy",
-     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+     "logo": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png"
     },
     {
      "name": "Fandango At Home",
      "type": "buy",
-     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+     "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-24T14:38:26.106Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -17676,7 +17676,7 @@
      "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-27T14:13:57.169Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -18076,7 +18076,7 @@
      "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-27T14:13:57.169Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -18445,7 +18445,7 @@
    "tmdbId": null,
    "poster": null,
    "providers": [],
-   "providersUpdated": "2026-12-30T14:52:52.559Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [],
    "votes": {
     "weekly": {
@@ -19039,35 +19039,35 @@
     {
      "name": "Netflix",
      "type": "flatrate",
-     "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+     "logo": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
     },
     {
      "name": "Netflix Standard with Ads",
      "type": "flatrate",
-     "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+     "logo": "/5LI5vushNklC7TYvvKit2uLZP38.png"
     },
     {
      "name": "Amazon Video",
      "type": "buy",
-     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
     },
     {
      "name": "Apple TV Store",
      "type": "buy",
-     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
     },
     {
      "name": "Google Play Movies",
      "type": "buy",
-     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+     "logo": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png"
     },
     {
      "name": "Fandango At Home",
      "type": "buy",
-     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+     "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-24T14:38:26.106Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -19303,7 +19303,7 @@
      "logo": "/liS0wrb71JJQaA3aAx1CqdXl04v.png"
     }
    ],
-   "providersUpdated": "2026-12-27T14:13:57.169Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -19448,7 +19448,7 @@
      "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-27T14:13:57.169Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -20114,95 +20114,95 @@
     {
      "name": "Amazon Prime Video",
      "type": "flatrate",
-     "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+     "logo": "/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
     },
     {
      "name": "Hulu",
      "type": "flatrate",
-     "logo": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
+     "logo": "/liS0wrb71JJQaA3aAx1CqdXl04v.png"
     },
     {
      "name": "HBO Max Amazon Channel",
      "type": "flatrate",
-     "logo": "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png"
+     "logo": "/m7cewZTFp8XPc8srBKeEwdnOQCv.png"
     },
     {
      "name": "Peacock Premium",
      "type": "flatrate",
-     "logo": "/a1UIdq5BrkcAxnxcUhFsNbXnxeu.png"
+     "logo": "/2ugN55zrPQldjWB3nATmI0Gq0Gx.png"
     },
     {
      "name": "Britbox Apple TV channel",
      "type": "flatrate",
-     "logo": "/r5LXOt96llVEmgwAQeheJuxUaMR.png"
+     "logo": "/5BAKAIBQc3vcQ1Omz0W8PAoEEIS.png"
     },
     {
      "name": "BritBox",
      "type": "flatrate",
-     "logo": "/eZeWGG6DDIi4Kmu1z9RfTeZtqZX.png"
+     "logo": "/nOQY4OdpY4S19XqX3z4jm3FrjM7.png"
     },
     {
      "name": "BritBox Amazon Channel",
      "type": "flatrate",
-     "logo": "/dneArfNvYnCY0LQwDs6n0wVLpPh.png"
+     "logo": "/m6yqD0bxwIkxiJhJSS9jOb1p0dY.png"
     },
     {
      "name": "HBO Max",
      "type": "flatrate",
-     "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
+     "logo": "/726xnvmkuvv7jkz1byAdffROEX4.png"
     },
     {
      "name": "Amazon Prime Video with Ads",
      "type": "flatrate",
-     "logo": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
+     "logo": "/qJ89rOiDeDFVbEwjTZv1QlCh0Ov.png"
     },
     {
      "name": "Peacock Premium Plus",
      "type": "flatrate",
-     "logo": "/yrEwyMzEKdqAoGhaWUARtIxByol.png"
+     "logo": "/6MvLdeqEyoOvqnkpiiaTWZ6isbJ.png"
     },
     {
      "name": "Hoopla",
      "type": "free",
-     "logo": "/gtjNBzAoGgUtYzt0UKXmwG34WWL.png"
+     "logo": "/qlHxyyvtFt5M101P1ELnVUI6IGR.png"
     },
     {
      "name": "The Roku Channel",
      "type": "ads",
-     "logo": "/b7uhrYJtAe7b1ieJGg705vTbwrX.png"
+     "logo": "/iS5etKRskm6MU7gZ5T4MEiler0g.png"
     },
     {
      "name": "Amazon Prime Video Free with Ads",
      "type": "ads",
-     "logo": "/fuVBtr57kxnYzOILZ38xqSmBeyR.png"
+     "logo": "/suzvUvpASlZRU5LChkfOFigyzDF.png"
     },
     {
      "name": "Tubi TV",
      "type": "ads",
-     "logo": "/9dEuvA8wg5TSeFBZlPxSVxFdimJ.png"
+     "logo": "/ixAeKfzAiL6N0ksQ7SlDHNZ1OuT.png"
     },
     {
      "name": "Amazon MX Player",
      "type": "ads",
-     "logo": "/46U3TOB3PhVDjA7qaFOuYSaGMiq.png"
+     "logo": "/uJkQsecNO1GuxGGpoDCX0TJNroq.png"
     },
     {
      "name": "Amazon Video",
      "type": "buy",
-     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
     },
     {
      "name": "Apple TV Store",
      "type": "buy",
-     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
     },
     {
      "name": "Google Play Movies",
      "type": "buy",
-     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+     "logo": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png"
     }
    ],
-   "providersUpdated": "2026-12-24T14:38:26.106Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -20830,7 +20830,7 @@
    "tmdbId": null,
    "poster": null,
    "providers": [],
-   "providersUpdated": "2026-12-30T14:52:52.559Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [],
    "votes": {
     "weekly": {
@@ -20866,15 +20866,15 @@
     {
      "name": "HBO Max Amazon Channel",
      "type": "flatrate",
-     "logo": "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png"
+     "logo": "/m7cewZTFp8XPc8srBKeEwdnOQCv.png"
     },
     {
      "name": "HBO Max",
      "type": "flatrate",
-     "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
+     "logo": "/726xnvmkuvv7jkz1byAdffROEX4.png"
     }
    ],
-   "providersUpdated": "2026-12-24T14:38:26.106Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -21292,20 +21292,20 @@
     {
      "name": "Britbox Apple TV channel",
      "type": "flatrate",
-     "logo": "/r5LXOt96llVEmgwAQeheJuxUaMR.png"
+     "logo": "/5BAKAIBQc3vcQ1Omz0W8PAoEEIS.png"
     },
     {
      "name": "BritBox",
      "type": "flatrate",
-     "logo": "/eZeWGG6DDIi4Kmu1z9RfTeZtqZX.png"
+     "logo": "/nOQY4OdpY4S19XqX3z4jm3FrjM7.png"
     },
     {
      "name": "BritBox Amazon Channel",
      "type": "flatrate",
-     "logo": "/dneArfNvYnCY0LQwDs6n0wVLpPh.png"
+     "logo": "/m6yqD0bxwIkxiJhJSS9jOb1p0dY.png"
     }
    ],
-   "providersUpdated": "2026-12-27T14:13:57.169Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -21596,55 +21596,55 @@
     {
      "name": "fuboTV",
      "type": "flatrate",
-     "logo": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
+     "logo": "/7jEI6TaNr6V9jZrd19NFnxQAGUt.png"
     },
     {
      "name": "Paramount Plus Premium",
      "type": "flatrate",
-     "logo": "/4N4BMd0Mm0kHAmF7RZgL5lW3cwc.png"
+     "logo": "/g4Y6n2mUMQbkhEVvZwMKBLLRRTU.png"
     },
     {
      "name": "Paramount Plus Essential",
      "type": "flatrate",
-     "logo": "/uPWQPyF4nqwtfPNmGcFcenU57HG.png"
+     "logo": "/uNV1s3S8ygxzuj7H2VJas8ioeXV.png"
     },
     {
      "name": "Paramount Plus Apple TV channel",
      "type": "flatrate",
-     "logo": "/xu4LyKTwasTbta1Z0qWtZG48yZ3.png"
+     "logo": "/ds6NPHOgyb4YUg3CNxvjlVMlzhk.png"
     },
     {
      "name": "Paramount+ Amazon Channel",
      "type": "flatrate",
-     "logo": "/bxX0YVOCY7bI85BKRlJAAQ2EjUR.png"
+     "logo": "/lWi7AEUEPDkLKcUatGUPRGCZlv3.png"
     },
     {
      "name": "Paramount+ Roku Premium Channel",
      "type": "flatrate",
-     "logo": "/tnZCMxbcKdxuVmjxefyXCaip7q3.png"
+     "logo": "/bpsMryhgMJJ4OZuLoPc3jEKZvte.png"
     },
     {
      "name": "Amazon Video",
      "type": "buy",
-     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
     },
     {
      "name": "Apple TV Store",
      "type": "buy",
-     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
     },
     {
      "name": "Google Play Movies",
      "type": "buy",
-     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+     "logo": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png"
     },
     {
      "name": "Fandango At Home",
      "type": "buy",
-     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+     "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-24T14:38:26.106Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -23790,7 +23790,7 @@
    "tmdbId": null,
    "poster": null,
    "providers": [],
-   "providersUpdated": "2026-12-30T14:52:52.559Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [],
    "votes": {
     "weekly": {
@@ -24087,7 +24087,7 @@
      "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-27T14:13:57.169Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -24659,7 +24659,7 @@
      "logo": "/6MvLdeqEyoOvqnkpiiaTWZ6isbJ.png"
     }
    ],
-   "providersUpdated": "2026-12-27T14:13:57.169Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -25081,7 +25081,7 @@
      "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-27T14:13:57.169Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -25479,7 +25479,7 @@
      "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-27T14:13:57.169Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -25612,7 +25612,7 @@
      "shelby": 0
     }
    },
-   "nextAirDate": "2026-12-29",
+   "nextAirDate": "2027-01-05",
    "runtimeMinutes": 43,
    "runtimeFrom": "listed"
   },
@@ -25627,7 +25627,7 @@
    "tmdbId": null,
    "poster": null,
    "providers": [],
-   "providersUpdated": "2026-12-30T14:52:52.559Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [],
    "votes": {
     "weekly": {
@@ -25903,15 +25903,15 @@
     {
      "name": "Netflix",
      "type": "flatrate",
-     "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+     "logo": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
     },
     {
      "name": "Netflix Standard with Ads",
      "type": "flatrate",
-     "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+     "logo": "/5LI5vushNklC7TYvvKit2uLZP38.png"
     }
    ],
-   "providersUpdated": "2026-12-27T14:13:57.169Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -25957,7 +25957,7 @@
    "tmdbId": null,
    "poster": null,
    "providers": [],
-   "providersUpdated": "2026-12-30T14:52:52.559Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [],
    "votes": {
     "weekly": {
@@ -27231,7 +27231,7 @@
    "tmdbId": 114813,
    "poster": "/3EYY7kk8zZ1igUDYVaEFN6qeG3F.jpg",
    "providers": [],
-   "providersUpdated": "2026-12-27T14:13:57.169Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -27577,7 +27577,7 @@
    "tmdbId": null,
    "poster": null,
    "providers": [],
-   "providersUpdated": "2026-12-30T14:52:52.559Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [],
    "votes": {
     "weekly": {
@@ -27858,15 +27858,15 @@
     {
      "name": "Netflix",
      "type": "flatrate",
-     "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+     "logo": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
     },
     {
      "name": "Netflix Standard with Ads",
      "type": "flatrate",
-     "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+     "logo": "/5LI5vushNklC7TYvvKit2uLZP38.png"
     }
    ],
-   "providersUpdated": "2026-12-27T14:13:57.169Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -28150,15 +28150,15 @@
     {
      "name": "Netflix",
      "type": "flatrate",
-     "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+     "logo": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
     },
     {
      "name": "Netflix Standard with Ads",
      "type": "flatrate",
-     "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+     "logo": "/5LI5vushNklC7TYvvKit2uLZP38.png"
     }
    ],
-   "providersUpdated": "2026-12-27T14:13:57.169Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -29260,15 +29260,15 @@
     {
      "name": "Netflix",
      "type": "flatrate",
-     "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+     "logo": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
     },
     {
      "name": "Netflix Standard with Ads",
      "type": "flatrate",
-     "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+     "logo": "/5LI5vushNklC7TYvvKit2uLZP38.png"
     }
    ],
-   "providersUpdated": "2026-12-27T14:13:57.169Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -29978,7 +29978,7 @@
      "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-27T14:13:57.169Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -30642,15 +30642,15 @@
     {
      "name": "Apple TV",
      "type": "flatrate",
-     "logo": "/v9SnyvYt0U3KGgBH3Sbh3z4yODe.png"
+     "logo": "/aeDW7YrusPzEnc2KJIptzfdxR4F.png"
     },
     {
      "name": "Apple TV Amazon Channel",
      "type": "flatrate",
-     "logo": "/giKLP7saeUA0WykEPRyZUcOVv92.png"
+     "logo": "/mqeYCtvvZeaF97MIl1GAEpUZIv6.png"
     }
    ],
-   "providersUpdated": "2026-12-27T14:13:57.169Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -31177,7 +31177,7 @@
      "logo": "/hKMr0q8EBEKh9BbMwlvZMHuf2FL.png"
     }
    ],
-   "providersUpdated": "2026-12-27T14:13:57.169Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -31300,7 +31300,7 @@
      "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-27T14:13:57.169Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -31667,7 +31667,7 @@
      "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-27T14:13:57.169Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -31776,7 +31776,7 @@
    "tmdbId": 307176,
    "poster": "/a7LdXshL4vuCA3LWB2gNNckBIpO.jpg",
    "providers": [],
-   "providersUpdated": "2026-12-27T14:13:57.169Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -32669,60 +32669,60 @@
     {
      "name": "fuboTV",
      "type": "flatrate",
-     "logo": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
+     "logo": "/7jEI6TaNr6V9jZrd19NFnxQAGUt.png"
     },
     {
      "name": "Paramount Plus Premium",
      "type": "flatrate",
-     "logo": "/4N4BMd0Mm0kHAmF7RZgL5lW3cwc.png"
+     "logo": "/g4Y6n2mUMQbkhEVvZwMKBLLRRTU.png"
     },
     {
      "name": "Paramount Plus Essential",
      "type": "flatrate",
-     "logo": "/uPWQPyF4nqwtfPNmGcFcenU57HG.png"
+     "logo": "/uNV1s3S8ygxzuj7H2VJas8ioeXV.png"
     },
     {
      "name": "Paramount Plus Apple TV channel",
      "type": "flatrate",
-     "logo": "/xu4LyKTwasTbta1Z0qWtZG48yZ3.png"
+     "logo": "/ds6NPHOgyb4YUg3CNxvjlVMlzhk.png"
     },
     {
      "name": "Paramount+ Amazon Channel",
      "type": "flatrate",
-     "logo": "/bxX0YVOCY7bI85BKRlJAAQ2EjUR.png"
+     "logo": "/lWi7AEUEPDkLKcUatGUPRGCZlv3.png"
     },
     {
      "name": "YouTube TV",
      "type": "flatrate",
-     "logo": "/48bVXEIyCLSL9pZUQ7gB9ToyWto.png"
+     "logo": "/8IZzPSbNeBX72X5Jb3iRUVbSnK7.png"
     },
     {
      "name": "Paramount+ Roku Premium Channel",
      "type": "flatrate",
-     "logo": "/tnZCMxbcKdxuVmjxefyXCaip7q3.png"
+     "logo": "/bpsMryhgMJJ4OZuLoPc3jEKZvte.png"
     },
     {
      "name": "Amazon Video",
      "type": "buy",
-     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
     },
     {
      "name": "Apple TV Store",
      "type": "buy",
-     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
     },
     {
      "name": "Google Play Movies",
      "type": "buy",
-     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+     "logo": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png"
     },
     {
      "name": "Fandango At Home",
      "type": "buy",
-     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+     "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-27T14:13:57.169Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -34066,7 +34066,7 @@
    "tmdbId": null,
    "poster": null,
    "providers": [],
-   "providersUpdated": "2026-12-30T14:52:52.559Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [],
    "votes": {
     "weekly": {
@@ -34149,7 +34149,7 @@
      "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-27T14:13:57.169Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -35435,7 +35435,7 @@
      "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-27T14:13:57.169Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -35674,7 +35674,7 @@
      "logo": "/uJkQsecNO1GuxGGpoDCX0TJNroq.png"
     }
    ],
-   "providersUpdated": "2026-12-27T14:13:57.169Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -37155,7 +37155,7 @@
      "logo": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png"
     }
    ],
-   "providersUpdated": "2026-12-27T14:13:57.169Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -37217,7 +37217,7 @@
    "tmdbId": null,
    "poster": null,
    "providers": [],
-   "providersUpdated": "2026-12-30T14:52:52.559Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [],
    "votes": {
     "weekly": {
@@ -38085,7 +38085,7 @@
      "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
     }
    ],
-   "providersUpdated": "2026-12-27T14:13:57.169Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -38323,7 +38323,7 @@
      "logo": "/mqeYCtvvZeaF97MIl1GAEpUZIv6.png"
     }
    ],
-   "providersUpdated": "2026-12-27T14:13:57.169Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -38387,15 +38387,15 @@
     {
      "name": "Netflix",
      "type": "flatrate",
-     "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+     "logo": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
     },
     {
      "name": "Netflix Standard with Ads",
      "type": "flatrate",
-     "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+     "logo": "/5LI5vushNklC7TYvvKit2uLZP38.png"
     }
    ],
-   "providersUpdated": "2026-12-27T14:13:57.169Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -39655,7 +39655,7 @@
    "tmdbId": null,
    "poster": null,
    "providers": [],
-   "providersUpdated": "2026-12-30T14:52:52.559Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [],
    "votes": {
     "weekly": {
@@ -39876,65 +39876,65 @@
     {
      "name": "Netflix",
      "type": "flatrate",
-     "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+     "logo": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
     },
     {
      "name": "fuboTV",
      "type": "flatrate",
-     "logo": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
+     "logo": "/7jEI6TaNr6V9jZrd19NFnxQAGUt.png"
     },
     {
      "name": "MGM+ Amazon Channel",
      "type": "flatrate",
-     "logo": "/gk7O3l9qHttE9F3hgDNnhbhlOs7.png"
+     "logo": "/8QQtE9qpTIBxTYdvKRcwHOYfklo.png"
     },
     {
      "name": "Philo",
      "type": "flatrate",
-     "logo": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png"
+     "logo": "/ayl159JbbPi1VccsaNeLxkKTCgv.png"
     },
     {
      "name": "MGM Plus Roku Premium Channel",
      "type": "flatrate",
-     "logo": "/surh9i8VYeeq9186fKHnUg5Q5dg.png"
+     "logo": "/74KcHWKZFq8wjycghHG3DWCJowu.png"
     },
     {
      "name": "MGM Plus",
      "type": "flatrate",
-     "logo": "/q63Uzpu7JAs566vA2G23Lk7LcID.png"
+     "logo": "/8JAY4r4aYkdQ7RipeB4eyGve4aH.png"
     },
     {
      "name": "Spectrum On Demand",
      "type": "flatrate",
-     "logo": "/6qPtM96UZkt3Bu4ZFPsDeHFWUZ2.png"
+     "logo": "/gpijFQEkC53P6LWgZNvSPi0jX2P.png"
     },
     {
      "name": "Netflix Standard with Ads",
      "type": "flatrate",
-     "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+     "logo": "/5LI5vushNklC7TYvvKit2uLZP38.png"
     },
     {
      "name": "Amazon Video",
      "type": "buy",
-     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
     },
     {
      "name": "Apple TV Store",
      "type": "buy",
-     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
     },
     {
      "name": "Google Play Movies",
      "type": "buy",
-     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+     "logo": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png"
     },
     {
      "name": "Fandango At Home",
      "type": "buy",
-     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+     "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-27T14:13:57.169Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -40243,7 +40243,7 @@
      "logo": "/liS0wrb71JJQaA3aAx1CqdXl04v.png"
     }
    ],
-   "providersUpdated": "2026-12-27T14:13:57.169Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -40817,7 +40817,7 @@
      "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-27T14:13:57.169Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -41446,15 +41446,15 @@
     {
      "name": "Netflix",
      "type": "flatrate",
-     "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+     "logo": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
     },
     {
      "name": "Netflix Standard with Ads",
      "type": "flatrate",
-     "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+     "logo": "/5LI5vushNklC7TYvvKit2uLZP38.png"
     }
    ],
-   "providersUpdated": "2026-12-27T14:13:57.169Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -41792,7 +41792,7 @@
    "tmdbId": null,
    "poster": null,
    "providers": [],
-   "providersUpdated": "2026-12-30T14:52:52.559Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [],
    "votes": {
     "weekly": {
@@ -41962,7 +41962,7 @@
      "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-27T14:13:57.169Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -42048,7 +42048,7 @@
    "tmdbId": null,
    "poster": null,
    "providers": [],
-   "providersUpdated": "2026-12-30T14:52:52.559Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [],
    "votes": {
     "weekly": {
@@ -42195,7 +42195,7 @@
      "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-27T14:13:57.169Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -43199,7 +43199,7 @@
      "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-27T14:13:57.169Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -43826,35 +43826,35 @@
     {
      "name": "Netflix",
      "type": "flatrate",
-     "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+     "logo": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
     },
     {
      "name": "Netflix Standard with Ads",
      "type": "flatrate",
-     "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+     "logo": "/5LI5vushNklC7TYvvKit2uLZP38.png"
     },
     {
      "name": "Amazon Video",
      "type": "buy",
-     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
     },
     {
      "name": "Apple TV Store",
      "type": "buy",
-     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
     },
     {
      "name": "Google Play Movies",
      "type": "buy",
-     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+     "logo": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png"
     },
     {
      "name": "Fandango At Home",
      "type": "buy",
-     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+     "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-27T14:13:57.169Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -45063,50 +45063,50 @@
     {
      "name": "Netflix",
      "type": "flatrate",
-     "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+     "logo": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
     },
     {
      "name": "Hulu",
      "type": "flatrate",
-     "logo": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
+     "logo": "/liS0wrb71JJQaA3aAx1CqdXl04v.png"
     },
     {
      "name": "fuboTV",
      "type": "flatrate",
-     "logo": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
+     "logo": "/7jEI6TaNr6V9jZrd19NFnxQAGUt.png"
     },
     {
      "name": "YouTube TV",
      "type": "flatrate",
-     "logo": "/48bVXEIyCLSL9pZUQ7gB9ToyWto.png"
+     "logo": "/8IZzPSbNeBX72X5Jb3iRUVbSnK7.png"
     },
     {
      "name": "Netflix Standard with Ads",
      "type": "flatrate",
-     "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+     "logo": "/5LI5vushNklC7TYvvKit2uLZP38.png"
     },
     {
      "name": "Amazon Video",
      "type": "buy",
-     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
     },
     {
      "name": "Apple TV Store",
      "type": "buy",
-     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
     },
     {
      "name": "Google Play Movies",
      "type": "buy",
-     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+     "logo": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png"
     },
     {
      "name": "Fandango At Home",
      "type": "buy",
-     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+     "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-27T14:13:57.169Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -47767,7 +47767,7 @@
      "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-27T14:13:57.169Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -48203,7 +48203,7 @@
    "tmdbId": null,
    "poster": null,
    "providers": [],
-   "providersUpdated": "2026-12-30T14:52:52.559Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [],
    "votes": {
     "weekly": {
@@ -48405,15 +48405,15 @@
     {
      "name": "Apple TV",
      "type": "flatrate",
-     "logo": "/v9SnyvYt0U3KGgBH3Sbh3z4yODe.png"
+     "logo": "/aeDW7YrusPzEnc2KJIptzfdxR4F.png"
     },
     {
      "name": "Apple TV Amazon Channel",
      "type": "flatrate",
-     "logo": "/giKLP7saeUA0WykEPRyZUcOVv92.png"
+     "logo": "/mqeYCtvvZeaF97MIl1GAEpUZIv6.png"
     }
    ],
-   "providersUpdated": "2026-12-27T14:13:57.169Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -50156,7 +50156,7 @@
      "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-27T14:13:57.169Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -51961,7 +51961,7 @@
      "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-27T14:13:57.169Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -55275,7 +55275,7 @@
    "tmdbId": null,
    "poster": null,
    "providers": [],
-   "providersUpdated": "2026-12-30T14:52:52.559Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [],
    "votes": {
     "weekly": {
@@ -55486,7 +55486,7 @@
    "tmdbId": null,
    "poster": null,
    "providers": [],
-   "providersUpdated": "2026-12-30T14:52:52.559Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [],
    "votes": {
     "weekly": {
@@ -61932,7 +61932,7 @@
    "tmdbId": null,
    "poster": null,
    "providers": [],
-   "providersUpdated": "2026-12-30T14:52:52.559Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [],
    "votes": {
     "weekly": {
@@ -63809,7 +63809,7 @@
    "tmdbId": null,
    "poster": null,
    "providers": [],
-   "providersUpdated": "2026-12-30T14:52:52.559Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [],
    "votes": {
     "weekly": {
@@ -64381,7 +64381,7 @@
    "tmdbId": null,
    "poster": null,
    "providers": [],
-   "providersUpdated": "2026-12-30T14:52:52.559Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [],
    "votes": {
     "weekly": {
@@ -64824,7 +64824,7 @@
    "tmdbId": null,
    "poster": null,
    "providers": [],
-   "providersUpdated": "2026-12-30T14:52:52.559Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [],
    "votes": {
     "weekly": {
@@ -64856,7 +64856,7 @@
    "tmdbId": null,
    "poster": null,
    "providers": [],
-   "providersUpdated": "2026-12-30T14:52:52.559Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [],
    "votes": {
     "weekly": {
@@ -66974,7 +66974,7 @@
    "tmdbId": null,
    "poster": null,
    "providers": [],
-   "providersUpdated": "2026-12-30T14:52:52.559Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [],
    "votes": {
     "weekly": {
@@ -67162,7 +67162,7 @@
    "tmdbId": null,
    "poster": null,
    "providers": [],
-   "providersUpdated": "2026-12-30T14:52:52.559Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [],
    "votes": {
     "weekly": {
@@ -68177,7 +68177,7 @@
    "tmdbId": null,
    "poster": null,
    "providers": [],
-   "providersUpdated": "2026-12-30T14:52:52.559Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [],
    "votes": {
     "weekly": {
@@ -69027,7 +69027,7 @@
    "tmdbId": null,
    "poster": null,
    "providers": [],
-   "providersUpdated": "2026-12-30T14:52:52.559Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [],
    "votes": {
     "weekly": {
@@ -69059,7 +69059,7 @@
    "tmdbId": null,
    "poster": null,
    "providers": [],
-   "providersUpdated": "2026-12-30T14:52:52.559Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [],
    "votes": {
     "weekly": {
@@ -69154,7 +69154,7 @@
    "tmdbId": null,
    "poster": null,
    "providers": [],
-   "providersUpdated": "2026-12-30T14:52:52.559Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [],
    "votes": {
     "weekly": {
@@ -71423,7 +71423,7 @@
    "tmdbId": null,
    "poster": null,
    "providers": [],
-   "providersUpdated": "2026-12-30T14:52:52.559Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [],
    "votes": {
     "weekly": {
@@ -73470,7 +73470,7 @@
    "tmdbId": null,
    "poster": null,
    "providers": [],
-   "providersUpdated": "2026-12-30T14:52:52.559Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [],
    "votes": {
     "weekly": {
@@ -73573,7 +73573,7 @@
    "tmdbId": null,
    "poster": null,
    "providers": [],
-   "providersUpdated": "2026-12-30T14:52:52.559Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [],
    "votes": {
     "weekly": {
@@ -74220,7 +74220,7 @@
    "tmdbId": null,
    "poster": null,
    "providers": [],
-   "providersUpdated": "2026-12-30T14:52:52.559Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [],
    "votes": {
     "weekly": {
@@ -76477,15 +76477,15 @@
     {
      "name": "Apple TV",
      "type": "flatrate",
-     "logo": "/v9SnyvYt0U3KGgBH3Sbh3z4yODe.png"
+     "logo": "/aeDW7YrusPzEnc2KJIptzfdxR4F.png"
     },
     {
      "name": "Apple TV Amazon Channel",
      "type": "flatrate",
-     "logo": "/giKLP7saeUA0WykEPRyZUcOVv92.png"
+     "logo": "/mqeYCtvvZeaF97MIl1GAEpUZIv6.png"
     }
    ],
-   "providersUpdated": "2026-12-23T14:39:12.066Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -76533,35 +76533,35 @@
     {
      "name": "HBO Max Amazon Channel",
      "type": "flatrate",
-     "logo": "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png"
+     "logo": "/m7cewZTFp8XPc8srBKeEwdnOQCv.png"
     },
     {
      "name": "HBO Max",
      "type": "flatrate",
-     "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
+     "logo": "/726xnvmkuvv7jkz1byAdffROEX4.png"
     },
     {
      "name": "Amazon Video",
      "type": "buy",
-     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
     },
     {
      "name": "Apple TV Store",
      "type": "buy",
-     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
     },
     {
      "name": "Google Play Movies",
      "type": "buy",
-     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+     "logo": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png"
     },
     {
      "name": "Fandango At Home",
      "type": "buy",
-     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+     "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-23T14:39:12.066Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -76733,35 +76733,35 @@
     {
      "name": "HBO Max Amazon Channel",
      "type": "flatrate",
-     "logo": "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png"
+     "logo": "/m7cewZTFp8XPc8srBKeEwdnOQCv.png"
     },
     {
      "name": "HBO Max",
      "type": "flatrate",
-     "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
+     "logo": "/726xnvmkuvv7jkz1byAdffROEX4.png"
     },
     {
      "name": "Amazon Video",
      "type": "buy",
-     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
     },
     {
      "name": "Apple TV Store",
      "type": "buy",
-     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
     },
     {
      "name": "Google Play Movies",
      "type": "buy",
-     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+     "logo": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png"
     },
     {
      "name": "Fandango At Home",
      "type": "buy",
-     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+     "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-23T14:39:12.066Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -77145,40 +77145,40 @@
     {
      "name": "HBO Max Amazon Channel",
      "type": "flatrate",
-     "logo": "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png"
+     "logo": "/m7cewZTFp8XPc8srBKeEwdnOQCv.png"
     },
     {
      "name": "Pure Flix",
      "type": "flatrate",
-     "logo": "/qAccuffS0YOegynkbRchQeBrw7W.png"
+     "logo": "/1HB3SsK1am0dAiGv3cISCbiuEiP.png"
     },
     {
      "name": "HBO Max",
      "type": "flatrate",
-     "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
+     "logo": "/726xnvmkuvv7jkz1byAdffROEX4.png"
     },
     {
      "name": "Amazon Video",
      "type": "buy",
-     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
     },
     {
      "name": "Apple TV Store",
      "type": "buy",
-     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
     },
     {
      "name": "Google Play Movies",
      "type": "buy",
-     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+     "logo": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png"
     },
     {
      "name": "Fandango At Home",
      "type": "buy",
-     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+     "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-23T14:39:12.066Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -77227,15 +77227,15 @@
     {
      "name": "Netflix",
      "type": "flatrate",
-     "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+     "logo": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
     },
     {
      "name": "Netflix Standard with Ads",
      "type": "flatrate",
-     "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+     "logo": "/5LI5vushNklC7TYvvKit2uLZP38.png"
     }
    ],
-   "providersUpdated": "2026-12-23T14:39:12.066Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -77350,15 +77350,15 @@
     {
      "name": "Netflix",
      "type": "flatrate",
-     "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+     "logo": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
     },
     {
      "name": "Netflix Standard with Ads",
      "type": "flatrate",
-     "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+     "logo": "/5LI5vushNklC7TYvvKit2uLZP38.png"
     }
    ],
-   "providersUpdated": "2026-12-23T14:39:12.066Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -77406,40 +77406,40 @@
     {
      "name": "HBO Max Amazon Channel",
      "type": "flatrate",
-     "logo": "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png"
+     "logo": "/m7cewZTFp8XPc8srBKeEwdnOQCv.png"
     },
     {
      "name": "HBO Max",
      "type": "flatrate",
-     "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
+     "logo": "/726xnvmkuvv7jkz1byAdffROEX4.png"
     },
     {
      "name": "The Roku Channel",
      "type": "ads",
-     "logo": "/b7uhrYJtAe7b1ieJGg705vTbwrX.png"
+     "logo": "/iS5etKRskm6MU7gZ5T4MEiler0g.png"
     },
     {
      "name": "Plex",
      "type": "ads",
-     "logo": "/blAEhvx3XX8sV0fFVFk88FFjubs.png"
+     "logo": "/c9uUCqNjgwqgv9K6NlwDpmDQSjg.png"
     },
     {
      "name": "Amazon Video",
      "type": "buy",
-     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
     },
     {
      "name": "Apple TV Store",
      "type": "buy",
-     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
     },
     {
      "name": "Fandango At Home",
      "type": "buy",
-     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+     "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-23T14:39:12.066Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -77487,15 +77487,15 @@
     {
      "name": "HBO Max Amazon Channel",
      "type": "flatrate",
-     "logo": "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png"
+     "logo": "/m7cewZTFp8XPc8srBKeEwdnOQCv.png"
     },
     {
      "name": "HBO Max",
      "type": "flatrate",
-     "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
+     "logo": "/726xnvmkuvv7jkz1byAdffROEX4.png"
     }
    ],
-   "providersUpdated": "2026-12-23T14:39:12.066Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -77613,7 +77613,7 @@
    "tmdbId": null,
    "poster": null,
    "providers": [],
-   "providersUpdated": "2026-12-30T14:52:52.559Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [],
    "votes": {
     "weekly": {
@@ -77648,25 +77648,25 @@
     {
      "name": "Hulu",
      "type": "flatrate",
-     "logo": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
+     "logo": "/liS0wrb71JJQaA3aAx1CqdXl04v.png"
     },
     {
      "name": "Amazon Video",
      "type": "buy",
-     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
     },
     {
      "name": "Apple TV Store",
      "type": "buy",
-     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
     },
     {
      "name": "Google Play Movies",
      "type": "buy",
-     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+     "logo": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png"
     }
    ],
-   "providersUpdated": "2026-12-23T14:39:12.066Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -77714,15 +77714,15 @@
     {
      "name": "Netflix",
      "type": "flatrate",
-     "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+     "logo": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
     },
     {
      "name": "Netflix Standard with Ads",
      "type": "flatrate",
-     "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+     "logo": "/5LI5vushNklC7TYvvKit2uLZP38.png"
     }
    ],
-   "providersUpdated": "2026-12-23T14:39:12.066Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -77847,25 +77847,25 @@
     {
      "name": "Amazon Video",
      "type": "buy",
-     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
     },
     {
      "name": "Apple TV Store",
      "type": "buy",
-     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
     },
     {
      "name": "Google Play Movies",
      "type": "buy",
-     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+     "logo": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png"
     },
     {
      "name": "Fandango At Home",
      "type": "buy",
-     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+     "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-23T14:39:12.066Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -77953,30 +77953,30 @@
     {
      "name": "Lionsgate+ Amazon Channel",
      "type": "flatrate",
-     "logo": "/1356slxu4QrHOMrEVDKHJXRo5sW.png"
+     "logo": "/hSrJzi0npZvTlE1u4b9Xg0tYoV.png"
     },
     {
      "name": "Amazon Video",
      "type": "buy",
-     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
     },
     {
      "name": "Apple TV Store",
      "type": "buy",
-     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
     },
     {
      "name": "Google Play Movies",
      "type": "buy",
-     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+     "logo": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png"
     },
     {
      "name": "Fandango At Home",
      "type": "buy",
-     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+     "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-23T14:39:12.066Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -78222,15 +78222,15 @@
     {
      "name": "Netflix",
      "type": "flatrate",
-     "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+     "logo": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
     },
     {
      "name": "Netflix Standard with Ads",
      "type": "flatrate",
-     "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+     "logo": "/5LI5vushNklC7TYvvKit2uLZP38.png"
     }
    ],
-   "providersUpdated": "2026-12-23T14:39:12.066Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -78286,40 +78286,40 @@
     {
      "name": "Hulu",
      "type": "flatrate",
-     "logo": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
+     "logo": "/liS0wrb71JJQaA3aAx1CqdXl04v.png"
     },
     {
      "name": "HBO Max Amazon Channel",
      "type": "flatrate",
-     "logo": "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png"
+     "logo": "/m7cewZTFp8XPc8srBKeEwdnOQCv.png"
     },
     {
      "name": "HBO Max",
      "type": "flatrate",
-     "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
+     "logo": "/726xnvmkuvv7jkz1byAdffROEX4.png"
     },
     {
      "name": "Amazon Video",
-     "type": "rent",
-     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     "type": "buy",
+     "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
     },
     {
      "name": "Apple TV Store",
      "type": "buy",
-     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
     },
     {
      "name": "Google Play Movies",
      "type": "buy",
-     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+     "logo": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png"
     },
     {
      "name": "Fandango At Home",
      "type": "buy",
-     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+     "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-23T14:39:12.066Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -78391,50 +78391,50 @@
     {
      "name": "Paramount Plus Premium",
      "type": "flatrate",
-     "logo": "/4N4BMd0Mm0kHAmF7RZgL5lW3cwc.png"
+     "logo": "/g4Y6n2mUMQbkhEVvZwMKBLLRRTU.png"
     },
     {
      "name": "Paramount Plus Essential",
      "type": "flatrate",
-     "logo": "/uPWQPyF4nqwtfPNmGcFcenU57HG.png"
+     "logo": "/uNV1s3S8ygxzuj7H2VJas8ioeXV.png"
     },
     {
      "name": "Paramount Plus Apple TV channel",
      "type": "flatrate",
-     "logo": "/xu4LyKTwasTbta1Z0qWtZG48yZ3.png"
+     "logo": "/ds6NPHOgyb4YUg3CNxvjlVMlzhk.png"
     },
     {
      "name": "Paramount+ Amazon Channel",
      "type": "flatrate",
-     "logo": "/bxX0YVOCY7bI85BKRlJAAQ2EjUR.png"
+     "logo": "/lWi7AEUEPDkLKcUatGUPRGCZlv3.png"
     },
     {
      "name": "Paramount+ Roku Premium Channel",
      "type": "flatrate",
-     "logo": "/tnZCMxbcKdxuVmjxefyXCaip7q3.png"
+     "logo": "/bpsMryhgMJJ4OZuLoPc3jEKZvte.png"
     },
     {
      "name": "Amazon Video",
      "type": "buy",
-     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
     },
     {
      "name": "Apple TV Store",
      "type": "buy",
-     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
     },
     {
      "name": "Google Play Movies",
      "type": "buy",
-     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+     "logo": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png"
     },
     {
      "name": "Fandango At Home",
      "type": "buy",
-     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+     "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-23T14:39:12.066Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -78482,60 +78482,65 @@
     {
      "name": "Hulu",
      "type": "flatrate",
-     "logo": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
+     "logo": "/liS0wrb71JJQaA3aAx1CqdXl04v.png"
     },
     {
      "name": "Peacock Premium",
      "type": "flatrate",
-     "logo": "/a1UIdq5BrkcAxnxcUhFsNbXnxeu.png"
+     "logo": "/2ugN55zrPQldjWB3nATmI0Gq0Gx.png"
     },
     {
      "name": "Britbox Apple TV channel",
      "type": "flatrate",
-     "logo": "/r5LXOt96llVEmgwAQeheJuxUaMR.png"
+     "logo": "/5BAKAIBQc3vcQ1Omz0W8PAoEEIS.png"
     },
     {
      "name": "BritBox",
      "type": "flatrate",
-     "logo": "/eZeWGG6DDIi4Kmu1z9RfTeZtqZX.png"
+     "logo": "/nOQY4OdpY4S19XqX3z4jm3FrjM7.png"
     },
     {
      "name": "BritBox Amazon Channel",
      "type": "flatrate",
-     "logo": "/dneArfNvYnCY0LQwDs6n0wVLpPh.png"
+     "logo": "/m6yqD0bxwIkxiJhJSS9jOb1p0dY.png"
     },
     {
      "name": "Peacock Premium Plus",
      "type": "flatrate",
-     "logo": "/yrEwyMzEKdqAoGhaWUARtIxByol.png"
+     "logo": "/6MvLdeqEyoOvqnkpiiaTWZ6isbJ.png"
     },
     {
      "name": "Hoopla",
      "type": "free",
-     "logo": "/gtjNBzAoGgUtYzt0UKXmwG34WWL.png"
+     "logo": "/qlHxyyvtFt5M101P1ELnVUI6IGR.png"
+    },
+    {
+     "name": "Sling TV",
+     "type": "ads",
+     "logo": "/yGrf3oXSB05yERHyHj6dYiO9QBC.png"
     },
     {
      "name": "Amazon Video",
      "type": "buy",
-     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
     },
     {
      "name": "Apple TV Store",
      "type": "buy",
-     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
     },
     {
      "name": "Google Play Movies",
      "type": "buy",
-     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+     "logo": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png"
     },
     {
      "name": "Fandango At Home",
      "type": "buy",
-     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+     "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-23T14:39:12.066Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -78592,45 +78597,45 @@
     {
      "name": "Peacock Premium",
      "type": "flatrate",
-     "logo": "/a1UIdq5BrkcAxnxcUhFsNbXnxeu.png"
+     "logo": "/2ugN55zrPQldjWB3nATmI0Gq0Gx.png"
     },
     {
      "name": "YouTube TV",
      "type": "flatrate",
-     "logo": "/48bVXEIyCLSL9pZUQ7gB9ToyWto.png"
+     "logo": "/8IZzPSbNeBX72X5Jb3iRUVbSnK7.png"
     },
     {
      "name": "TBS",
      "type": "flatrate",
-     "logo": "/8MX4rbkjJUf2NMb2ZVwHq0IATJf.png"
+     "logo": "/rjWg8HVRMuJpznrlD8r28dbMEYi.png"
     },
     {
      "name": "Peacock Premium Plus",
      "type": "flatrate",
-     "logo": "/yrEwyMzEKdqAoGhaWUARtIxByol.png"
+     "logo": "/6MvLdeqEyoOvqnkpiiaTWZ6isbJ.png"
     },
     {
      "name": "Amazon Video",
      "type": "buy",
-     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
     },
     {
      "name": "Apple TV Store",
      "type": "buy",
-     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
     },
     {
      "name": "Google Play Movies",
      "type": "buy",
-     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+     "logo": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png"
     },
     {
      "name": "Fandango At Home",
      "type": "buy",
-     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+     "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-23T14:39:12.066Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -78743,30 +78748,30 @@
     {
      "name": "Hulu",
      "type": "flatrate",
-     "logo": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
+     "logo": "/liS0wrb71JJQaA3aAx1CqdXl04v.png"
     },
     {
      "name": "Amazon Video",
      "type": "buy",
-     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
     },
     {
      "name": "Apple TV Store",
      "type": "buy",
-     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
     },
     {
      "name": "Google Play Movies",
      "type": "buy",
-     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+     "logo": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png"
     },
     {
      "name": "Fandango At Home",
      "type": "buy",
-     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+     "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-23T14:39:12.066Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -78899,20 +78904,20 @@
     {
      "name": "Amazon Video",
      "type": "buy",
-     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
     },
     {
      "name": "Apple TV Store",
      "type": "buy",
-     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
     },
     {
      "name": "Fandango At Home",
      "type": "buy",
-     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+     "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-23T14:39:12.066Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -78960,35 +78965,35 @@
     {
      "name": "Disney Plus",
      "type": "flatrate",
-     "logo": "/5eZ872CghnHFLB1j8grszbrx0dx.png"
+     "logo": "/iLCmLLMD70OxdD9URgc9pHUpwV.png"
     },
     {
      "name": "Hulu",
      "type": "flatrate",
-     "logo": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
+     "logo": "/liS0wrb71JJQaA3aAx1CqdXl04v.png"
     },
     {
      "name": "Amazon Video",
      "type": "buy",
-     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
     },
     {
      "name": "Apple TV Store",
      "type": "buy",
-     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
     },
     {
      "name": "Google Play Movies",
      "type": "buy",
-     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+     "logo": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png"
     },
     {
      "name": "Fandango At Home",
      "type": "buy",
-     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+     "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-23T14:39:12.066Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -79084,15 +79089,15 @@
     {
      "name": "Netflix",
      "type": "flatrate",
-     "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+     "logo": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
     },
     {
      "name": "Netflix Standard with Ads",
      "type": "flatrate",
-     "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+     "logo": "/5LI5vushNklC7TYvvKit2uLZP38.png"
     }
    ],
-   "providersUpdated": "2026-12-23T14:39:12.066Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -79140,25 +79145,25 @@
     {
      "name": "Tubi TV",
      "type": "ads",
-     "logo": "/9dEuvA8wg5TSeFBZlPxSVxFdimJ.png"
+     "logo": "/ixAeKfzAiL6N0ksQ7SlDHNZ1OuT.png"
     },
     {
      "name": "Amazon Video",
      "type": "buy",
-     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
     },
     {
      "name": "Apple TV Store",
      "type": "buy",
-     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
     },
     {
      "name": "Google Play Movies",
      "type": "buy",
-     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+     "logo": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png"
     }
    ],
-   "providersUpdated": "2026-12-23T14:39:12.066Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -79270,15 +79275,15 @@
     {
      "name": "Netflix",
      "type": "flatrate",
-     "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+     "logo": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
     },
     {
      "name": "Netflix Standard with Ads",
      "type": "flatrate",
-     "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+     "logo": "/5LI5vushNklC7TYvvKit2uLZP38.png"
     }
    ],
-   "providersUpdated": "2026-12-23T14:39:12.066Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -79334,40 +79339,40 @@
     {
      "name": "Amazon Prime Video",
      "type": "flatrate",
-     "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+     "logo": "/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
     },
     {
      "name": "Amazon Prime Video with Ads",
      "type": "flatrate",
-     "logo": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
+     "logo": "/qJ89rOiDeDFVbEwjTZv1QlCh0Ov.png"
     },
     {
      "name": "Amazon Prime Video Free with Ads",
      "type": "ads",
-     "logo": "/fuVBtr57kxnYzOILZ38xqSmBeyR.png"
+     "logo": "/suzvUvpASlZRU5LChkfOFigyzDF.png"
     },
     {
      "name": "Amazon MX Player",
      "type": "ads",
-     "logo": "/46U3TOB3PhVDjA7qaFOuYSaGMiq.png"
+     "logo": "/uJkQsecNO1GuxGGpoDCX0TJNroq.png"
     },
     {
      "name": "Apple TV Store",
      "type": "buy",
-     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
     },
     {
      "name": "Google Play Movies",
      "type": "buy",
-     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+     "logo": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png"
     },
     {
      "name": "Fandango At Home",
      "type": "buy",
-     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+     "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-23T14:39:12.066Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -79423,35 +79428,35 @@
     {
      "name": "Peacock Premium",
      "type": "flatrate",
-     "logo": "/a1UIdq5BrkcAxnxcUhFsNbXnxeu.png"
+     "logo": "/2ugN55zrPQldjWB3nATmI0Gq0Gx.png"
     },
     {
      "name": "Peacock Premium Plus",
      "type": "flatrate",
-     "logo": "/yrEwyMzEKdqAoGhaWUARtIxByol.png"
+     "logo": "/6MvLdeqEyoOvqnkpiiaTWZ6isbJ.png"
     },
     {
      "name": "Amazon Video",
      "type": "buy",
-     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
     },
     {
      "name": "Apple TV Store",
      "type": "buy",
-     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
     },
     {
      "name": "Google Play Movies",
      "type": "buy",
-     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+     "logo": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png"
     },
     {
      "name": "Fandango At Home",
      "type": "buy",
-     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+     "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-23T14:39:12.066Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -79507,40 +79512,40 @@
     {
      "name": "Hulu",
      "type": "flatrate",
-     "logo": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
+     "logo": "/liS0wrb71JJQaA3aAx1CqdXl04v.png"
     },
     {
      "name": "HBO Max Amazon Channel",
      "type": "flatrate",
-     "logo": "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png"
+     "logo": "/m7cewZTFp8XPc8srBKeEwdnOQCv.png"
     },
     {
      "name": "HBO Max",
      "type": "flatrate",
-     "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
+     "logo": "/726xnvmkuvv7jkz1byAdffROEX4.png"
     },
     {
      "name": "Amazon Video",
      "type": "buy",
-     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
     },
     {
      "name": "Apple TV Store",
      "type": "buy",
-     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
     },
     {
      "name": "Google Play Movies",
      "type": "buy",
-     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+     "logo": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png"
     },
     {
      "name": "Fandango At Home",
      "type": "buy",
-     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+     "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-23T14:39:12.066Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -79744,35 +79749,35 @@
     {
      "name": "Netflix",
      "type": "flatrate",
-     "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+     "logo": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
     },
     {
      "name": "Netflix Standard with Ads",
      "type": "flatrate",
-     "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+     "logo": "/5LI5vushNklC7TYvvKit2uLZP38.png"
     },
     {
      "name": "Amazon Video",
      "type": "buy",
-     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
     },
     {
      "name": "Apple TV Store",
      "type": "buy",
-     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
     },
     {
      "name": "Google Play Movies",
      "type": "buy",
-     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+     "logo": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png"
     },
     {
      "name": "Fandango At Home",
      "type": "buy",
-     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+     "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-23T14:39:12.066Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -79868,45 +79873,45 @@
     {
      "name": "Amazon Prime Video",
      "type": "flatrate",
-     "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+     "logo": "/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
     },
     {
      "name": "Peacock Premium",
      "type": "flatrate",
-     "logo": "/a1UIdq5BrkcAxnxcUhFsNbXnxeu.png"
+     "logo": "/2ugN55zrPQldjWB3nATmI0Gq0Gx.png"
     },
     {
      "name": "Amazon Prime Video with Ads",
      "type": "flatrate",
-     "logo": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
+     "logo": "/qJ89rOiDeDFVbEwjTZv1QlCh0Ov.png"
     },
     {
      "name": "Peacock Premium Plus",
      "type": "flatrate",
-     "logo": "/yrEwyMzEKdqAoGhaWUARtIxByol.png"
+     "logo": "/6MvLdeqEyoOvqnkpiiaTWZ6isbJ.png"
     },
     {
      "name": "Amazon Video",
      "type": "buy",
-     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
     },
     {
      "name": "Apple TV Store",
      "type": "buy",
-     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
     },
     {
      "name": "Google Play Movies",
      "type": "buy",
-     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+     "logo": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png"
     },
     {
      "name": "Fandango At Home",
      "type": "buy",
-     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+     "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-23T14:39:12.066Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -79986,55 +79991,55 @@
     {
      "name": "HBO Max Amazon Channel",
      "type": "flatrate",
-     "logo": "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png"
+     "logo": "/m7cewZTFp8XPc8srBKeEwdnOQCv.png"
     },
     {
      "name": "Peacock Premium",
      "type": "flatrate",
-     "logo": "/a1UIdq5BrkcAxnxcUhFsNbXnxeu.png"
+     "logo": "/2ugN55zrPQldjWB3nATmI0Gq0Gx.png"
     },
     {
      "name": "AMC+ Amazon Channel",
      "type": "flatrate",
-     "logo": "/tg5ufQ1GkYDCMxSSxemfeKWcvRe.png"
+     "logo": "/eDAFdmOuhx8gjW6NUcmoZqDsv3H.png"
     },
     {
      "name": "HBO Max",
      "type": "flatrate",
-     "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
+     "logo": "/726xnvmkuvv7jkz1byAdffROEX4.png"
     },
     {
      "name": "Peacock Premium Plus",
      "type": "flatrate",
-     "logo": "/yrEwyMzEKdqAoGhaWUARtIxByol.png"
+     "logo": "/6MvLdeqEyoOvqnkpiiaTWZ6isbJ.png"
     },
     {
      "name": "Hoopla",
      "type": "free",
-     "logo": "/gtjNBzAoGgUtYzt0UKXmwG34WWL.png"
+     "logo": "/qlHxyyvtFt5M101P1ELnVUI6IGR.png"
     },
     {
      "name": "Amazon Video",
      "type": "buy",
-     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
     },
     {
      "name": "Apple TV Store",
      "type": "buy",
-     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
     },
     {
      "name": "Google Play Movies",
      "type": "buy",
-     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+     "logo": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png"
     },
     {
      "name": "Fandango At Home",
      "type": "buy",
-     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+     "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-23T14:39:12.066Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -80114,15 +80119,15 @@
     {
      "name": "Spectrum On Demand",
      "type": "flatrate",
-     "logo": "/6qPtM96UZkt3Bu4ZFPsDeHFWUZ2.png"
+     "logo": "/gpijFQEkC53P6LWgZNvSPi0jX2P.png"
     },
     {
      "name": "Hoopla",
      "type": "free",
-     "logo": "/gtjNBzAoGgUtYzt0UKXmwG34WWL.png"
+     "logo": "/qlHxyyvtFt5M101P1ELnVUI6IGR.png"
     }
    ],
-   "providersUpdated": "2026-12-23T14:39:12.066Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -80170,30 +80175,30 @@
     {
      "name": "Hulu",
      "type": "flatrate",
-     "logo": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
+     "logo": "/liS0wrb71JJQaA3aAx1CqdXl04v.png"
     },
     {
      "name": "Amazon Video",
      "type": "buy",
-     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
     },
     {
      "name": "Apple TV Store",
      "type": "buy",
-     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
     },
     {
      "name": "Google Play Movies",
      "type": "buy",
-     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+     "logo": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png"
     },
     {
      "name": "Fandango At Home",
      "type": "buy",
-     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+     "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-23T14:39:12.066Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -80257,15 +80262,15 @@
     {
      "name": "HBO Max Amazon Channel",
      "type": "flatrate",
-     "logo": "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png"
+     "logo": "/m7cewZTFp8XPc8srBKeEwdnOQCv.png"
     },
     {
      "name": "HBO Max",
      "type": "flatrate",
-     "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
+     "logo": "/726xnvmkuvv7jkz1byAdffROEX4.png"
     }
    ],
-   "providersUpdated": "2026-12-23T14:39:12.066Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -80329,15 +80334,15 @@
     {
      "name": "HBO Max Amazon Channel",
      "type": "flatrate",
-     "logo": "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png"
+     "logo": "/m7cewZTFp8XPc8srBKeEwdnOQCv.png"
     },
     {
      "name": "HBO Max",
      "type": "flatrate",
-     "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
+     "logo": "/726xnvmkuvv7jkz1byAdffROEX4.png"
     }
    ],
-   "providersUpdated": "2026-12-23T14:39:12.066Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -80385,15 +80390,15 @@
     {
      "name": "HBO Max Amazon Channel",
      "type": "flatrate",
-     "logo": "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png"
+     "logo": "/m7cewZTFp8XPc8srBKeEwdnOQCv.png"
     },
     {
      "name": "HBO Max",
      "type": "flatrate",
-     "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
+     "logo": "/726xnvmkuvv7jkz1byAdffROEX4.png"
     }
    ],
-   "providersUpdated": "2026-12-23T14:39:12.066Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -80449,15 +80454,15 @@
     {
      "name": "Netflix",
      "type": "flatrate",
-     "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+     "logo": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
     },
     {
      "name": "Netflix Standard with Ads",
      "type": "flatrate",
-     "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+     "logo": "/5LI5vushNklC7TYvvKit2uLZP38.png"
     }
    ],
-   "providersUpdated": "2026-12-23T14:39:12.066Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -80505,15 +80510,15 @@
     {
      "name": "Netflix",
      "type": "flatrate",
-     "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+     "logo": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
     },
     {
      "name": "Netflix Standard with Ads",
      "type": "flatrate",
-     "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+     "logo": "/5LI5vushNklC7TYvvKit2uLZP38.png"
     }
    ],
-   "providersUpdated": "2026-12-23T14:39:12.066Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -80569,10 +80574,10 @@
     {
      "name": "Rakuten Viki",
      "type": "flatrate",
-     "logo": "/AoNsevRecTdVv4xQEf1oLRGO2yh.png"
+     "logo": "/udsddXSp2oJG21S2aFu7yYdJDca.png"
     }
    ],
-   "providersUpdated": "2026-12-23T14:39:12.066Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -80620,15 +80625,15 @@
     {
      "name": "Netflix",
      "type": "flatrate",
-     "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+     "logo": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
     },
     {
      "name": "Netflix Standard with Ads",
      "type": "flatrate",
-     "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+     "logo": "/5LI5vushNklC7TYvvKit2uLZP38.png"
     }
    ],
-   "providersUpdated": "2026-12-23T14:39:12.066Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -80709,25 +80714,25 @@
     {
      "name": "Amazon Prime Video",
      "type": "flatrate",
-     "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+     "logo": "/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
     },
     {
      "name": "Amazon Prime Video with Ads",
      "type": "flatrate",
-     "logo": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
+     "logo": "/qJ89rOiDeDFVbEwjTZv1QlCh0Ov.png"
     },
     {
      "name": "Amazon Prime Video Free with Ads",
      "type": "ads",
-     "logo": "/fuVBtr57kxnYzOILZ38xqSmBeyR.png"
+     "logo": "/suzvUvpASlZRU5LChkfOFigyzDF.png"
     },
     {
      "name": "Amazon MX Player",
      "type": "ads",
-     "logo": "/46U3TOB3PhVDjA7qaFOuYSaGMiq.png"
+     "logo": "/uJkQsecNO1GuxGGpoDCX0TJNroq.png"
     }
    ],
-   "providersUpdated": "2026-12-23T14:39:12.066Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -80783,65 +80788,70 @@
     {
      "name": "Netflix",
      "type": "flatrate",
-     "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+     "logo": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
     },
     {
      "name": "Philo",
      "type": "flatrate",
-     "logo": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png"
+     "logo": "/ayl159JbbPi1VccsaNeLxkKTCgv.png"
     },
     {
      "name": "Starz Amazon Channel",
      "type": "flatrate",
-     "logo": "/adymMNlhhLlJl5xccRCrsh3OehD.png"
+     "logo": "/sEgjFBdkzVeOkt9rwwuHsloMwxq.png"
     },
     {
      "name": "Spectrum On Demand",
      "type": "flatrate",
-     "logo": "/6qPtM96UZkt3Bu4ZFPsDeHFWUZ2.png"
+     "logo": "/gpijFQEkC53P6LWgZNvSPi0jX2P.png"
     },
     {
      "name": "Netflix Standard with Ads",
      "type": "flatrate",
-     "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+     "logo": "/5LI5vushNklC7TYvvKit2uLZP38.png"
     },
     {
      "name": "Starz",
      "type": "flatrate",
-     "logo": "/h25xjouKmiSmFiiqw0aDXbxGZo7.png"
+     "logo": "/zkkd3PT46wNOzXRXm2ECvqrIFam.png"
     },
     {
      "name": "Starz Apple TV channel",
      "type": "flatrate",
-     "logo": "/lgxDo2a3iGr617vm1rf0k5Hc8jz.png"
+     "logo": "/zAjOzl4gvqUsOsA6CbhihLb3HwM.png"
     },
     {
      "name": "Starz Roku Premium Channel",
      "type": "flatrate",
-     "logo": "/tKembbxL7cYdDvFK70xBecbN0G8.png"
+     "logo": "/tGkT44AxZILDARd39HpHsj2kbDh.png"
     },
     {
      "name": "The Roku Channel",
      "type": "ads",
-     "logo": "/b7uhrYJtAe7b1ieJGg705vTbwrX.png"
+     "logo": "/iS5etKRskm6MU7gZ5T4MEiler0g.png"
+    },
+    {
+     "name": "Sling TV",
+     "type": "ads",
+     "logo": "/yGrf3oXSB05yERHyHj6dYiO9QBC.png"
     },
     {
      "name": "Amazon Video",
      "type": "buy",
-     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
     },
     {
      "name": "Apple TV Store",
      "type": "buy",
-     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
     },
     {
      "name": "Google Play Movies",
      "type": "buy",
-     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+     "logo": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png"
     }
    ],
-   "providersUpdated": "2026-12-23T14:39:12.066Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -80945,35 +80955,35 @@
     {
      "name": "HBO Max Amazon Channel",
      "type": "flatrate",
-     "logo": "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png"
+     "logo": "/m7cewZTFp8XPc8srBKeEwdnOQCv.png"
     },
     {
      "name": "HBO Max",
      "type": "flatrate",
-     "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
+     "logo": "/726xnvmkuvv7jkz1byAdffROEX4.png"
     },
     {
      "name": "Amazon Video",
      "type": "buy",
-     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
     },
     {
      "name": "Apple TV Store",
      "type": "buy",
-     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
     },
     {
      "name": "Google Play Movies",
      "type": "buy",
-     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+     "logo": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png"
     },
     {
      "name": "Fandango At Home",
      "type": "buy",
-     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+     "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-23T14:39:12.066Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -81022,20 +81032,20 @@
     {
      "name": "Amazon Video",
      "type": "buy",
-     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
     },
     {
      "name": "Google Play Movies",
      "type": "buy",
-     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+     "logo": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png"
     },
     {
      "name": "Fandango At Home",
      "type": "buy",
-     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+     "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-23T14:39:12.066Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -81242,35 +81252,35 @@
     {
      "name": "HBO Max Amazon Channel",
      "type": "flatrate",
-     "logo": "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png"
+     "logo": "/m7cewZTFp8XPc8srBKeEwdnOQCv.png"
     },
     {
      "name": "HBO Max",
      "type": "flatrate",
-     "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
+     "logo": "/726xnvmkuvv7jkz1byAdffROEX4.png"
     },
     {
      "name": "Amazon Video",
      "type": "rent",
-     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
     },
     {
      "name": "Apple TV Store",
      "type": "buy",
-     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
     },
     {
      "name": "Google Play Movies",
      "type": "buy",
-     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+     "logo": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png"
     },
     {
      "name": "Fandango At Home",
      "type": "buy",
-     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+     "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-23T14:39:12.066Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -81358,15 +81368,15 @@
     {
      "name": "Netflix",
      "type": "flatrate",
-     "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+     "logo": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
     },
     {
      "name": "Netflix Standard with Ads",
      "type": "flatrate",
-     "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+     "logo": "/5LI5vushNklC7TYvvKit2uLZP38.png"
     }
    ],
-   "providersUpdated": "2026-12-23T14:39:12.066Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -81438,15 +81448,15 @@
     {
      "name": "Apple TV",
      "type": "flatrate",
-     "logo": "/v9SnyvYt0U3KGgBH3Sbh3z4yODe.png"
+     "logo": "/aeDW7YrusPzEnc2KJIptzfdxR4F.png"
     },
     {
      "name": "Apple TV Amazon Channel",
      "type": "flatrate",
-     "logo": "/giKLP7saeUA0WykEPRyZUcOVv92.png"
+     "logo": "/mqeYCtvvZeaF97MIl1GAEpUZIv6.png"
     }
    ],
-   "providersUpdated": "2026-12-23T14:39:12.066Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -81502,35 +81512,35 @@
     {
      "name": "HBO Max Amazon Channel",
      "type": "flatrate",
-     "logo": "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png"
+     "logo": "/m7cewZTFp8XPc8srBKeEwdnOQCv.png"
     },
     {
      "name": "HBO Max",
      "type": "flatrate",
-     "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
+     "logo": "/726xnvmkuvv7jkz1byAdffROEX4.png"
     },
     {
      "name": "Amazon Video",
      "type": "buy",
-     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
     },
     {
      "name": "Apple TV Store",
      "type": "buy",
-     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
     },
     {
      "name": "Google Play Movies",
      "type": "buy",
-     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+     "logo": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png"
     },
     {
      "name": "Fandango At Home",
      "type": "buy",
-     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+     "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-23T14:39:12.066Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -81578,15 +81588,15 @@
     {
      "name": "Netflix",
      "type": "flatrate",
-     "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+     "logo": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
     },
     {
      "name": "Netflix Standard with Ads",
      "type": "flatrate",
-     "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+     "logo": "/5LI5vushNklC7TYvvKit2uLZP38.png"
     }
    ],
-   "providersUpdated": "2026-12-23T14:39:12.066Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -81634,15 +81644,15 @@
     {
      "name": "Apple TV",
      "type": "flatrate",
-     "logo": "/v9SnyvYt0U3KGgBH3Sbh3z4yODe.png"
+     "logo": "/aeDW7YrusPzEnc2KJIptzfdxR4F.png"
     },
     {
      "name": "Apple TV Amazon Channel",
      "type": "flatrate",
-     "logo": "/giKLP7saeUA0WykEPRyZUcOVv92.png"
+     "logo": "/mqeYCtvvZeaF97MIl1GAEpUZIv6.png"
     }
    ],
-   "providersUpdated": "2026-12-23T14:39:12.066Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -81695,7 +81705,7 @@
    "tmdbId": null,
    "poster": null,
    "providers": [],
-   "providersUpdated": "2026-12-30T14:52:52.559Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [],
    "votes": {
     "weekly": {
@@ -82021,55 +82031,55 @@
     {
      "name": "Paramount Plus Premium",
      "type": "flatrate",
-     "logo": "/4N4BMd0Mm0kHAmF7RZgL5lW3cwc.png"
+     "logo": "/g4Y6n2mUMQbkhEVvZwMKBLLRRTU.png"
     },
     {
      "name": "Paramount Plus Essential",
      "type": "flatrate",
-     "logo": "/uPWQPyF4nqwtfPNmGcFcenU57HG.png"
+     "logo": "/uNV1s3S8ygxzuj7H2VJas8ioeXV.png"
     },
     {
      "name": "Paramount Plus Apple TV channel",
      "type": "flatrate",
-     "logo": "/xu4LyKTwasTbta1Z0qWtZG48yZ3.png"
+     "logo": "/ds6NPHOgyb4YUg3CNxvjlVMlzhk.png"
     },
     {
      "name": "Paramount+ Amazon Channel",
      "type": "flatrate",
-     "logo": "/bxX0YVOCY7bI85BKRlJAAQ2EjUR.png"
+     "logo": "/lWi7AEUEPDkLKcUatGUPRGCZlv3.png"
     },
     {
      "name": "Paramount+ Roku Premium Channel",
      "type": "flatrate",
-     "logo": "/tnZCMxbcKdxuVmjxefyXCaip7q3.png"
+     "logo": "/bpsMryhgMJJ4OZuLoPc3jEKZvte.png"
     },
     {
      "name": "Wonder Project Amazon Channel",
      "type": "flatrate",
-     "logo": "/q44PU5iFUrxhOLKW19BrPuEN6Go.png"
+     "logo": "/meca2npffcVzWPiwbL2RZhnFUfN.png"
     },
     {
      "name": "Amazon Video",
      "type": "buy",
-     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
     },
     {
      "name": "Apple TV Store",
      "type": "buy",
-     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
     },
     {
      "name": "Google Play Movies",
      "type": "buy",
-     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+     "logo": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png"
     },
     {
      "name": "Fandango At Home",
      "type": "buy",
-     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+     "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-23T14:39:12.066Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -82157,35 +82167,35 @@
     {
      "name": "Peacock Premium",
      "type": "flatrate",
-     "logo": "/a1UIdq5BrkcAxnxcUhFsNbXnxeu.png"
+     "logo": "/2ugN55zrPQldjWB3nATmI0Gq0Gx.png"
     },
     {
      "name": "Peacock Premium Plus",
      "type": "flatrate",
-     "logo": "/yrEwyMzEKdqAoGhaWUARtIxByol.png"
+     "logo": "/6MvLdeqEyoOvqnkpiiaTWZ6isbJ.png"
     },
     {
      "name": "Amazon Video",
      "type": "buy",
-     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
     },
     {
      "name": "Apple TV Store",
      "type": "buy",
-     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
     },
     {
      "name": "Google Play Movies",
      "type": "buy",
-     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+     "logo": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png"
     },
     {
      "name": "Fandango At Home",
      "type": "buy",
-     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+     "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-23T14:39:12.066Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -82282,110 +82292,110 @@
     {
      "name": "Netflix",
      "type": "flatrate",
-     "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+     "logo": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
     },
     {
      "name": "Amazon Prime Video",
      "type": "flatrate",
-     "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+     "logo": "/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
     },
     {
      "name": "Philo",
      "type": "flatrate",
-     "logo": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png"
+     "logo": "/ayl159JbbPi1VccsaNeLxkKTCgv.png"
     },
     {
      "name": "Starz Amazon Channel",
      "type": "flatrate",
-     "logo": "/adymMNlhhLlJl5xccRCrsh3OehD.png"
+     "logo": "/sEgjFBdkzVeOkt9rwwuHsloMwxq.png"
     },
     {
      "name": "Spectrum On Demand",
      "type": "flatrate",
-     "logo": "/6qPtM96UZkt3Bu4ZFPsDeHFWUZ2.png"
+     "logo": "/gpijFQEkC53P6LWgZNvSPi0jX2P.png"
     },
     {
      "name": "Netflix Standard with Ads",
      "type": "flatrate",
-     "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+     "logo": "/5LI5vushNklC7TYvvKit2uLZP38.png"
     },
     {
      "name": "Lionsgate+ Amazon Channel",
      "type": "flatrate",
-     "logo": "/1356slxu4QrHOMrEVDKHJXRo5sW.png"
+     "logo": "/hSrJzi0npZvTlE1u4b9Xg0tYoV.png"
     },
     {
      "name": "Starz",
      "type": "flatrate",
-     "logo": "/h25xjouKmiSmFiiqw0aDXbxGZo7.png"
+     "logo": "/zkkd3PT46wNOzXRXm2ECvqrIFam.png"
     },
     {
      "name": "Amazon Prime Video with Ads",
      "type": "flatrate",
-     "logo": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
+     "logo": "/qJ89rOiDeDFVbEwjTZv1QlCh0Ov.png"
     },
     {
      "name": "Starz Apple TV channel",
      "type": "flatrate",
-     "logo": "/lgxDo2a3iGr617vm1rf0k5Hc8jz.png"
+     "logo": "/zAjOzl4gvqUsOsA6CbhihLb3HwM.png"
     },
     {
      "name": "MovieSphere+ Amazon Channel",
      "type": "flatrate",
-     "logo": "/9GQLqBo5obK0r3nhZl24BadRKPq.png"
+     "logo": "/w7cYL8FeVkk9kCXxTw3A3lsUwbS.png"
     },
     {
      "name": "Starz Roku Premium Channel",
      "type": "flatrate",
-     "logo": "/tKembbxL7cYdDvFK70xBecbN0G8.png"
+     "logo": "/tGkT44AxZILDARd39HpHsj2kbDh.png"
     },
     {
      "name": "Howdy Amazon Channel",
      "type": "flatrate",
-     "logo": "/dI7GHS1st3jWH8eW21x5YnJdUFN.png"
+     "logo": "/9O6CD5RT5SgPVmJorTBcPpvbAUf.png"
     },
     {
      "name": "The Roku Channel",
      "type": "ads",
-     "logo": "/b7uhrYJtAe7b1ieJGg705vTbwrX.png"
+     "logo": "/iS5etKRskm6MU7gZ5T4MEiler0g.png"
     },
     {
      "name": "Plex",
      "type": "ads",
-     "logo": "/blAEhvx3XX8sV0fFVFk88FFjubs.png"
+     "logo": "/c9uUCqNjgwqgv9K6NlwDpmDQSjg.png"
     },
     {
      "name": "Amazon Prime Video Free with Ads",
      "type": "ads",
-     "logo": "/fuVBtr57kxnYzOILZ38xqSmBeyR.png"
+     "logo": "/suzvUvpASlZRU5LChkfOFigyzDF.png"
     },
     {
      "name": "Amazon MX Player",
      "type": "ads",
-     "logo": "/46U3TOB3PhVDjA7qaFOuYSaGMiq.png"
+     "logo": "/uJkQsecNO1GuxGGpoDCX0TJNroq.png"
     },
     {
      "name": "Amazon Video",
      "type": "buy",
-     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
     },
     {
      "name": "Apple TV Store",
      "type": "buy",
-     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
     },
     {
      "name": "Google Play Movies",
      "type": "buy",
-     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+     "logo": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png"
     },
     {
      "name": "Fandango At Home",
      "type": "buy",
-     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+     "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-23T14:39:12.066Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -82521,25 +82531,25 @@
     {
      "name": "Amazon Prime Video",
      "type": "flatrate",
-     "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+     "logo": "/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
     },
     {
      "name": "Amazon Prime Video with Ads",
      "type": "flatrate",
-     "logo": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
+     "logo": "/qJ89rOiDeDFVbEwjTZv1QlCh0Ov.png"
     },
     {
      "name": "Amazon Prime Video Free with Ads",
      "type": "ads",
-     "logo": "/fuVBtr57kxnYzOILZ38xqSmBeyR.png"
+     "logo": "/suzvUvpASlZRU5LChkfOFigyzDF.png"
     },
     {
      "name": "Amazon MX Player",
      "type": "ads",
-     "logo": "/46U3TOB3PhVDjA7qaFOuYSaGMiq.png"
+     "logo": "/uJkQsecNO1GuxGGpoDCX0TJNroq.png"
     }
    ],
-   "providersUpdated": "2026-12-23T14:39:12.066Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -82595,15 +82605,15 @@
     {
      "name": "Netflix",
      "type": "flatrate",
-     "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+     "logo": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
     },
     {
      "name": "Netflix Standard with Ads",
      "type": "flatrate",
-     "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+     "logo": "/5LI5vushNklC7TYvvKit2uLZP38.png"
     }
    ],
-   "providersUpdated": "2026-12-23T14:39:12.066Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -82689,37 +82699,47 @@
    "poster": "/eYzbGcYnOUlvj2fa76pTgIXogd7.jpg",
    "providers": [
     {
+     "name": "Amazon Prime Video",
+     "type": "flatrate",
+     "logo": "/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
+    },
+    {
      "name": "HBO Max Amazon Channel",
      "type": "flatrate",
-     "logo": "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png"
+     "logo": "/m7cewZTFp8XPc8srBKeEwdnOQCv.png"
     },
     {
      "name": "HBO Max",
      "type": "flatrate",
-     "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
+     "logo": "/726xnvmkuvv7jkz1byAdffROEX4.png"
+    },
+    {
+     "name": "Amazon Prime Video with Ads",
+     "type": "flatrate",
+     "logo": "/qJ89rOiDeDFVbEwjTZv1QlCh0Ov.png"
     },
     {
      "name": "Amazon Video",
      "type": "buy",
-     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
     },
     {
      "name": "Apple TV Store",
      "type": "buy",
-     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
     },
     {
      "name": "Google Play Movies",
      "type": "buy",
-     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+     "logo": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png"
     },
     {
      "name": "Fandango At Home",
      "type": "buy",
-     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+     "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-24T14:38:26.106Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -82775,20 +82795,20 @@
     {
      "name": "Netflix",
      "type": "flatrate",
-     "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+     "logo": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
     },
     {
      "name": "Amazon Video",
      "type": "buy",
-     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
     },
     {
      "name": "Apple TV Store",
      "type": "buy",
-     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
     }
    ],
-   "providersUpdated": "2026-12-24T14:38:26.106Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -82877,80 +82897,80 @@
     {
      "name": "Amazon Prime Video",
      "type": "flatrate",
-     "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+     "logo": "/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
     },
     {
      "name": "Hulu",
      "type": "flatrate",
-     "logo": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
+     "logo": "/liS0wrb71JJQaA3aAx1CqdXl04v.png"
     },
     {
      "name": "Britbox Apple TV channel",
      "type": "flatrate",
-     "logo": "/r5LXOt96llVEmgwAQeheJuxUaMR.png"
+     "logo": "/5BAKAIBQc3vcQ1Omz0W8PAoEEIS.png"
     },
     {
      "name": "BritBox",
      "type": "flatrate",
-     "logo": "/eZeWGG6DDIi4Kmu1z9RfTeZtqZX.png"
+     "logo": "/nOQY4OdpY4S19XqX3z4jm3FrjM7.png"
     },
     {
      "name": "BritBox Amazon Channel",
      "type": "flatrate",
-     "logo": "/dneArfNvYnCY0LQwDs6n0wVLpPh.png"
+     "logo": "/m6yqD0bxwIkxiJhJSS9jOb1p0dY.png"
     },
     {
      "name": "Amazon Prime Video with Ads",
      "type": "flatrate",
-     "logo": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
-    },
-    {
-     "name": "Fawesome",
-     "type": "free",
-     "logo": "/dNF4vWhF3TduWvOyfVxEyTqSNRl.png"
+     "logo": "/qJ89rOiDeDFVbEwjTZv1QlCh0Ov.png"
     },
     {
      "name": "The Roku Channel",
      "type": "ads",
-     "logo": "/b7uhrYJtAe7b1ieJGg705vTbwrX.png"
+     "logo": "/iS5etKRskm6MU7gZ5T4MEiler0g.png"
     },
     {
      "name": "Pluto TV",
      "type": "ads",
-     "logo": "/fN4czqaMQNLeF6sSSIjGbAWzvwK.png"
+     "logo": "/7tzScXyBQRd9wasxm7Qk3MRDZ6J.png"
     },
     {
      "name": "Plex",
      "type": "ads",
-     "logo": "/blAEhvx3XX8sV0fFVFk88FFjubs.png"
+     "logo": "/c9uUCqNjgwqgv9K6NlwDpmDQSjg.png"
     },
     {
      "name": "Amazon Prime Video Free with Ads",
      "type": "ads",
-     "logo": "/fuVBtr57kxnYzOILZ38xqSmBeyR.png"
+     "logo": "/suzvUvpASlZRU5LChkfOFigyzDF.png"
+    },
+    {
+     "name": "Fawesome",
+     "type": "ads",
+     "logo": "/j2eZiMDNQ6SDNZOu9LJ3wpN5tMx.png"
     },
     {
      "name": "Cineverse",
      "type": "ads",
-     "logo": "/rqCIpmrCBpnL6oliak6E1mrq5DD.png"
+     "logo": "/1A3euQoORew1edi5NQINpt5OQR9.png"
     },
     {
      "name": "Tubi TV",
      "type": "ads",
-     "logo": "/9dEuvA8wg5TSeFBZlPxSVxFdimJ.png"
+     "logo": "/ixAeKfzAiL6N0ksQ7SlDHNZ1OuT.png"
     },
     {
      "name": "Amazon MX Player",
      "type": "ads",
-     "logo": "/46U3TOB3PhVDjA7qaFOuYSaGMiq.png"
+     "logo": "/uJkQsecNO1GuxGGpoDCX0TJNroq.png"
     },
     {
      "name": "Amazon Video",
      "type": "buy",
-     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
     }
    ],
-   "providersUpdated": "2026-12-23T14:39:12.066Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -83062,35 +83082,35 @@
     {
      "name": "HBO Max Amazon Channel",
      "type": "flatrate",
-     "logo": "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png"
+     "logo": "/m7cewZTFp8XPc8srBKeEwdnOQCv.png"
     },
     {
      "name": "HBO Max",
      "type": "flatrate",
-     "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
+     "logo": "/726xnvmkuvv7jkz1byAdffROEX4.png"
     },
     {
      "name": "Amazon Video",
      "type": "buy",
-     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
     },
     {
      "name": "Apple TV Store",
      "type": "buy",
-     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
     },
     {
      "name": "Google Play Movies",
      "type": "buy",
-     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+     "logo": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png"
     },
     {
      "name": "Fandango At Home",
      "type": "buy",
-     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+     "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-24T14:38:26.106Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -83137,30 +83157,30 @@
     {
      "name": "Hulu",
      "type": "flatrate",
-     "logo": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
+     "logo": "/liS0wrb71JJQaA3aAx1CqdXl04v.png"
     },
     {
      "name": "Amazon Video",
      "type": "buy",
-     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
     },
     {
      "name": "Apple TV Store",
      "type": "buy",
-     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
     },
     {
      "name": "Google Play Movies",
      "type": "buy",
-     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+     "logo": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png"
     },
     {
      "name": "Fandango At Home",
      "type": "buy",
-     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+     "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-24T14:38:26.106Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -83298,50 +83318,50 @@
     {
      "name": "fuboTV",
      "type": "flatrate",
-     "logo": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
+     "logo": "/7jEI6TaNr6V9jZrd19NFnxQAGUt.png"
     },
     {
      "name": "Paramount Plus Premium",
      "type": "flatrate",
-     "logo": "/4N4BMd0Mm0kHAmF7RZgL5lW3cwc.png"
+     "logo": "/g4Y6n2mUMQbkhEVvZwMKBLLRRTU.png"
     },
     {
      "name": "Paramount Plus Apple TV channel",
      "type": "flatrate",
-     "logo": "/xu4LyKTwasTbta1Z0qWtZG48yZ3.png"
+     "logo": "/ds6NPHOgyb4YUg3CNxvjlVMlzhk.png"
     },
     {
      "name": "Paramount+ Amazon Channel",
      "type": "flatrate",
-     "logo": "/bxX0YVOCY7bI85BKRlJAAQ2EjUR.png"
+     "logo": "/lWi7AEUEPDkLKcUatGUPRGCZlv3.png"
     },
     {
      "name": "Paramount+ Roku Premium Channel",
      "type": "flatrate",
-     "logo": "/tnZCMxbcKdxuVmjxefyXCaip7q3.png"
+     "logo": "/bpsMryhgMJJ4OZuLoPc3jEKZvte.png"
     },
     {
      "name": "Amazon Video",
      "type": "buy",
-     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
     },
     {
      "name": "Apple TV Store",
      "type": "buy",
-     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
     },
     {
      "name": "Google Play Movies",
      "type": "buy",
-     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+     "logo": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png"
     },
     {
      "name": "Fandango At Home",
      "type": "buy",
-     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+     "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-24T14:38:26.106Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -83497,15 +83517,15 @@
     {
      "name": "Netflix",
      "type": "flatrate",
-     "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+     "logo": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
     },
     {
      "name": "Netflix Standard with Ads",
      "type": "flatrate",
-     "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+     "logo": "/5LI5vushNklC7TYvvKit2uLZP38.png"
     }
    ],
-   "providersUpdated": "2026-12-24T14:38:26.106Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -83672,40 +83692,40 @@
     {
      "name": "Amazon Prime Video",
      "type": "flatrate",
-     "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+     "logo": "/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
     },
     {
      "name": "Amazon Prime Video with Ads",
      "type": "flatrate",
-     "logo": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
+     "logo": "/qJ89rOiDeDFVbEwjTZv1QlCh0Ov.png"
     },
     {
      "name": "Amazon Prime Video Free with Ads",
      "type": "ads",
-     "logo": "/fuVBtr57kxnYzOILZ38xqSmBeyR.png"
+     "logo": "/suzvUvpASlZRU5LChkfOFigyzDF.png"
     },
     {
      "name": "Amazon MX Player",
      "type": "ads",
-     "logo": "/46U3TOB3PhVDjA7qaFOuYSaGMiq.png"
+     "logo": "/uJkQsecNO1GuxGGpoDCX0TJNroq.png"
     },
     {
      "name": "Amazon Video",
      "type": "buy",
-     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
     },
     {
      "name": "Apple TV Store",
      "type": "buy",
-     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
     },
     {
      "name": "Fandango At Home",
      "type": "buy",
-     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+     "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-24T14:38:26.106Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -83758,7 +83778,7 @@
    "tmdbId": null,
    "poster": null,
    "providers": [],
-   "providersUpdated": "2026-12-30T14:52:52.559Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [],
    "votes": {
     "weekly": {
@@ -83793,15 +83813,15 @@
     {
      "name": "Netflix",
      "type": "flatrate",
-     "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+     "logo": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
     },
     {
      "name": "Netflix Standard with Ads",
      "type": "flatrate",
-     "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+     "logo": "/5LI5vushNklC7TYvvKit2uLZP38.png"
     }
    ],
-   "providersUpdated": "2026-12-24T14:38:26.106Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -83849,45 +83869,45 @@
     {
      "name": "Amazon Prime Video",
      "type": "flatrate",
-     "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+     "logo": "/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
     },
     {
      "name": "Amazon Prime Video with Ads",
      "type": "flatrate",
-     "logo": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
+     "logo": "/qJ89rOiDeDFVbEwjTZv1QlCh0Ov.png"
     },
     {
      "name": "Amazon Prime Video Free with Ads",
      "type": "ads",
-     "logo": "/fuVBtr57kxnYzOILZ38xqSmBeyR.png"
+     "logo": "/suzvUvpASlZRU5LChkfOFigyzDF.png"
     },
     {
      "name": "Amazon MX Player",
      "type": "ads",
-     "logo": "/46U3TOB3PhVDjA7qaFOuYSaGMiq.png"
+     "logo": "/uJkQsecNO1GuxGGpoDCX0TJNroq.png"
     },
     {
      "name": "Amazon Video",
      "type": "buy",
-     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
     },
     {
      "name": "Apple TV Store",
      "type": "buy",
-     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
     },
     {
      "name": "Google Play Movies",
      "type": "buy",
-     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+     "logo": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png"
     },
     {
      "name": "Fandango At Home",
      "type": "buy",
-     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+     "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-24T14:38:26.106Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -83935,35 +83955,35 @@
     {
      "name": "Amazon Prime Video",
      "type": "flatrate",
-     "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+     "logo": "/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
     },
     {
      "name": "Philo",
      "type": "flatrate",
-     "logo": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png"
+     "logo": "/ayl159JbbPi1VccsaNeLxkKTCgv.png"
     },
     {
      "name": "Paramount+ Amazon Channel",
      "type": "flatrate",
-     "logo": "/bxX0YVOCY7bI85BKRlJAAQ2EjUR.png"
+     "logo": "/lWi7AEUEPDkLKcUatGUPRGCZlv3.png"
     },
     {
      "name": "YouTube TV",
      "type": "flatrate",
-     "logo": "/48bVXEIyCLSL9pZUQ7gB9ToyWto.png"
+     "logo": "/8IZzPSbNeBX72X5Jb3iRUVbSnK7.png"
     },
     {
      "name": "Paramount+ Roku Premium Channel",
      "type": "flatrate",
-     "logo": "/tnZCMxbcKdxuVmjxefyXCaip7q3.png"
+     "logo": "/bpsMryhgMJJ4OZuLoPc3jEKZvte.png"
     },
     {
      "name": "Amazon Prime Video with Ads",
      "type": "flatrate",
-     "logo": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
+     "logo": "/qJ89rOiDeDFVbEwjTZv1QlCh0Ov.png"
     }
    ],
-   "providersUpdated": "2026-12-24T14:38:26.106Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -84160,45 +84180,45 @@
     {
      "name": "Amazon Prime Video",
      "type": "flatrate",
-     "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+     "logo": "/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
     },
     {
      "name": "Peacock Premium",
      "type": "flatrate",
-     "logo": "/a1UIdq5BrkcAxnxcUhFsNbXnxeu.png"
+     "logo": "/2ugN55zrPQldjWB3nATmI0Gq0Gx.png"
     },
     {
      "name": "Amazon Prime Video with Ads",
      "type": "flatrate",
-     "logo": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
+     "logo": "/qJ89rOiDeDFVbEwjTZv1QlCh0Ov.png"
     },
     {
      "name": "Peacock Premium Plus",
      "type": "flatrate",
-     "logo": "/yrEwyMzEKdqAoGhaWUARtIxByol.png"
+     "logo": "/6MvLdeqEyoOvqnkpiiaTWZ6isbJ.png"
     },
     {
      "name": "Amazon Video",
      "type": "buy",
-     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
     },
     {
      "name": "Apple TV Store",
      "type": "buy",
-     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
     },
     {
      "name": "Google Play Movies",
      "type": "buy",
-     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+     "logo": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png"
     },
     {
      "name": "Fandango At Home",
      "type": "buy",
-     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+     "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-24T14:38:26.106Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -84279,15 +84299,15 @@
     {
      "name": "Netflix",
      "type": "flatrate",
-     "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+     "logo": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
     },
     {
      "name": "Netflix Standard with Ads",
      "type": "flatrate",
-     "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+     "logo": "/5LI5vushNklC7TYvvKit2uLZP38.png"
     }
    ],
-   "providersUpdated": "2026-12-24T14:38:26.106Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -84387,15 +84407,15 @@
     {
      "name": "Apple TV",
      "type": "flatrate",
-     "logo": "/v9SnyvYt0U3KGgBH3Sbh3z4yODe.png"
+     "logo": "/aeDW7YrusPzEnc2KJIptzfdxR4F.png"
     },
     {
      "name": "Apple TV Amazon Channel",
      "type": "flatrate",
-     "logo": "/giKLP7saeUA0WykEPRyZUcOVv92.png"
+     "logo": "/mqeYCtvvZeaF97MIl1GAEpUZIv6.png"
     }
    ],
-   "providersUpdated": "2026-12-24T14:38:26.106Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -84459,15 +84479,15 @@
     {
      "name": "Netflix",
      "type": "flatrate",
-     "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+     "logo": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
     },
     {
      "name": "Netflix Standard with Ads",
      "type": "flatrate",
-     "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+     "logo": "/5LI5vushNklC7TYvvKit2uLZP38.png"
     }
    ],
-   "providersUpdated": "2026-12-24T14:38:26.106Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -84515,50 +84535,50 @@
     {
      "name": "Howdy Amazon Channel",
      "type": "flatrate",
-     "logo": "/dI7GHS1st3jWH8eW21x5YnJdUFN.png"
+     "logo": "/9O6CD5RT5SgPVmJorTBcPpvbAUf.png"
     },
     {
      "name": "Kanopy",
      "type": "free",
-     "logo": "/cltb8XKan9ierp23ItPmCOcVLRa.png"
+     "logo": "/tz5X8LglTKvLbpnCYU15b3IybRY.png"
     },
     {
      "name": "The Roku Channel",
      "type": "ads",
-     "logo": "/b7uhrYJtAe7b1ieJGg705vTbwrX.png"
+     "logo": "/iS5etKRskm6MU7gZ5T4MEiler0g.png"
     },
     {
      "name": "Fawesome",
      "type": "ads",
-     "logo": "/dNF4vWhF3TduWvOyfVxEyTqSNRl.png"
+     "logo": "/j2eZiMDNQ6SDNZOu9LJ3wpN5tMx.png"
     },
     {
      "name": "Tubi TV",
      "type": "ads",
-     "logo": "/9dEuvA8wg5TSeFBZlPxSVxFdimJ.png"
+     "logo": "/ixAeKfzAiL6N0ksQ7SlDHNZ1OuT.png"
     },
     {
      "name": "Amazon Video",
      "type": "buy",
-     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
     },
     {
      "name": "Apple TV Store",
      "type": "buy",
-     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
     },
     {
      "name": "Google Play Movies",
      "type": "buy",
-     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+     "logo": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png"
     },
     {
      "name": "Fandango At Home",
      "type": "buy",
-     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+     "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-24T14:38:26.106Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -84679,70 +84699,70 @@
     {
      "name": "HBO Max Amazon Channel",
      "type": "flatrate",
-     "logo": "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png"
+     "logo": "/m7cewZTFp8XPc8srBKeEwdnOQCv.png"
     },
     {
      "name": "Philo",
      "type": "flatrate",
-     "logo": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png"
+     "logo": "/ayl159JbbPi1VccsaNeLxkKTCgv.png"
     },
     {
      "name": "Discovery+ Amazon Channel",
      "type": "flatrate",
-     "logo": "/52htht83nlt2aAobIug88TeiWvO.png"
+     "logo": "/7kVnKOe6z99ih5QLCG5JZ5rXdd8.png"
     },
     {
      "name": "YouTube TV",
      "type": "flatrate",
-     "logo": "/48bVXEIyCLSL9pZUQ7gB9ToyWto.png"
+     "logo": "/8IZzPSbNeBX72X5Jb3iRUVbSnK7.png"
     },
     {
      "name": "HBO Max",
      "type": "flatrate",
-     "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
+     "logo": "/726xnvmkuvv7jkz1byAdffROEX4.png"
     },
     {
      "name": "Discovery +",
      "type": "flatrate",
-     "logo": "/tHseJEgZaUdVlLtBpOGmKPfzbQ8.png"
+     "logo": "/1GwZ1TnlLgTEuCeI41l0ZUUfPRW.png"
     },
     {
      "name": "Planet Earth Amazon Channel",
      "type": "flatrate",
-     "logo": "/8IqJpnC729OSsHaspCnj8CwRZF0.png"
+     "logo": "/xAn8JbUAsXuosU41QUz3sYb9pjs.png"
     },
     {
      "name": "Tencent Video",
      "type": "flatrate",
-     "logo": "/oxcvMEkpFb1x4I2xQuRH1yxuJoA.png"
+     "logo": "/2mEyExltLxPUs9FxwriTBvX0GsN.png"
     },
     {
      "name": "Tubi TV",
      "type": "ads",
-     "logo": "/9dEuvA8wg5TSeFBZlPxSVxFdimJ.png"
+     "logo": "/ixAeKfzAiL6N0ksQ7SlDHNZ1OuT.png"
     },
     {
      "name": "Amazon Video",
      "type": "buy",
-     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
     },
     {
      "name": "Apple TV Store",
      "type": "buy",
-     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
     },
     {
      "name": "Google Play Movies",
      "type": "buy",
-     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+     "logo": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png"
     },
     {
      "name": "Fandango At Home",
      "type": "buy",
-     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+     "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-24T14:38:26.106Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -84790,55 +84810,55 @@
     {
      "name": "HBO Max Amazon Channel",
      "type": "flatrate",
-     "logo": "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png"
+     "logo": "/m7cewZTFp8XPc8srBKeEwdnOQCv.png"
     },
     {
      "name": "Philo",
      "type": "flatrate",
-     "logo": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png"
+     "logo": "/ayl159JbbPi1VccsaNeLxkKTCgv.png"
     },
     {
      "name": "Discovery+ Amazon Channel",
      "type": "flatrate",
-     "logo": "/52htht83nlt2aAobIug88TeiWvO.png"
+     "logo": "/7kVnKOe6z99ih5QLCG5JZ5rXdd8.png"
     },
     {
      "name": "YouTube TV",
      "type": "flatrate",
-     "logo": "/48bVXEIyCLSL9pZUQ7gB9ToyWto.png"
+     "logo": "/8IZzPSbNeBX72X5Jb3iRUVbSnK7.png"
     },
     {
      "name": "HBO Max",
      "type": "flatrate",
-     "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
+     "logo": "/726xnvmkuvv7jkz1byAdffROEX4.png"
     },
     {
      "name": "Discovery +",
      "type": "flatrate",
-     "logo": "/tHseJEgZaUdVlLtBpOGmKPfzbQ8.png"
+     "logo": "/1GwZ1TnlLgTEuCeI41l0ZUUfPRW.png"
     },
     {
      "name": "Planet Earth Amazon Channel",
      "type": "flatrate",
-     "logo": "/8IqJpnC729OSsHaspCnj8CwRZF0.png"
+     "logo": "/xAn8JbUAsXuosU41QUz3sYb9pjs.png"
     },
     {
      "name": "Amazon Video",
      "type": "buy",
-     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
     },
     {
      "name": "Google Play Movies",
      "type": "buy",
-     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+     "logo": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png"
     },
     {
      "name": "Fandango At Home",
      "type": "buy",
-     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+     "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-24T14:38:26.106Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -85155,35 +85175,35 @@
     {
      "name": "HBO Max Amazon Channel",
      "type": "flatrate",
-     "logo": "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png"
+     "logo": "/m7cewZTFp8XPc8srBKeEwdnOQCv.png"
     },
     {
      "name": "HBO Max",
      "type": "flatrate",
-     "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
+     "logo": "/726xnvmkuvv7jkz1byAdffROEX4.png"
     },
     {
      "name": "Amazon Video",
      "type": "buy",
-     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
     },
     {
      "name": "Apple TV Store",
      "type": "buy",
-     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
     },
     {
      "name": "Google Play Movies",
      "type": "buy",
-     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+     "logo": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png"
     },
     {
      "name": "Fandango At Home",
      "type": "buy",
-     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+     "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-24T14:38:26.106Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -85288,35 +85308,35 @@
     {
      "name": "Peacock Premium",
      "type": "flatrate",
-     "logo": "/a1UIdq5BrkcAxnxcUhFsNbXnxeu.png"
+     "logo": "/2ugN55zrPQldjWB3nATmI0Gq0Gx.png"
     },
     {
      "name": "Peacock Premium Plus",
      "type": "flatrate",
-     "logo": "/yrEwyMzEKdqAoGhaWUARtIxByol.png"
+     "logo": "/6MvLdeqEyoOvqnkpiiaTWZ6isbJ.png"
     },
     {
      "name": "Amazon Video",
      "type": "buy",
-     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
     },
     {
      "name": "Apple TV Store",
      "type": "buy",
-     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
     },
     {
      "name": "Google Play Movies",
      "type": "buy",
-     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+     "logo": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png"
     },
     {
      "name": "Fandango At Home",
      "type": "buy",
-     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+     "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-24T14:38:26.106Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -85372,15 +85392,15 @@
     {
      "name": "Netflix",
      "type": "flatrate",
-     "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+     "logo": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
     },
     {
      "name": "Netflix Standard with Ads",
      "type": "flatrate",
-     "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+     "logo": "/5LI5vushNklC7TYvvKit2uLZP38.png"
     }
    ],
-   "providersUpdated": "2026-12-24T14:38:26.106Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -85428,35 +85448,35 @@
     {
      "name": "Netflix",
      "type": "flatrate",
-     "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+     "logo": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
     },
     {
      "name": "Netflix Standard with Ads",
      "type": "flatrate",
-     "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+     "logo": "/5LI5vushNklC7TYvvKit2uLZP38.png"
     },
     {
      "name": "Amazon Video",
      "type": "buy",
-     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
     },
     {
      "name": "Apple TV Store",
      "type": "buy",
-     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
     },
     {
      "name": "Google Play Movies",
      "type": "buy",
-     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+     "logo": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png"
     },
     {
      "name": "Fandango At Home",
      "type": "buy",
-     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+     "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-24T14:38:26.106Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -85512,35 +85532,35 @@
     {
      "name": "Peacock Premium",
      "type": "flatrate",
-     "logo": "/a1UIdq5BrkcAxnxcUhFsNbXnxeu.png"
+     "logo": "/2ugN55zrPQldjWB3nATmI0Gq0Gx.png"
     },
     {
      "name": "Peacock Premium Plus",
      "type": "flatrate",
-     "logo": "/yrEwyMzEKdqAoGhaWUARtIxByol.png"
+     "logo": "/6MvLdeqEyoOvqnkpiiaTWZ6isbJ.png"
     },
     {
      "name": "Amazon Video",
      "type": "buy",
-     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
     },
     {
      "name": "Apple TV Store",
      "type": "buy",
-     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
     },
     {
      "name": "Google Play Movies",
      "type": "buy",
-     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+     "logo": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png"
     },
     {
      "name": "Fandango At Home",
      "type": "buy",
-     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+     "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-24T14:38:26.106Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -85588,75 +85608,75 @@
     {
      "name": "Netflix",
      "type": "flatrate",
-     "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+     "logo": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
     },
     {
      "name": "Philo",
      "type": "flatrate",
-     "logo": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png"
+     "logo": "/ayl159JbbPi1VccsaNeLxkKTCgv.png"
     },
     {
      "name": "Starz Amazon Channel",
      "type": "flatrate",
-     "logo": "/adymMNlhhLlJl5xccRCrsh3OehD.png"
+     "logo": "/sEgjFBdkzVeOkt9rwwuHsloMwxq.png"
     },
     {
      "name": "Spectrum On Demand",
      "type": "flatrate",
-     "logo": "/6qPtM96UZkt3Bu4ZFPsDeHFWUZ2.png"
+     "logo": "/gpijFQEkC53P6LWgZNvSPi0jX2P.png"
     },
     {
      "name": "Netflix Standard with Ads",
      "type": "flatrate",
-     "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+     "logo": "/5LI5vushNklC7TYvvKit2uLZP38.png"
     },
     {
      "name": "Starz",
      "type": "flatrate",
-     "logo": "/h25xjouKmiSmFiiqw0aDXbxGZo7.png"
+     "logo": "/zkkd3PT46wNOzXRXm2ECvqrIFam.png"
     },
     {
      "name": "Starz Apple TV channel",
      "type": "flatrate",
-     "logo": "/lgxDo2a3iGr617vm1rf0k5Hc8jz.png"
+     "logo": "/zAjOzl4gvqUsOsA6CbhihLb3HwM.png"
     },
     {
      "name": "Starz Roku Premium Channel",
      "type": "flatrate",
-     "logo": "/tKembbxL7cYdDvFK70xBecbN0G8.png"
+     "logo": "/tGkT44AxZILDARd39HpHsj2kbDh.png"
     },
     {
      "name": "Amazon Prime Video",
      "type": "free",
-     "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+     "logo": "/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
     },
     {
      "name": "The Roku Channel",
      "type": "ads",
-     "logo": "/b7uhrYJtAe7b1ieJGg705vTbwrX.png"
+     "logo": "/iS5etKRskm6MU7gZ5T4MEiler0g.png"
     },
     {
      "name": "Amazon Video",
      "type": "buy",
-     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
     },
     {
      "name": "Apple TV Store",
      "type": "buy",
-     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
     },
     {
      "name": "Google Play Movies",
      "type": "buy",
-     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+     "logo": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png"
     },
     {
      "name": "Fandango At Home",
      "type": "buy",
-     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+     "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-24T14:38:26.106Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -85744,70 +85764,75 @@
     {
      "name": "Philo",
      "type": "flatrate",
-     "logo": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png"
+     "logo": "/ayl159JbbPi1VccsaNeLxkKTCgv.png"
     },
     {
      "name": "AMC Plus Apple TV channel",
      "type": "flatrate",
-     "logo": "/wLl5LRLVC6UOSaUlsmuzY0H9LS1.png"
+     "logo": "/8H46gJcDHVxOuomEtcuRNeW4xcM.png"
     },
     {
      "name": "AMC+ Amazon Channel",
      "type": "flatrate",
-     "logo": "/tg5ufQ1GkYDCMxSSxemfeKWcvRe.png"
+     "logo": "/eDAFdmOuhx8gjW6NUcmoZqDsv3H.png"
     },
     {
      "name": "AMC+ Roku Premium Channel",
      "type": "flatrate",
-     "logo": "/xMyod7PSWlER7Q8FLDqVckKeyyB.png"
+     "logo": "/maBnTX6W8XvqGcnTFi7V025JW4z.png"
     },
     {
      "name": "AMC+",
      "type": "flatrate",
-     "logo": "/wsCUflcmL4dCkzBUaGP8cj1cTkh.png"
+     "logo": "/1ptgGXMmHcywlZqw23YcUXbz8NH.png"
     },
     {
      "name": "Shudder",
      "type": "flatrate",
-     "logo": "/58O6yqUFM6qoOiBNAddJs7xNKc.png"
+     "logo": "/utSkEJ65ZskJt5EzNNZjSIPXjvr.png"
     },
     {
      "name": "Shudder Amazon Channel",
      "type": "flatrate",
-     "logo": "/yb4PbHPVpvJ2JizOuZoJSLXsjcG.png"
+     "logo": "/4OKLhaMjhFdf2Q65xj00MAMQ8s9.png"
     },
     {
      "name": "Spectrum On Demand",
      "type": "flatrate",
-     "logo": "/6qPtM96UZkt3Bu4ZFPsDeHFWUZ2.png"
+     "logo": "/gpijFQEkC53P6LWgZNvSPi0jX2P.png"
     },
     {
      "name": "Shudder Apple TV channel",
      "type": "flatrate",
-     "logo": "/56UClPygDruoT7kvuPeIMJC59Zx.png"
+     "logo": "/niQvuJ42CRbM712ofbgFyYE2Pvm.png"
+    },
+    {
+     "name": "Sling TV",
+     "type": "ads",
+     "logo": "/yGrf3oXSB05yERHyHj6dYiO9QBC.png"
     },
     {
      "name": "Amazon Video",
      "type": "buy",
-     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
     },
     {
      "name": "Apple TV Store",
      "type": "buy",
-     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
     },
     {
      "name": "Google Play Movies",
      "type": "buy",
-     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+     "logo": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png"
     },
     {
      "name": "Fandango At Home",
      "type": "buy",
-     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+     "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-24T14:38:26.106Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -85943,40 +85968,40 @@
     {
      "name": "Hulu",
      "type": "flatrate",
-     "logo": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
+     "logo": "/liS0wrb71JJQaA3aAx1CqdXl04v.png"
     },
     {
      "name": "HBO Max Amazon Channel",
      "type": "flatrate",
-     "logo": "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png"
+     "logo": "/m7cewZTFp8XPc8srBKeEwdnOQCv.png"
     },
     {
      "name": "HBO Max",
      "type": "flatrate",
-     "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
+     "logo": "/726xnvmkuvv7jkz1byAdffROEX4.png"
     },
     {
      "name": "Amazon Video",
      "type": "buy",
-     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
     },
     {
      "name": "Apple TV Store",
      "type": "buy",
-     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
     },
     {
      "name": "Google Play Movies",
      "type": "buy",
-     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+     "logo": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png"
     },
     {
      "name": "Fandango At Home",
      "type": "buy",
-     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+     "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-24T14:38:26.106Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -86072,15 +86097,15 @@
     {
      "name": "Netflix",
      "type": "flatrate",
-     "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+     "logo": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
     },
     {
      "name": "Netflix Standard with Ads",
      "type": "flatrate",
-     "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+     "logo": "/5LI5vushNklC7TYvvKit2uLZP38.png"
     }
    ],
-   "providersUpdated": "2026-12-23T14:39:12.066Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -86111,7 +86136,7 @@
    },
    "addedAt": "2026-12-06T00:38:54.532Z",
    "nextAirDate": null,
-   "runtimeMinutes": 53.5,
+   "runtimeMinutes": 54.5,
    "runtimeFrom": "episodes",
    "runtimeSeason": 1
   },
@@ -86419,7 +86444,7 @@
    "tmdbId": 64124,
    "poster": "/xLY5IMreEnBl7mnvVQqf9z0TxpN.jpg",
    "providers": [],
-   "providersUpdated": "2026-12-24T14:38:26.106Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -86467,30 +86492,30 @@
     {
      "name": "Hulu",
      "type": "flatrate",
-     "logo": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
+     "logo": "/liS0wrb71JJQaA3aAx1CqdXl04v.png"
     },
     {
      "name": "Amazon Video",
      "type": "buy",
-     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
     },
     {
      "name": "Apple TV Store",
      "type": "buy",
-     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
     },
     {
      "name": "Google Play Movies",
      "type": "buy",
-     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+     "logo": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png"
     },
     {
      "name": "Fandango At Home",
      "type": "buy",
-     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+     "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-24T14:38:26.106Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -86570,40 +86595,40 @@
     {
      "name": "Netflix",
      "type": "flatrate",
-     "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+     "logo": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
     },
     {
      "name": "HBO Max Amazon Channel",
      "type": "flatrate",
-     "logo": "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png"
+     "logo": "/m7cewZTFp8XPc8srBKeEwdnOQCv.png"
     },
     {
      "name": "Netflix Standard with Ads",
      "type": "flatrate",
-     "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+     "logo": "/5LI5vushNklC7TYvvKit2uLZP38.png"
     },
     {
      "name": "Amazon Video",
      "type": "buy",
-     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
     },
     {
      "name": "Apple TV Store",
      "type": "buy",
-     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
     },
     {
      "name": "Google Play Movies",
      "type": "buy",
-     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+     "logo": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png"
     },
     {
      "name": "Fandango At Home",
      "type": "buy",
-     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+     "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-24T14:38:26.106Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -86660,30 +86685,30 @@
     {
      "name": "OnDemandKorea",
      "type": "ads",
-     "logo": "/t4tushezwJkXCposaC73oZTwF5a.png"
+     "logo": "/i4SfocrepzTTMMdakAdoQqr7w7y.png"
     },
     {
      "name": "Amazon Video",
      "type": "buy",
-     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
     },
     {
      "name": "Apple TV Store",
      "type": "buy",
-     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
     },
     {
      "name": "Google Play Movies",
      "type": "buy",
-     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+     "logo": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png"
     },
     {
      "name": "Fandango At Home",
      "type": "buy",
-     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+     "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-24T14:38:26.106Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -86739,55 +86764,55 @@
     {
      "name": "Amazon Prime Video",
      "type": "flatrate",
-     "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+     "logo": "/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
     },
     {
      "name": "Peacock Premium",
      "type": "flatrate",
-     "logo": "/a1UIdq5BrkcAxnxcUhFsNbXnxeu.png"
+     "logo": "/2ugN55zrPQldjWB3nATmI0Gq0Gx.png"
     },
     {
      "name": "Philo",
      "type": "flatrate",
-     "logo": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png"
+     "logo": "/ayl159JbbPi1VccsaNeLxkKTCgv.png"
     },
     {
      "name": "Amazon Prime Video with Ads",
      "type": "flatrate",
-     "logo": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
+     "logo": "/qJ89rOiDeDFVbEwjTZv1QlCh0Ov.png"
     },
     {
      "name": "Peacock Premium Plus",
      "type": "flatrate",
-     "logo": "/yrEwyMzEKdqAoGhaWUARtIxByol.png"
+     "logo": "/6MvLdeqEyoOvqnkpiiaTWZ6isbJ.png"
     },
     {
      "name": "The Roku Channel",
      "type": "ads",
-     "logo": "/b7uhrYJtAe7b1ieJGg705vTbwrX.png"
+     "logo": "/iS5etKRskm6MU7gZ5T4MEiler0g.png"
     },
     {
      "name": "Amazon Video",
      "type": "buy",
-     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
     },
     {
      "name": "Apple TV Store",
      "type": "buy",
-     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
     },
     {
      "name": "Google Play Movies",
      "type": "buy",
-     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+     "logo": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png"
     },
     {
      "name": "Fandango At Home",
      "type": "buy",
-     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+     "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-24T14:38:26.106Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -86930,7 +86955,7 @@
    "tmdbId": null,
    "poster": null,
    "providers": [],
-   "providersUpdated": "2026-12-30T14:52:52.559Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [],
    "votes": {
     "weekly": {
@@ -86965,25 +86990,25 @@
     {
      "name": "Amazon Video",
      "type": "buy",
-     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
     },
     {
      "name": "Apple TV Store",
      "type": "buy",
-     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
     },
     {
      "name": "Google Play Movies",
      "type": "buy",
-     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+     "logo": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png"
     },
     {
      "name": "Fandango At Home",
      "type": "buy",
-     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+     "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-24T14:38:26.106Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -87156,30 +87181,30 @@
     {
      "name": "HBO Max Amazon Channel",
      "type": "flatrate",
-     "logo": "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png"
+     "logo": "/m7cewZTFp8XPc8srBKeEwdnOQCv.png"
     },
     {
      "name": "HBO Max",
      "type": "flatrate",
-     "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
+     "logo": "/726xnvmkuvv7jkz1byAdffROEX4.png"
     },
     {
      "name": "Amazon Video",
      "type": "buy",
-     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
     },
     {
      "name": "Apple TV Store",
      "type": "buy",
-     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
     },
     {
      "name": "Google Play Movies",
      "type": "buy",
-     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+     "logo": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png"
     }
    ],
-   "providersUpdated": "2026-12-24T14:38:26.106Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -87336,15 +87361,15 @@
     {
      "name": "Netflix",
      "type": "flatrate",
-     "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+     "logo": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
     },
     {
      "name": "Netflix Standard with Ads",
      "type": "flatrate",
-     "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+     "logo": "/5LI5vushNklC7TYvvKit2uLZP38.png"
     }
    ],
-   "providersUpdated": "2026-12-24T14:38:26.106Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -87392,30 +87417,30 @@
     {
      "name": "Hulu",
      "type": "flatrate",
-     "logo": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
+     "logo": "/liS0wrb71JJQaA3aAx1CqdXl04v.png"
     },
     {
      "name": "Amazon Video",
      "type": "buy",
-     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
     },
     {
      "name": "Apple TV Store",
      "type": "buy",
-     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
     },
     {
      "name": "Google Play Movies",
      "type": "buy",
-     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+     "logo": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png"
     },
     {
      "name": "Fandango At Home",
      "type": "buy",
-     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+     "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-24T14:38:26.106Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -87495,15 +87520,15 @@
     {
      "name": "Netflix",
      "type": "flatrate",
-     "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+     "logo": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
     },
     {
      "name": "Netflix Standard with Ads",
      "type": "flatrate",
-     "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+     "logo": "/5LI5vushNklC7TYvvKit2uLZP38.png"
     }
    ],
-   "providersUpdated": "2026-12-24T14:38:26.106Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -87551,50 +87576,50 @@
     {
      "name": "Paramount Plus Premium",
      "type": "flatrate",
-     "logo": "/4N4BMd0Mm0kHAmF7RZgL5lW3cwc.png"
+     "logo": "/g4Y6n2mUMQbkhEVvZwMKBLLRRTU.png"
     },
     {
      "name": "Paramount Plus Essential",
      "type": "flatrate",
-     "logo": "/uPWQPyF4nqwtfPNmGcFcenU57HG.png"
+     "logo": "/uNV1s3S8ygxzuj7H2VJas8ioeXV.png"
     },
     {
      "name": "Paramount Plus Apple TV channel",
      "type": "flatrate",
-     "logo": "/xu4LyKTwasTbta1Z0qWtZG48yZ3.png"
+     "logo": "/ds6NPHOgyb4YUg3CNxvjlVMlzhk.png"
     },
     {
      "name": "Paramount+ Amazon Channel",
      "type": "flatrate",
-     "logo": "/bxX0YVOCY7bI85BKRlJAAQ2EjUR.png"
+     "logo": "/lWi7AEUEPDkLKcUatGUPRGCZlv3.png"
     },
     {
      "name": "Paramount+ Roku Premium Channel",
      "type": "flatrate",
-     "logo": "/tnZCMxbcKdxuVmjxefyXCaip7q3.png"
+     "logo": "/bpsMryhgMJJ4OZuLoPc3jEKZvte.png"
     },
     {
      "name": "Amazon Video",
      "type": "buy",
-     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
     },
     {
      "name": "Apple TV Store",
      "type": "buy",
-     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
     },
     {
      "name": "Google Play Movies",
      "type": "buy",
-     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+     "logo": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png"
     },
     {
      "name": "Fandango At Home",
      "type": "buy",
-     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+     "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-24T14:38:26.106Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -87696,35 +87721,35 @@
     {
      "name": "Hulu",
      "type": "flatrate",
-     "logo": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
+     "logo": "/liS0wrb71JJQaA3aAx1CqdXl04v.png"
     },
     {
      "name": "The Roku Channel",
      "type": "ads",
-     "logo": "/b7uhrYJtAe7b1ieJGg705vTbwrX.png"
+     "logo": "/iS5etKRskm6MU7gZ5T4MEiler0g.png"
     },
     {
      "name": "Amazon Video",
      "type": "buy",
-     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
     },
     {
      "name": "Apple TV Store",
      "type": "buy",
-     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
     },
     {
      "name": "Google Play Movies",
      "type": "buy",
-     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+     "logo": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png"
     },
     {
      "name": "Fandango At Home",
      "type": "buy",
-     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+     "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-24T14:38:26.106Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -87796,30 +87821,30 @@
     {
      "name": "Hulu",
      "type": "flatrate",
-     "logo": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
+     "logo": "/liS0wrb71JJQaA3aAx1CqdXl04v.png"
     },
     {
      "name": "Amazon Video",
      "type": "buy",
-     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
     },
     {
      "name": "Apple TV Store",
      "type": "buy",
-     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
     },
     {
      "name": "Google Play Movies",
      "type": "buy",
-     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+     "logo": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png"
     },
     {
      "name": "Fandango At Home",
      "type": "buy",
-     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+     "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-24T14:38:26.106Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -87883,15 +87908,15 @@
     {
      "name": "Netflix",
      "type": "flatrate",
-     "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+     "logo": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
     },
     {
      "name": "Netflix Standard with Ads",
      "type": "flatrate",
-     "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+     "logo": "/5LI5vushNklC7TYvvKit2uLZP38.png"
     }
    ],
-   "providersUpdated": "2026-12-24T14:38:26.106Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -87964,15 +87989,15 @@
     {
      "name": "Netflix",
      "type": "flatrate",
-     "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+     "logo": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
     },
     {
      "name": "Netflix Standard with Ads",
      "type": "flatrate",
-     "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+     "logo": "/5LI5vushNklC7TYvvKit2uLZP38.png"
     }
    ],
-   "providersUpdated": "2026-12-24T14:38:26.106Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -88020,65 +88045,65 @@
     {
      "name": "fuboTV",
      "type": "flatrate",
-     "logo": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
+     "logo": "/7jEI6TaNr6V9jZrd19NFnxQAGUt.png"
     },
     {
      "name": "Paramount Plus Premium",
      "type": "flatrate",
-     "logo": "/4N4BMd0Mm0kHAmF7RZgL5lW3cwc.png"
+     "logo": "/g4Y6n2mUMQbkhEVvZwMKBLLRRTU.png"
     },
     {
      "name": "Paramount Plus Apple TV channel",
      "type": "flatrate",
-     "logo": "/xu4LyKTwasTbta1Z0qWtZG48yZ3.png"
+     "logo": "/ds6NPHOgyb4YUg3CNxvjlVMlzhk.png"
     },
     {
      "name": "Paramount+ Amazon Channel",
      "type": "flatrate",
-     "logo": "/bxX0YVOCY7bI85BKRlJAAQ2EjUR.png"
+     "logo": "/lWi7AEUEPDkLKcUatGUPRGCZlv3.png"
     },
     {
      "name": "Paramount+ Roku Premium Channel",
      "type": "flatrate",
-     "logo": "/tnZCMxbcKdxuVmjxefyXCaip7q3.png"
+     "logo": "/bpsMryhgMJJ4OZuLoPc3jEKZvte.png"
     },
     {
      "name": "Spectrum On Demand",
      "type": "flatrate",
-     "logo": "/6qPtM96UZkt3Bu4ZFPsDeHFWUZ2.png"
+     "logo": "/gpijFQEkC53P6LWgZNvSPi0jX2P.png"
     },
     {
      "name": "Amazon Prime Video",
      "type": "free",
-     "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+     "logo": "/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
     },
     {
      "name": "The Roku Channel",
      "type": "ads",
-     "logo": "/b7uhrYJtAe7b1ieJGg705vTbwrX.png"
+     "logo": "/iS5etKRskm6MU7gZ5T4MEiler0g.png"
     },
     {
      "name": "Amazon Video",
      "type": "buy",
-     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
     },
     {
      "name": "Apple TV Store",
      "type": "buy",
-     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
     },
     {
      "name": "Google Play Movies",
      "type": "buy",
-     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+     "logo": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png"
     },
     {
      "name": "Fandango At Home",
      "type": "buy",
-     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+     "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-24T14:38:26.106Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -88281,7 +88306,7 @@
    "tmdbId": null,
    "poster": null,
    "providers": [],
-   "providersUpdated": "2026-12-30T14:52:52.559Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [],
    "votes": {
     "weekly": {
@@ -88316,35 +88341,35 @@
     {
      "name": "Hulu",
      "type": "flatrate",
-     "logo": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
+     "logo": "/liS0wrb71JJQaA3aAx1CqdXl04v.png"
     },
     {
      "name": "The Roku Channel",
      "type": "ads",
-     "logo": "/b7uhrYJtAe7b1ieJGg705vTbwrX.png"
+     "logo": "/iS5etKRskm6MU7gZ5T4MEiler0g.png"
     },
     {
      "name": "Amazon Video",
      "type": "buy",
-     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
     },
     {
      "name": "Apple TV Store",
      "type": "buy",
-     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
     },
     {
      "name": "Google Play Movies",
      "type": "buy",
-     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+     "logo": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png"
     },
     {
      "name": "Fandango At Home",
      "type": "buy",
-     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+     "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-24T14:38:26.106Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -88432,35 +88457,35 @@
     {
      "name": "Amazon Prime Video",
      "type": "flatrate",
-     "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+     "logo": "/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
     },
     {
      "name": "Amazon Prime Video with Ads",
      "type": "flatrate",
-     "logo": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
+     "logo": "/qJ89rOiDeDFVbEwjTZv1QlCh0Ov.png"
     },
     {
      "name": "Tubi TV",
      "type": "ads",
-     "logo": "/9dEuvA8wg5TSeFBZlPxSVxFdimJ.png"
+     "logo": "/ixAeKfzAiL6N0ksQ7SlDHNZ1OuT.png"
     },
     {
      "name": "Amazon Video",
      "type": "buy",
-     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
     },
     {
      "name": "Apple TV Store",
      "type": "buy",
-     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
     },
     {
      "name": "Google Play Movies",
      "type": "buy",
-     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+     "logo": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png"
     }
    ],
-   "providersUpdated": "2026-12-24T14:38:26.106Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -88508,50 +88533,50 @@
     {
      "name": "Amazon Prime Video",
      "type": "flatrate",
-     "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+     "logo": "/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
     },
     {
      "name": "Amazon Prime Video with Ads",
      "type": "flatrate",
-     "logo": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
+     "logo": "/qJ89rOiDeDFVbEwjTZv1QlCh0Ov.png"
     },
     {
      "name": "Shout! Factory Amazon Channel",
      "type": "flatrate",
-     "logo": "/ydhPmamP2uIMipgq8qIEfmcw2hT.png"
+     "logo": "/9Wk3LUELKApZulFn5Dgy3LHA0k5.png"
     },
     {
      "name": "Hoopla",
      "type": "free",
-     "logo": "/gtjNBzAoGgUtYzt0UKXmwG34WWL.png"
+     "logo": "/qlHxyyvtFt5M101P1ELnVUI6IGR.png"
     },
     {
      "name": "Pluto TV",
      "type": "ads",
-     "logo": "/fN4czqaMQNLeF6sSSIjGbAWzvwK.png"
+     "logo": "/7tzScXyBQRd9wasxm7Qk3MRDZ6J.png"
     },
     {
      "name": "Amazon Prime Video Free with Ads",
      "type": "ads",
-     "logo": "/fuVBtr57kxnYzOILZ38xqSmBeyR.png"
+     "logo": "/suzvUvpASlZRU5LChkfOFigyzDF.png"
     },
     {
      "name": "Amazon MX Player",
      "type": "ads",
-     "logo": "/46U3TOB3PhVDjA7qaFOuYSaGMiq.png"
+     "logo": "/uJkQsecNO1GuxGGpoDCX0TJNroq.png"
     },
     {
      "name": "Amazon Video",
      "type": "buy",
-     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
     },
     {
      "name": "Google Play Movies",
      "type": "buy",
-     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+     "logo": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png"
     }
    ],
-   "providersUpdated": "2026-12-24T14:38:26.106Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -88622,15 +88647,15 @@
     {
      "name": "Netflix",
      "type": "flatrate",
-     "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+     "logo": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
     },
     {
      "name": "Netflix Standard with Ads",
      "type": "flatrate",
-     "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+     "logo": "/5LI5vushNklC7TYvvKit2uLZP38.png"
     }
    ],
-   "providersUpdated": "2026-12-24T14:38:26.106Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -88686,80 +88711,85 @@
     {
      "name": "Netflix",
      "type": "flatrate",
-     "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+     "logo": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
     },
     {
      "name": "Philo",
      "type": "flatrate",
-     "logo": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png"
+     "logo": "/ayl159JbbPi1VccsaNeLxkKTCgv.png"
     },
     {
      "name": "AMC Plus Apple TV channel",
      "type": "flatrate",
-     "logo": "/wLl5LRLVC6UOSaUlsmuzY0H9LS1.png"
+     "logo": "/8H46gJcDHVxOuomEtcuRNeW4xcM.png"
     },
     {
      "name": "AMC+ Amazon Channel",
      "type": "flatrate",
-     "logo": "/tg5ufQ1GkYDCMxSSxemfeKWcvRe.png"
+     "logo": "/eDAFdmOuhx8gjW6NUcmoZqDsv3H.png"
     },
     {
      "name": "AMC+ Roku Premium Channel",
      "type": "flatrate",
-     "logo": "/xMyod7PSWlER7Q8FLDqVckKeyyB.png"
+     "logo": "/maBnTX6W8XvqGcnTFi7V025JW4z.png"
     },
     {
      "name": "AMC+",
      "type": "flatrate",
-     "logo": "/wsCUflcmL4dCkzBUaGP8cj1cTkh.png"
+     "logo": "/1ptgGXMmHcywlZqw23YcUXbz8NH.png"
     },
     {
      "name": "Spectrum On Demand",
      "type": "flatrate",
-     "logo": "/6qPtM96UZkt3Bu4ZFPsDeHFWUZ2.png"
+     "logo": "/gpijFQEkC53P6LWgZNvSPi0jX2P.png"
     },
     {
      "name": "Netflix Standard with Ads",
      "type": "flatrate",
-     "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+     "logo": "/5LI5vushNklC7TYvvKit2uLZP38.png"
     },
     {
      "name": "Hoopla",
      "type": "free",
-     "logo": "/gtjNBzAoGgUtYzt0UKXmwG34WWL.png"
+     "logo": "/qlHxyyvtFt5M101P1ELnVUI6IGR.png"
     },
     {
      "name": "The Roku Channel",
      "type": "ads",
-     "logo": "/b7uhrYJtAe7b1ieJGg705vTbwrX.png"
+     "logo": "/iS5etKRskm6MU7gZ5T4MEiler0g.png"
+    },
+    {
+     "name": "Sling TV",
+     "type": "ads",
+     "logo": "/yGrf3oXSB05yERHyHj6dYiO9QBC.png"
     },
     {
      "name": "Plex",
      "type": "ads",
-     "logo": "/blAEhvx3XX8sV0fFVFk88FFjubs.png"
+     "logo": "/c9uUCqNjgwqgv9K6NlwDpmDQSjg.png"
     },
     {
      "name": "Amazon Video",
      "type": "buy",
-     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
     },
     {
      "name": "Apple TV Store",
      "type": "buy",
-     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
     },
     {
      "name": "Google Play Movies",
      "type": "buy",
-     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+     "logo": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png"
     },
     {
      "name": "Fandango At Home",
      "type": "buy",
-     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+     "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-24T14:38:26.106Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -88832,55 +88862,60 @@
     {
      "name": "Amazon Prime Video",
      "type": "flatrate",
-     "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+     "logo": "/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
     },
     {
      "name": "Britbox Apple TV channel",
      "type": "flatrate",
-     "logo": "/r5LXOt96llVEmgwAQeheJuxUaMR.png"
+     "logo": "/5BAKAIBQc3vcQ1Omz0W8PAoEEIS.png"
     },
     {
      "name": "BritBox",
      "type": "flatrate",
-     "logo": "/eZeWGG6DDIi4Kmu1z9RfTeZtqZX.png"
+     "logo": "/nOQY4OdpY4S19XqX3z4jm3FrjM7.png"
     },
     {
      "name": "BritBox Amazon Channel",
      "type": "flatrate",
-     "logo": "/dneArfNvYnCY0LQwDs6n0wVLpPh.png"
+     "logo": "/m6yqD0bxwIkxiJhJSS9jOb1p0dY.png"
     },
     {
      "name": "Amazon Prime Video with Ads",
      "type": "flatrate",
-     "logo": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
+     "logo": "/qJ89rOiDeDFVbEwjTZv1QlCh0Ov.png"
     },
     {
      "name": "Hoopla",
      "type": "free",
-     "logo": "/gtjNBzAoGgUtYzt0UKXmwG34WWL.png"
+     "logo": "/qlHxyyvtFt5M101P1ELnVUI6IGR.png"
+    },
+    {
+     "name": "Sling TV",
+     "type": "ads",
+     "logo": "/yGrf3oXSB05yERHyHj6dYiO9QBC.png"
     },
     {
      "name": "Pluto TV",
      "type": "ads",
-     "logo": "/fN4czqaMQNLeF6sSSIjGbAWzvwK.png"
+     "logo": "/7tzScXyBQRd9wasxm7Qk3MRDZ6J.png"
     },
     {
      "name": "Amazon Video",
      "type": "buy",
-     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
     },
     {
      "name": "Google Play Movies",
      "type": "buy",
-     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+     "logo": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png"
     },
     {
      "name": "Fandango At Home",
      "type": "buy",
-     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+     "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-24T14:38:26.106Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -89017,15 +89052,15 @@
     {
      "name": "Netflix",
      "type": "flatrate",
-     "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+     "logo": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
     },
     {
      "name": "Netflix Standard with Ads",
      "type": "flatrate",
-     "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+     "logo": "/5LI5vushNklC7TYvvKit2uLZP38.png"
     }
    ],
-   "providersUpdated": "2026-12-24T14:38:26.106Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -89066,42 +89101,42 @@
    "format": "documentary",
    "franchise": null,
    "universe": null,
-   "status": "ended",
+   "status": "returning",
    "tmdbId": 204284,
    "poster": "/mIevNYxovnH4sR22qkUmAgS5vdv.jpg",
    "providers": [
     {
      "name": "HBO Max Amazon Channel",
      "type": "flatrate",
-     "logo": "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png"
+     "logo": "/m7cewZTFp8XPc8srBKeEwdnOQCv.png"
     },
     {
      "name": "HBO Max",
      "type": "flatrate",
-     "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
+     "logo": "/726xnvmkuvv7jkz1byAdffROEX4.png"
     },
     {
      "name": "Amazon Video",
      "type": "buy",
-     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
     },
     {
      "name": "Apple TV Store",
      "type": "buy",
-     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
     },
     {
      "name": "Google Play Movies",
      "type": "buy",
-     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+     "logo": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png"
     },
     {
      "name": "Fandango At Home",
      "type": "buy",
-     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+     "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-24T14:38:26.106Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -89157,35 +89192,35 @@
     {
      "name": "Amazon Prime Video",
      "type": "flatrate",
-     "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+     "logo": "/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
     },
     {
      "name": "Amazon Prime Video with Ads",
      "type": "flatrate",
-     "logo": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
+     "logo": "/qJ89rOiDeDFVbEwjTZv1QlCh0Ov.png"
     },
     {
      "name": "The CW",
      "type": "free",
-     "logo": "/6fcYLKQIjGnrswtH7WxjjoSiyy3.png"
+     "logo": "/bnCAFLOb6yVCYtuOKXT9c7iLWWD.png"
     },
     {
      "name": "Amazon Video",
      "type": "buy",
-     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
     },
     {
      "name": "Google Play Movies",
      "type": "buy",
-     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+     "logo": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png"
     },
     {
      "name": "Fandango At Home",
      "type": "buy",
-     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+     "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-24T14:38:26.106Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -89303,40 +89338,40 @@
     {
      "name": "Netflix",
      "type": "flatrate",
-     "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+     "logo": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
     },
     {
      "name": "Hulu",
      "type": "flatrate",
-     "logo": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
+     "logo": "/liS0wrb71JJQaA3aAx1CqdXl04v.png"
     },
     {
      "name": "Netflix Standard with Ads",
      "type": "flatrate",
-     "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+     "logo": "/5LI5vushNklC7TYvvKit2uLZP38.png"
     },
     {
      "name": "Amazon Video",
      "type": "buy",
-     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
     },
     {
      "name": "Apple TV Store",
      "type": "buy",
-     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
     },
     {
      "name": "Google Play Movies",
      "type": "buy",
-     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+     "logo": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png"
     },
     {
      "name": "Fandango At Home",
      "type": "buy",
-     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+     "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-24T14:38:26.106Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -89500,30 +89535,30 @@
     {
      "name": "Hulu",
      "type": "flatrate",
-     "logo": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
+     "logo": "/liS0wrb71JJQaA3aAx1CqdXl04v.png"
     },
     {
      "name": "Amazon Video",
      "type": "buy",
-     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
     },
     {
      "name": "Apple TV Store",
      "type": "buy",
-     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
     },
     {
      "name": "Google Play Movies",
      "type": "buy",
-     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+     "logo": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png"
     },
     {
      "name": "Fandango At Home",
      "type": "buy",
-     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+     "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-24T14:38:26.106Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -89611,45 +89646,45 @@
     {
      "name": "Netflix",
      "type": "flatrate",
-     "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+     "logo": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
     },
     {
      "name": "Peacock Premium",
      "type": "flatrate",
-     "logo": "/a1UIdq5BrkcAxnxcUhFsNbXnxeu.png"
+     "logo": "/2ugN55zrPQldjWB3nATmI0Gq0Gx.png"
     },
     {
      "name": "Netflix Standard with Ads",
      "type": "flatrate",
-     "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+     "logo": "/5LI5vushNklC7TYvvKit2uLZP38.png"
     },
     {
      "name": "Peacock Premium Plus",
      "type": "flatrate",
-     "logo": "/yrEwyMzEKdqAoGhaWUARtIxByol.png"
+     "logo": "/6MvLdeqEyoOvqnkpiiaTWZ6isbJ.png"
     },
     {
      "name": "Amazon Video",
      "type": "buy",
-     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
     },
     {
      "name": "Apple TV Store",
      "type": "buy",
-     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
     },
     {
      "name": "Google Play Movies",
      "type": "buy",
-     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+     "logo": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png"
     },
     {
      "name": "Fandango At Home",
      "type": "buy",
-     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+     "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-24T14:38:26.106Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -89721,15 +89756,15 @@
     {
      "name": "Netflix",
      "type": "flatrate",
-     "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+     "logo": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
     },
     {
      "name": "Netflix Standard with Ads",
      "type": "flatrate",
-     "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+     "logo": "/5LI5vushNklC7TYvvKit2uLZP38.png"
     }
    ],
-   "providersUpdated": "2026-12-24T14:38:26.106Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -89777,35 +89812,35 @@
     {
      "name": "Peacock Premium",
      "type": "flatrate",
-     "logo": "/a1UIdq5BrkcAxnxcUhFsNbXnxeu.png"
+     "logo": "/2ugN55zrPQldjWB3nATmI0Gq0Gx.png"
     },
     {
      "name": "Peacock Premium Plus",
      "type": "flatrate",
-     "logo": "/yrEwyMzEKdqAoGhaWUARtIxByol.png"
+     "logo": "/6MvLdeqEyoOvqnkpiiaTWZ6isbJ.png"
     },
     {
      "name": "Amazon Video",
      "type": "buy",
-     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
     },
     {
      "name": "Apple TV Store",
      "type": "buy",
-     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
     },
     {
      "name": "Google Play Movies",
      "type": "buy",
-     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+     "logo": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png"
     },
     {
      "name": "Fandango At Home",
      "type": "buy",
-     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+     "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-24T14:38:26.106Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -92841,25 +92876,25 @@
     {
      "name": "Amazon Prime Video",
      "type": "flatrate",
-     "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+     "logo": "/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
     },
     {
      "name": "Amazon Prime Video with Ads",
      "type": "flatrate",
-     "logo": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
+     "logo": "/qJ89rOiDeDFVbEwjTZv1QlCh0Ov.png"
     },
     {
      "name": "Amazon Prime Video Free with Ads",
      "type": "ads",
-     "logo": "/fuVBtr57kxnYzOILZ38xqSmBeyR.png"
+     "logo": "/suzvUvpASlZRU5LChkfOFigyzDF.png"
     },
     {
      "name": "Amazon MX Player",
      "type": "ads",
-     "logo": "/46U3TOB3PhVDjA7qaFOuYSaGMiq.png"
+     "logo": "/uJkQsecNO1GuxGGpoDCX0TJNroq.png"
     }
    ],
-   "providersUpdated": "2026-12-24T14:38:26.106Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -95322,7 +95357,7 @@
    "tmdbId": null,
    "poster": null,
    "providers": [],
-   "providersUpdated": "2026-12-30T14:52:52.559Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [],
    "votes": {
     "weekly": {
@@ -96767,7 +96802,7 @@
    "tmdbId": null,
    "poster": null,
    "providers": [],
-   "providersUpdated": "2026-12-30T14:52:52.559Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [],
    "votes": {
     "weekly": {
@@ -99782,7 +99817,7 @@
    "tmdbId": null,
    "poster": null,
    "providers": [],
-   "providersUpdated": "2026-12-30T14:52:52.559Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [],
    "votes": {
     "weekly": {
@@ -101486,7 +101521,7 @@
    "tmdbId": null,
    "poster": null,
    "providers": [],
-   "providersUpdated": "2026-12-30T14:52:52.559Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [],
    "votes": {
     "weekly": {
@@ -101518,7 +101553,7 @@
    "tmdbId": null,
    "poster": null,
    "providers": [],
-   "providersUpdated": "2026-12-30T14:52:52.559Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [],
    "votes": {
     "weekly": {
@@ -101907,7 +101942,7 @@
    "tmdbId": null,
    "poster": null,
    "providers": [],
-   "providersUpdated": "2026-12-30T14:52:52.559Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [],
    "votes": {
     "weekly": {
@@ -106159,30 +106194,30 @@
     {
      "name": "fuboTV",
      "type": "flatrate",
-     "logo": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
+     "logo": "/7jEI6TaNr6V9jZrd19NFnxQAGUt.png"
     },
     {
      "name": "MGM+ Amazon Channel",
      "type": "flatrate",
-     "logo": "/gk7O3l9qHttE9F3hgDNnhbhlOs7.png"
+     "logo": "/8QQtE9qpTIBxTYdvKRcwHOYfklo.png"
     },
     {
      "name": "Philo",
      "type": "flatrate",
-     "logo": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png"
+     "logo": "/ayl159JbbPi1VccsaNeLxkKTCgv.png"
     },
     {
      "name": "MGM Plus Roku Premium Channel",
      "type": "flatrate",
-     "logo": "/surh9i8VYeeq9186fKHnUg5Q5dg.png"
+     "logo": "/74KcHWKZFq8wjycghHG3DWCJowu.png"
     },
     {
      "name": "MGM Plus",
      "type": "flatrate",
-     "logo": "/q63Uzpu7JAs566vA2G23Lk7LcID.png"
+     "logo": "/8JAY4r4aYkdQ7RipeB4eyGve4aH.png"
     }
    ],
-   "providersUpdated": "2026-12-24T14:38:26.106Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -108861,7 +108896,7 @@
    "tmdbId": null,
    "poster": null,
    "providers": [],
-   "providersUpdated": "2026-12-30T14:52:52.559Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [],
    "votes": {
     "weekly": {
@@ -110896,15 +110931,15 @@
     {
      "name": "Netflix",
      "type": "flatrate",
-     "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+     "logo": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
     },
     {
      "name": "Netflix Standard with Ads",
      "type": "flatrate",
-     "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+     "logo": "/5LI5vushNklC7TYvvKit2uLZP38.png"
     }
    ],
-   "providersUpdated": "2026-12-24T14:38:26.106Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -111032,22 +111067,22 @@
    "format": "series",
    "franchise": null,
    "universe": null,
-   "status": "ended",
+   "status": "returning",
    "tmdbId": 294607,
    "poster": "/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg",
    "providers": [
     {
      "name": "Netflix",
      "type": "flatrate",
-     "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+     "logo": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
     },
     {
      "name": "Netflix Standard with Ads",
      "type": "flatrate",
-     "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+     "logo": "/5LI5vushNklC7TYvvKit2uLZP38.png"
     }
    ],
-   "providersUpdated": "2026-12-24T14:38:26.106Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -114682,10 +114717,10 @@
     {
      "name": "Disney Plus",
      "type": "flatrate",
-     "logo": "/5eZ872CghnHFLB1j8grszbrx0dx.png"
+     "logo": "/iLCmLLMD70OxdD9URgc9pHUpwV.png"
     }
    ],
-   "providersUpdated": "2026-12-24T14:38:26.106Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -115658,7 +115693,7 @@
    "tmdbId": null,
    "poster": null,
    "providers": [],
-   "providersUpdated": "2026-12-30T14:52:52.559Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [],
    "votes": {
     "weekly": {
@@ -116266,7 +116301,7 @@
    "tmdbId": 80475,
    "poster": "/eaGpAP4bKMjVlMIoGqKzMRJ2OIG.jpg",
    "providers": [],
-   "providersUpdated": "2026-12-24T14:38:26.106Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -116936,30 +116971,30 @@
     {
      "name": "Tubi TV",
      "type": "ads",
-     "logo": "/9dEuvA8wg5TSeFBZlPxSVxFdimJ.png"
+     "logo": "/ixAeKfzAiL6N0ksQ7SlDHNZ1OuT.png"
     },
     {
      "name": "Amazon Video",
      "type": "buy",
-     "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
     },
     {
      "name": "Apple TV Store",
      "type": "buy",
-     "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
     },
     {
      "name": "Google Play Movies",
      "type": "buy",
-     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+     "logo": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png"
     },
     {
      "name": "Fandango At Home",
      "type": "buy",
-     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+     "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
     }
    ],
-   "providersUpdated": "2026-12-24T14:38:26.106Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [
     {
      "number": 1,
@@ -121894,7 +121929,7 @@
    "tmdbId": null,
    "poster": null,
    "providers": [],
-   "providersUpdated": "2026-12-30T14:52:52.559Z",
+   "providersUpdated": "2026-12-31T15:03:44.467Z",
    "seasons": [],
    "votes": {
     "weekly": {

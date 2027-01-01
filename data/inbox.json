@@ -39,6 +39,26 @@
    "network": "Netflix",
    "runtime": 30,
    "suggestedAt": "2026-12-31T15:03:56.245Z"
+  },
+  {
+   "tmdbId": 339650,
+   "title": "The Day",
+   "firstAirDate": "2026-12-31",
+   "overview": "In a tense one-day heist, lead negotiator DI Voxley forms an unlikely alliance with hostage-taker Luke. Told from dual perspectives, Vox is determined to secure the hostages' safety while Luke grapples with other personal motives.",
+   "poster": "/6hns2Gfo7U3ageBUGrNfDkW8SmU.jpg",
+   "network": "Paramount+",
+   "runtime": 60,
+   "suggestedAt": "2027-01-01T15:35:07.430Z"
+  },
+  {
+   "tmdbId": 249037,
+   "title": "The Twin",
+   "firstAirDate": "2027-01-01",
+   "overview": "After a tragic accident, a desperate man turns to his estranged twin brother and sister-in-law for help, only to set off a devastating chain of events.",
+   "poster": "/7efTKzY9TpGFWMWIEpYLZSsrR3r.jpg",
+   "network": "Netflix",
+   "runtime": null,
+   "suggestedAt": "2027-01-01T15:35:07.430Z"
   }
  ],
  "dismissed": [
